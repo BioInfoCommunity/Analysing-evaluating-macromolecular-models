@@ -1,0 +1,4 @@
+# Course-specific values. The rest of the config comes from course-template.
+title: "Analysing and evaluating macromolecular models"
+description: "This tutorial introduces essential tools and metrics to assess macromolecular model quality, a crucial step for research using structural data."
+url: "https://bioinfocommunity.github.io/Analysing-evaluating-macromolecular-models"
