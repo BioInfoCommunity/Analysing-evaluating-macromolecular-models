@@ -4,11 +4,11 @@ This repository contains the English course content adapted from [EMBL-EBI Train
 
 The site uses the shared [BioInfoCommunity course-template](https://github.com/BioInfoCommunity/course-template) for its Jekyll layout, navigation, pull request linting, and GitHub Pages deployment workflow.
 
-## Import review required
+## Import notes
 
-The WordPress importer brought across the 40 course pages, but it does not migrate embedded H5P activities or the Formidable feedback form. The source audit found 10 H5P activities and one form. Review the source pages and add an agreed replacement or embed before publishing. The imported Mol* viewers and other interactive content also need a browser check.
+The WordPress importer brought across the 40 course pages. The 10 embedded H5P activities and the Formidable feedback form are not included, as agreed. The imported Mol* viewers and other interactive content may need a browser check.
 
-The course source page does not expose a dedicated cover image in its visible HTML. `_data/en.yml` therefore has an empty `course.image` value; provide or approve an image before publishing.
+The course and space-card images use the image exposed by the official EMBL-EBI Training course page.
 
 ## Source and licence
 
