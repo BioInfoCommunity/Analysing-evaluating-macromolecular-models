@@ -1,0 +1,1061 @@
+<html lang="en" dir="ltr">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	
+	
+	
+	<title>Analysing and evaluating macromolecular models | EMBL-EBI Training</title>
+	<link rel="stylesheet" href="https://assets.emblstatic.net/vf/v2.5.26/css/styles.css" type="text/css">
+
+	<link rel="stylesheet" href="https://ebi.emblstatic.net/web_guidelines/EBI-Icon-fonts/v1.3/fonts.css" type="text/css"
+		media="all" />
+	<style>
+		#ebi-hero-background {
+			background-image: url('https://acxngcvroo.cloudimg.io/v7/www.embl.org/files/wp-content/uploads/Online-tutorial.jpg');
+			background-repeat: no-repeat;
+			background-size: cover;
+		}
+
+		.vf-pagination__item {
+			align-self: center;
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			margin: 0 8px;
+			padding: 0px;
+			position: relative;
+		}
+
+		.vf-pagination__item--previous-page {
+			flex-direction: row-reverse;
+		}
+
+		.vf-pagination__item .vf-pagination__link {
+			align-self: center;
+			display: table;
+		}
+
+		.vf-pagination__item svg {
+			flex-grow: 1;
+			fill: #d0d0ce;
+			min-width: 40px;
+			max-width: 40px;
+			margin-left: 5px;
+			margin-right: 5px;
+			display: table-cell;
+		}
+
+		/* Same spacing between paragraphs, lists and headings as the WordPress course pages
+		   (the course landing page keeps the default spacing, as on the original) */
+		.acc:not(.acc--landing) {
+			--vf-stack-margin: 2rem;
+		}
+
+		.vf-footer__licence {
+			display: flex;
+			align-items: center;
+			gap: 16px;
+			margin-block: 16px;
+		}
+
+		.vf-footer__licence p {
+			margin: 0;
+		}
+
+		.acc .vf-box {
+			--vf-stack-margin: 0;
+			border-width: 1px;
+		}
+	</style>
+	<!-- Google tag (gtag.js) -->
+	  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ENPC1BLM6Z"></script>
+	  <script src="https://wwwdev.ebi.ac.uk/training/online/courses/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+	  <script>
+	    window.dataLayer = window.dataLayer || [];
+	    function gtag(){dataLayer.push(arguments);}
+	    gtag('js', new Date());
+	
+	    gtag('config', 'G-ENPC1BLM6Z');
+	  </script>
+</head>
+
+<body class="vf-body">
+	<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+		<span data-protection-message-disable="true"></span>
+		<header id="masthead-black-bar" class="clearfix masthead-black-bar | ebi-header-footer vf-content vf-u-fullbleed">
+		</header>
+		<div class="layout-container">
+			<main class="page-content clearfix" role="main">
+				<div class="visually-hidden">
+					<a id="main-content" tabindex="-1">
+					</a>
+				</div>
+
+				
+				<div class="vf-content">
+					<div>
+						<div id="block-ebi-academy-content--89">
+							<div id="ebi-hero-background" style="">
+								<div class="vf-body">
+									<section class="vf-hero | vf-u-fullbleed" style="background:none;">
+										<div class="vf-hero__content | vf-box | vf-stack vf-stack--400" style="min-width:350px">
+											<p class="vf-hero__kicker"><span style="text-transform:uppercase">Online tutorial</span></p>
+											<h2 id="course_title" class="vf-hero__heading">Analysing and evaluating macromolecular models</h2>
+											<p class="vf-hero__subheading">Model quality assessment</p>
+										</div>
+									</section>
+								</div>
+							</div>
+							<article data-history-node-id="2555" role="article">
+								<div data-history-node-id="2555" role="article">
+									<div class="vf-body published">
+										<div class="vf-u-margin__top--500"></div>
+										<section class="embl-grid">
+											<div class="embl-training__sidebar">
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													<a class="vf-link vf-link--primary" href="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/">&larr; Back to EMBL-EBI Training</a>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<figure class="vf-figure ebi-academy-book-cover-image">
+
+													<img class="vf-figure__image"
+														src="" alt="">
+
+												</figure>
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													Time to complete: </p>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">3 hours</p>
+												</p>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom--xs">
+													Written by:</p>
+												<div class="vf-u-margin__top--100"></div>
+												<ul class="vf-list vf-list--compact vf-u-margin__bottom-md">
+													
+													
+
+													
+													<li class="vf-list__item">
+														
+														Paulyna Gabriela Magana Gomez
+														
+														
+													</li>
+													
+												</ul>
+												
+
+												
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom-md">
+													Last reviewed: July 2025</p>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<!-- Navigation -->
+												
+												
+
+												<div class="vf-tree" data-vf-js-tree aria-expanded="true"
+													data-vf-js-button-hidden-open-text="Open Tree"
+													data-vf-js-button-hidden-close-text="Close Tree" style="height:auto">
+													<div class="vf-tree__inner">
+														<ul class="vf-tree__list vf-tree__list--1 | vf-list" aria-role="tree">
+
+															<!-- Course overview -->
+															<li class="vf-tree__item">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/">
+																	Analysing and evaluating macromolecular models
+																</a>
+															</li>
+															<!--  -->
+															
+															
+
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/">
+																	Introduction to model quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/">
+																			Types of models and their sources
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/experimental/">
+																					Experimental methods
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/computational-methods/">
+																					Computational models
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/test-your-knowledge/">
+																					Test your knowledge
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/">
+																	Global quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/global-vs-local-assessment/">
+																			Global vs. Local assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/">
+																			Key global validation metrics
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/">
+																					Key metrics based on experimental data fit
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-metrics-x-ray/">
+																							For X-ray crystallography structures
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-thing-cryoem/">
+																							For cryo-EM models
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-things-nmr/">
+																							For NMR models
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-things-alphafold/">
+																							For AlphaFold models
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-stereochemistry/">
+																					Metrics based on stereochemistry
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-stereochemistry/tools-stereochemical-validation/">
+																							Tools for stereochemical validation
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/">
+																			Finding global metrics in the PDB
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/validation-slider/">
+																					Validation slider
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/validation-slider/hands-on-interpreting-the-pdb-validation-slider/">
+																							Hands-on: Interpreting the PDB validation slider
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/the-pdb-validation-report/">
+																					The PDB Validation Report
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/the-pdb-validation-report/what-to-look-for-in-the-validation-report/">
+																							What to look for in the validation report
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/other-important-considerations-for-global-assessment/">
+																			Other important considerations for global assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/summary/">
+																			Summary
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/test-your-knowledge/">
+																			Test your knowledge
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/">
+																	Local quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/visual-inspection/">
+																			Visual inspection
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/visual-inspection/hands-on-ligand-validation/">
+																					Hands-on: Ligand validation
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/specific-aspects-of-local-assessment/">
+																			Specific aspects of local assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/putting-it-all-together/">
+																			Putting it all together
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/other-important-considerations/">
+																			Other important considerations
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/other-important-considerations/hands-on-choosing-the-best-structure-for-your-needs/">
+																					Hands-on: Choosing the best structure for your needs
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/summary/">
+																			Summary
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/test-your-knowledge/">
+																			Test your knowledge
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/key-takeaways/">
+																	Key takeaways
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/test-your-knowledge/">
+																	Crosscheck with a crossword
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/further-reading/">
+																	Further reading
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/acknowledgements/">
+																	Acknowledgements
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/your-feedback/">
+																	Your feedback
+																	
+																</a>
+
+																
+
+															</li>
+															
+														</ul>
+													</div>
+												</div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+
+
+											</div>
+											<!-- Sidebar end -->
+											<div class="acc">
+												<div class="vf-u-margin__top--500"></div>
+												<h1 id="what-to-look-for-in-the-validation-report">What to look for in the validation report</h1>
+
+<p>Each validation report is tailored to the experimental method used (X-ray, cryo-EM, or NMR), but generally includes the following sections:</p>
+
+<h3 id="overall-quality-at-a-glance">Overall quality at a glance</h3>
+
+<p>This section provides a succinct “executive summary” of key global quality indicators, similar to the “Validation Slider” discussed previously. It presents a graphical overview of important metrics (like R-free, Clashscore, Ramachandran outliers, Sidechain outliers, and RSRZ outliers for X-ray, or their equivalents for cryo-EM/NMR), comparing the current structure to all other entries in the PDB, and to those determined by the same technique or at a similar resolution. This is your first quick check for serious overall issues.</p>
+
+<h3 id="entry-composition">Entry composition</h3>
+
+<p>This section summarises the unique molecules in the entry (proteins, nucleic acids, ligands, water) and how they are modelled, including the number of atoms, residues, and any issues like zero occupancy or alternative conformations (which will be discussed in Section 3). For X-ray reports, it also notes the number of atoms modelled with zero occupancy and residues with alternative conformations. For NMR, it details the number of unique molecules and instances, and whether any chains are modelled with a reduced set of atoms (“Trace”).</p>
+
+<h3 id="residue-property-plots">Residue-property plots</h3>
+
+<p>These plots provide a sequence-centric graphical summary of quality information on a per-residue basis for all polymeric chains (protein, DNA, RNA). They are crucial for quickly identifying problematic regions in the linear sequence. The first graphic for a chain summarises the proportions of the various outlier classes displayed in the second graphic. The second graphic shows the sequence view annotated by issues in geometry and inclusion.</p>
+
+<p>And these are colour-coded (as seen below):</p>
+
+<ul>
+  <li>Green: Residues with no geometric quality outliers.</li>
+  <li>Yellow, orange, red: Indicate residues with 1, 2, or 3 types of geometric quality criteria outliers, respectively (e.g., unusual bond lengths, too-close contacts).</li>
+  <li>Red dot (X-ray) / Red diamond (cryo-EM): Marks residues with a poor fit to the experimental electron density (RSRZ outlier for X-ray, or low all-atom inclusion for cryo-EM).</li>
+  <li>Cyan segment (NMR): Indicates residues classified as “ill-defined” within the NMR ensemble (e.g., highly flexible regions that do not adopt a single well-defined conformation).</li>
+  <li>Grey segment: Represents residues present in the sample but not modelled in the final structure.</li>
+</ul>
+
+<div style="max-width: 850px; margin: 0 auto; text-align: center;">
+  <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-12.00.07.png" alt="" width="800" height="700" style="display: block; margin-left: auto; margin-right: auto;" />
+</div>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for a cryo-EM structure (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006VJA" target="_blank" rel="noreferrer noopener">6VJA</a>, Chain C). The colored segments (green, yellow, orange, red) indicate residues with geometric quality outliers. The red diamonds above certain residues mark a poor fit to the EM map (all-atom inclusion &lt; 40%). Stretches of 2 or more consecutive residues without any outlier are shown as a green connector. Residues present in the sample, but not in the model, are shown in grey.</figcaption>
+
+<div style="max-width: 850px; margin: 0 auto; text-align: center;">
+  <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-11.54.16.png" alt="" width="800" height="700" style="display: block; margin-left: auto; margin-right: auto;" />
+</div>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for an X-ray structure with issues (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00001FCC" target="_blank" rel="noreferrer noopener">1FCC</a>, Chain B). The presence of yellow, orange, and red segments, along with a red bar above, indicates residues with geometric problems and/or poor fit to electron density (RSRZ outliers).</figcaption>
+
+<div style="max-width: 850px; margin: 0 auto; text-align: center;">
+  <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-11.48.50.png" alt="" width="800" height="700" style="display: block; margin-left: auto; margin-right: auto;" />
+</div>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for an NMR structure (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006QWR" target="_blank" rel="noreferrer noopener">6QWR</a>, Chain A). This plot includes green, and yellow segments, for geometric outliers, and importantly, cyan segments indicating &#8220;ill-defined&#8221; regions within the NMR ensemble.</figcaption>
+
+<p>In general, the less red, orange, yellow, and grey these plots contain, the better. It is important to realise that residues that are outliers on one or more model-validation criteria could be either errors in the model or reflect genuine features of the structure. Careful analysis of the experimental data is typically required to make the distinction. Outlier residues that are important for structure or function (e.g., enzymatic residues, interface residues, ligand-binding residues) should be inspected extra carefully.</p>
+
+<h3 id="model-quality">Model quality</h3>
+
+<p>This section details the geometric quality of the model, breaking down the global metrics into specific issues.</p>
+
+<ul>
+  <li><strong>Standard geometry</strong>: provides tables summarising bond lengths, bond angles, chirality, and planarity deviations. These tables indicate the RMSZ (Root Mean Squared Z-score) values and the number of outliers (deviations outside a statistically expected range). Individual outliers (e.g., a specific bond that is too long) will be listed in sub-tables.</li>
+  <li><strong>Too-close contacts</strong> (Clashscore details): this section lists every identified atomic clash (atoms packed too closely together, violating physical space). The “clashscore” is a global summary, but here you see the individual problematic contacts. It’s worth noting that MolProbity’s clashscore calculation adds hydrogen atoms to the structure before analysis, which helps identify potential improvements even if hydrogen atoms weren’t explicitly modelled in the original structure.</li>
+  <li><strong>Torsion angles</strong> (Protein backbone, protein sidechains, RNA): provides detailed summaries and lists of outliers for Ramachandran angles, rotamers (protein sidechains), and RNA backbone torsion angles, supporting the global outlier percentages.</li>
+  <li><strong>Ligand geometry:</strong> this is particularly important for small molecules. It assesses bond lengths, angles, chirality, torsions, and rings of bound ligands against the <a href="https://www.ccdc.cam.ac.uk/solutions/software/webcsd/">Cambridge Structural Database (CSD)</a> of small molecule organic structures.
+    <ul>
+      <li>If you are using information about a small molecule ligand in a PDB entry to make functional conclusions about its interactions, then it is important to check the quality of that specific ligand in the validation report. The report will also highlight if a ligand is a “Ligand Of Interest (LOI),” meaning it was specifically flagged by the authors during deposition as central to their research.</li>
+    </ul>
+  </li>
+</ul>
+
+
+												<!-- Navigation Links for Next/Previous Pages -->
+												<div class="vf-u-margin__top--1600"></div>
+												<nav class="vf-pagination" role="navigation" aria-label="Pagination">
+													<ul class="vf-pagination__list">
+														
+														
+
+														
+														
+														
+														
+
+														<!-- Iterate through all pages to find previous and next -->
+														
+
+														<!-- Check course home page -->
+														
+														
+														<!-- Default previous is the course home page, overwritten below if there is an earlier item -->
+														
+														
+														
+														<!-- Check all sections and children -->
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Display Previous and Next links -->
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--previous-page | vf-u-border-color--grey--lightest">
+															<a href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/the-pdb-validation-report/" class="vf-pagination__link" style="display: table;">
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-left-circle-1_1</title>
+																	<path
+																		d="M24,12A12,12,0,1,0,12,24,12.013,12.013,0,0,0,24,12ZM10.293,17.2l-4.5-4.5a1,1,0,0,1,0-1.414l4.5-4.5a1,1,0,1,1,1.414,1.414L9.341,10.571A.25.25,0,0,0,9.518,11H18a1,1,0,0,1,0,2H9.518a.25.25,0,0,0-.177.426l2.366,2.367A1,1,0,0,1,10.293,17.2Z">
+																	</path>
+																</svg>
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">The PDB Validation Report</span>
+															</a>
+														</li>
+														
+
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--next-page | vf-u-border-color--grey--lightest">
+															<a href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/other-important-considerations-for-global-assessment/" class="vf-pagination__link" style="display: table;">
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">Other important considerations for global assessment</span>
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-right-circle-1_1</title>
+																	<path
+																		d="M0,12A12,12,0,1,0,12,0,12.014,12.014,0,0,0,0,12ZM13.707,6.791l4.5,4.5a1,1,0,0,1,0,1.414l-4.5,4.5a1,1,0,0,1-1.414-1.414l2.366-2.367A.25.25,0,0,0,14.482,13H6a1,1,0,1,1,0-2h8.482a.25.25,0,0,0,.177-.427L12.293,8.205a1,1,0,0,1,1.414-1.414Z">
+																	</path>
+																</svg>
+															</a>
+														</li>
+														
+											</div>
+											</nav>
+									</div>
+									</section>
+								</div>
+						</div>
+						</article>
+					</div>
+				</div>
+		</div>
+		</main>
+		<script src="https://assets.emblstatic.net/vf/v2.5.26/scripts/scripts.js"></script>
+	</div>
+
+	</div>
+	<footer class="vf-footer vf-minimal-footer  | vf-u-background-color-ui--dark-grey">
+		<div class="vf-footer__inner">
+			<div class="vf-minimal-footer__intro">
+				<a href="https://www.ebi.ac.uk" class="vf-logo">
+					<img class="vf-logo__image"
+						src="https://stable.visual-framework.dev/assets/vf-minimal-footer/assets/embl-ebi-rgb-all-white.png"
+						alt="EMBL-EBI Logo" loading="eager">
+				</a>
+				<p class="vf-footer__notice">BioInfoTraining-Community - A community driven collaborative platform where members
+					can contribute to the translations of the existing content or submit their specific use cases.</p>
+			</div>
+			<div class="vf-footer__licence">
+				<a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons Attribution 4.0"
+						src="https://trainingcontent.embl.org/themes/custom/ebi_academy/images/CC_BY.png"
+						width="88" height="31"></a>
+				<p class="vf-footer__notice">All materials are free cultural works licensed under a Creative Commons
+					<a class="vf-footer__link vf-u-text-color--white" href="https://creativecommons.org/licenses/by/4.0/">Attribution 4.0
+						International (CC BY 4.0) license</a>, except where further licensing details are provided.</p>
+			</div>
+			<section class="vf-footer__legal vf-grid__col--span-all | vf-grid vf-grid__col-1">
+				<span class="vf-footer__link vf-u-text-color--grey--lightest">Copyright © BioInfoTraining-Community</span>
+				<a class="vf-footer__link vf-u-text-color--white" href="JavaScript:Void(0);">Terms of use</a>
+				<a class="vf-footer__link vf-u-text-color--grey--lightest" href="JavaScript:Void(0);">Contact</a>
+			</section>
+		</div>
+	</footer>
+</body>
+
+</html>

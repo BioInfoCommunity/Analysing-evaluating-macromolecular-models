@@ -1,0 +1,4239 @@
+<html lang="en" dir="ltr">
+
+<head>
+	<meta charset="utf-8" />
+	<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+	
+	
+	
+	<title>Analysing and evaluating macromolecular models | EMBL-EBI Training</title>
+	<link rel="stylesheet" href="https://assets.emblstatic.net/vf/v2.5.26/css/styles.css" type="text/css">
+
+	<link rel="stylesheet" href="https://ebi.emblstatic.net/web_guidelines/EBI-Icon-fonts/v1.3/fonts.css" type="text/css"
+		media="all" />
+	<style>
+		#ebi-hero-background {
+			background-image: url('https://acxngcvroo.cloudimg.io/v7/www.embl.org/files/wp-content/uploads/Online-tutorial.jpg');
+			background-repeat: no-repeat;
+			background-size: cover;
+		}
+
+		.vf-pagination__item {
+			align-self: center;
+			box-sizing: border-box;
+			display: flex;
+			flex-direction: column;
+			justify-content: center;
+			margin: 0 8px;
+			padding: 0px;
+			position: relative;
+		}
+
+		.vf-pagination__item--previous-page {
+			flex-direction: row-reverse;
+		}
+
+		.vf-pagination__item .vf-pagination__link {
+			align-self: center;
+			display: table;
+		}
+
+		.vf-pagination__item svg {
+			flex-grow: 1;
+			fill: #d0d0ce;
+			min-width: 40px;
+			max-width: 40px;
+			margin-left: 5px;
+			margin-right: 5px;
+			display: table-cell;
+		}
+
+		/* Same spacing between paragraphs, lists and headings as the WordPress course pages
+		   (the course landing page keeps the default spacing, as on the original) */
+		.acc:not(.acc--landing) {
+			--vf-stack-margin: 2rem;
+		}
+
+		.vf-footer__licence {
+			display: flex;
+			align-items: center;
+			gap: 16px;
+			margin-block: 16px;
+		}
+
+		.vf-footer__licence p {
+			margin: 0;
+		}
+
+		.acc .vf-box {
+			--vf-stack-margin: 0;
+			border-width: 1px;
+		}
+	</style>
+	<!-- Google tag (gtag.js) -->
+	  <script async src="https://www.googletagmanager.com/gtag/js?id=G-ENPC1BLM6Z"></script>
+	  <script src="https://wwwdev.ebi.ac.uk/training/online/courses/wp-content/plugins/h5p/h5p-php-library/js/h5p-resizer.js" charset="UTF-8"></script>
+	  <script>
+	    window.dataLayer = window.dataLayer || [];
+	    function gtag(){dataLayer.push(arguments);}
+	    gtag('js', new Date());
+	
+	    gtag('config', 'G-ENPC1BLM6Z');
+	  </script>
+</head>
+
+<body class="vf-body">
+	<div class="dialog-off-canvas-main-canvas" data-off-canvas-main-canvas>
+		<span data-protection-message-disable="true"></span>
+		<header id="masthead-black-bar" class="clearfix masthead-black-bar | ebi-header-footer vf-content vf-u-fullbleed">
+		</header>
+		<div class="layout-container">
+			<main class="page-content clearfix" role="main">
+				<div class="visually-hidden">
+					<a id="main-content" tabindex="-1">
+					</a>
+				</div>
+
+				
+				<div class="vf-content">
+					<div>
+						<div id="block-ebi-academy-content--89">
+							<div id="ebi-hero-background" style="">
+								<div class="vf-body">
+									<section class="vf-hero | vf-u-fullbleed" style="background:none;">
+										<div class="vf-hero__content | vf-box | vf-stack vf-stack--400" style="min-width:350px">
+											<p class="vf-hero__kicker"><span style="text-transform:uppercase">Online tutorial</span></p>
+											<h2 id="course_title" class="vf-hero__heading">Analysing and evaluating macromolecular models</h2>
+											<p class="vf-hero__subheading">Model quality assessment</p>
+										</div>
+									</section>
+								</div>
+							</div>
+							<article data-history-node-id="2555" role="article">
+								<div data-history-node-id="2555" role="article">
+									<div class="vf-body published">
+										<div class="vf-u-margin__top--500"></div>
+										<section class="embl-grid">
+											<div class="embl-training__sidebar">
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													<a class="vf-link vf-link--primary" href="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/">&larr; Back to EMBL-EBI Training</a>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<figure class="vf-figure ebi-academy-book-cover-image">
+
+													<img class="vf-figure__image"
+														src="" alt="">
+
+												</figure>
+												<div class="vf-u-margin__top--500"></div>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">
+													Time to complete: </p>
+												<p class="vf-u-type__text-body--3 vf-u-margin--0">3 hours</p>
+												</p>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom--xs">
+													Written by:</p>
+												<div class="vf-u-margin__top--100"></div>
+												<ul class="vf-list vf-list--compact vf-u-margin__bottom-md">
+													
+													
+
+													
+													<li class="vf-list__item">
+														
+														Paulyna Gabriela Magana Gomez
+														
+														
+													</li>
+													
+												</ul>
+												
+
+												
+												<p class="vf-u-type__text-body--3 vf-u-margin--0 vf-u-margin__bottom-md">
+													Last reviewed: July 2025</p>
+												</p>
+												<div class="vf-u-margin__top--500"></div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+												<!-- Navigation -->
+												
+												
+
+												<div class="vf-tree" data-vf-js-tree aria-expanded="true"
+													data-vf-js-button-hidden-open-text="Open Tree"
+													data-vf-js-button-hidden-close-text="Close Tree" style="height:auto">
+													<div class="vf-tree__inner">
+														<ul class="vf-tree__list vf-tree__list--1 | vf-list" aria-role="tree">
+
+															<!-- Course overview -->
+															<li class="vf-tree__item">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/">
+																	Analysing and evaluating macromolecular models
+																</a>
+															</li>
+															<!--  -->
+															
+															
+
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/">
+																	Introduction to model quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/">
+																			Types of models and their sources
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/experimental/">
+																					Experimental methods
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/computational-methods/">
+																					Computational models
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/test-your-knowledge/">
+																					Test your knowledge
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/">
+																	Global quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/global-vs-local-assessment/">
+																			Global vs. Local assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/">
+																			Key global validation metrics
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/">
+																					Key metrics based on experimental data fit
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-metrics-x-ray/">
+																							For X-ray crystallography structures
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-thing-cryoem/">
+																							For cryo-EM models
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-things-nmr/">
+																							For NMR models
+																						</a>
+																					</li>
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-experimental-data-fit/key-things-alphafold/">
+																							For AlphaFold models
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-stereochemistry/">
+																					Metrics based on stereochemistry
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/key-global-validation-metrics/metrics-based-on-stereochemistry/tools-stereochemical-validation/">
+																							Tools for stereochemical validation
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/">
+																			Finding global metrics in the PDB
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/validation-slider/">
+																					Validation slider
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/validation-slider/hands-on-interpreting-the-pdb-validation-slider/">
+																							Hands-on: Interpreting the PDB validation slider
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/the-pdb-validation-report/">
+																					The PDB Validation Report
+																					
+																					<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																						<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																							Open Tree
+																						</p>
+																						<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																							<path
+																								d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																						</svg>
+																					</button>
+																					
+																				</a>
+
+																				
+																				<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--4 | vf-list"
+																					aria-role="group">
+																					
+																					<li class="vf-tree__item">
+																						<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/finding-global-metrics-in-the-pdb/the-pdb-validation-report/what-to-look-for-in-the-validation-report/">
+																							What to look for in the validation report
+																						</a>
+																					</li>
+																					
+																				</ul>
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/other-important-considerations-for-global-assessment/">
+																			Other important considerations for global assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/summary/">
+																			Summary
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/global-quality-assessment/test-your-knowledge/">
+																			Test your knowledge
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/">
+																	Local quality assessment
+																	
+																	<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																		<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																			Open Tree
+																		</p>
+																		<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																			<path
+																				d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																		</svg>
+																	</button>
+																	
+																</a>
+
+																
+																<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--2 | vf-list"
+																	aria-role="group">
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/visual-inspection/">
+																			Visual inspection
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/visual-inspection/hands-on-ligand-validation/">
+																					Hands-on: Ligand validation
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/specific-aspects-of-local-assessment/">
+																			Specific aspects of local assessment
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/putting-it-all-together/">
+																			Putting it all together
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/other-important-considerations/">
+																			Other important considerations
+																			
+																			<button class="vf-button vf-tree__button" data-vf-js-tree--button>
+																				<p data-vf-js-tree-button-hidden-text class="vf-u-sr-only">
+																					Open Tree
+																				</p>
+																				<svg aria-hidden="true" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24">
+																					<path
+																						d="M19.5,12a2.3,2.3,0,0,1-.78,1.729L7.568,23.54a1.847,1.847,0,0,1-2.439-2.773l9.752-8.579a.25.25,0,0,0,0-.376L5.129,3.233A1.847,1.847,0,0,1,7.568.46l11.148,9.808A2.31,2.31,0,0,1,19.5,12Z" />
+																				</svg>
+																			</button>
+																			
+																		</a>
+
+																		
+																		<ul class="vf-tree__list vf-tree__list--additional vf-tree__list--3 | vf-list"
+																			aria-role="group">
+																			
+																			<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																				aria-role="treeitem" aria-expanded="">
+																				<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/other-important-considerations/hands-on-choosing-the-best-structure-for-your-needs/">
+																					Hands-on: Choosing the best structure for your needs
+																					
+																				</a>
+
+																				
+																			</li>
+																			
+																		</ul>
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/summary/">
+																			Summary
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																	<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																		aria-role="treeitem" aria-expanded="">
+																		<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/local-quality-assessment/test-your-knowledge/">
+																			Test your knowledge
+																			
+																		</a>
+
+																		
+
+																	</li>
+																	
+																</ul>
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/key-takeaways/">
+																	Key takeaways
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/test-your-knowledge/">
+																	Crosscheck with a crossword
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/further-reading/">
+																	Further reading
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/acknowledgements/">
+																	Acknowledgements
+																	
+																</a>
+
+																
+
+															</li>
+															
+															<li class="vf-tree__item" data-vf-js-tree--collapsed="true" data-vf-js-tree
+																aria-role="treeitem" aria-expanded="">
+																<a class="vf-tree__link" href="/Analysing-evaluating-macromolecular-models/en/your-feedback/">
+																	Your feedback
+																	
+																</a>
+
+																
+
+															</li>
+															
+														</ul>
+													</div>
+												</div>
+												<hr class="vf-divider vf-u-margin__bottom-md">
+
+
+											</div>
+											<!-- Sidebar end -->
+											<div class="acc">
+												<div class="vf-u-margin__top--500"></div>
+												<h1 id="experimental-methods">Experimental methods</h1>
+
+<p>Experimental models are built directly from physical data collected from the macromolecule itself using sophisticated experimental techniques. These techniques provide raw data that is then processed computationally to produce a 3D model. Macromolecular models deposited in the Protein Data Bank (<a href="https://www.wwpdb.org/">wwPDB</a>) originate from diverse methodologies, each with its own characteristics, strengths, and limitations.</p>
+
+<p>The three major experimental techniques used to determine macromolecular structures are:</p>
+
+<h3 id="x-ray-crystallography">X-ray crystallography</h3>
+
+<p>This technique requires growing highly ordered crystals of the macromolecule. When X-rays are shone on the crystals, they scatter (diffract) off the electrons of the atoms in a specific pattern, known as a diffraction pattern. By analysing this diffraction pattern using complex computational methods, researchers can reconstruct an electron density map of the molecule within the crystal. This 3D map shows where electrons are concentrated, allowing researchers to build a 3D model by placing atoms (representing amino acids or nucleotides) into the density. The process is iterative: a preliminary model helps generate a map, which is then used to improve the model, and so on, until no further significant improvements can be made.</p>
+
+<p>X-ray crystallography can often provide very high-resolution models, showing atomic details, but successfully obtaining well-diffracting crystals can be challenging for some macromolecules.</p>
+
+<div class="molstar-viewer">
+    <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-around; /* Adjust as needed */
+            flex-wrap: wrap; /* Allow items to wrap to the next line */
+        }
+        .item {
+            flex: 1;
+            margin: 5px; /* Adjust margin as needed */
+            text-align: center; /* Center text within each item */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center content horizontally */
+        }
+        #app {
+            height: 500px;
+            width: 500px;
+            position: relative;
+        }
+        .item .text {
+            text-align: center; /* Center the text */
+            margin-top: 5px; /* Adjust margin as needed */
+        }
+        .item h5 {
+          text-align: center;
+          margin-block-start: 0.5em !important;;
+          margin-block-end: 0.5em !important;;
+      }
+        .msp-plugin small {
+          display: initial !important;
+          color: inherit !important;
+    }
+  </style>
+  <div class="container">
+    <div class="item">
+        <div id="app" class="app"></div>
+        <div id="text">
+          <h5>Electron density map for a tyrosine residue (PDB ID: <a href="https://www.ebi.ac.uk/pdbe/entry/pdb/3hyd" target="_blank" rel="noreferrer noopener">3HYD</a>)</h5>
+          <p style="text-align: center; margin-top: 5px; margin-left:20px; margin-right:20px; font-size: 16px; color: #54585a;">
+            The blue mesh represents the 2mFo-DFc electron density, which ideally surrounds all atoms of the fitted model, confirming their placement based on experimental data.</p>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="https://molstar.org/viewer/molstar.js"></script>
+    <script type="text/javascript">
+        const state = //FROM HERE//
+        {
+  "timestamp": 1750323000318,
+  "version": "4.18.0",
+  "current": "vo6w0R_O5V24j_OX8QLr5w",
+  "playback": {
+    "isPlaying": false,
+    "nextSnapshotDelayInMs": 1500
+  },
+  "entries": [
+    {
+      "timestamp": 1750323000314,
+      "snapshot": {
+        "id": "vo6w0R_O5V24j_OX8QLr5w",
+        "data": {
+          "tree": {
+            "transforms": [
+              {
+                "parent": "-=root=-",
+                "transformer": "build-in.root",
+                "params": {},
+                "ref": "-=root=-",
+                "version": "m9X4IuBSCiwSqTBPigPuLw"
+              },
+              {
+                "parent": "-=root=-",
+                "transformer": "ms-plugin.download",
+                "params": {
+                  "url": {
+                    "kind": "url",
+                    "id": "jcOu5b1uJXV47U7DQT9Qtw",
+                    "url": "https://www.ebi.ac.uk/pdbe/entry-files/download/3hyd.bcif"
+                  },
+                  "label": "PDBe: 3hyd (updated cif)",
+                  "isBinary": true
+                },
+                "state": {
+                  "isGhost": true
+                },
+                "ref": "sIt-J-qAAklUToVnl023wg",
+                "version": "ZCSfti2SReCFqsnRj5QlaA"
+              },
+              {
+                "parent": "sIt-J-qAAklUToVnl023wg",
+                "transformer": "ms-plugin.parse-cif",
+                "params": {},
+                "state": {
+                  "isGhost": true
+                },
+                "ref": "het2-de8VRUQ35ZD5U5LNg",
+                "version": "M3YaLZLEWULdnnAjrucP2w"
+              },
+              {
+                "parent": "het2-de8VRUQ35ZD5U5LNg",
+                "transformer": "ms-plugin.trajectory-from-mmcif",
+                "params": {},
+                "ref": "38oxqIVF6WrVJr5gGOXnaw",
+                "version": "O5IbHg1sfySMri8AC-nBxw"
+              },
+              {
+                "parent": "38oxqIVF6WrVJr5gGOXnaw",
+                "transformer": "ms-plugin.model-from-trajectory",
+                "params": {
+                  "modelIndex": 0
+                },
+                "ref": "6uXUjiBu2XYj9UMxsWU8kw",
+                "version": "jzLa1t4XMMUv10Mot3Io5Q"
+              },
+              {
+                "parent": "6uXUjiBu2XYj9UMxsWU8kw",
+                "transformer": "ms-plugin.custom-model-properties",
+                "params": {
+                  "autoAttach": [
+                    "sifts_sequence_mapping"
+                  ],
+                  "properties": {
+                    "asym_id_offset": {
+                      "value": {
+                        "auth": 0,
+                        "label": 0
+                      }
+                    },
+                    "index": {
+                      "value": 0
+                    },
+                    "max_index": {
+                      "value": 0
+                    },
+                    "sifts_sequence_mapping": {},
+                    "pdbe_structure_quality_report": {
+                      "serverUrl": "https://www.ebi.ac.uk/pdbe/api/validation/residuewise_outlier_summary/entry/"
+                    },
+                    "rcsb_validation_report": {
+                      "source": {
+                        "name": "server",
+                        "params": {
+                          "baseUrl": "https://files.rcsb.org/pub/pdb/validation_reports"
+                        }
+                      }
+                    },
+                    "mvs-is-mvs-model": {
+                      "isMvs": false
+                    },
+                    "mvs-annotations": {
+                      "annotations": []
+                    }
+                  }
+                },
+                "ref": "Td_6jE82uShyL4_u6eackg",
+                "version": "UEWi1_uvjNDt0ZkgQ0FSkQ"
+              },
+              {
+                "parent": "Td_6jE82uShyL4_u6eackg",
+                "transformer": "ms-plugin.structure-from-model",
+                "params": {
+                  "type": {
+                    "name": "assembly",
+                    "params": {
+                      "id": "1",
+                      "dynamicBonds": false
+                    }
+                  }
+                },
+                "ref": "TCdCfvQoFvnww9k7sPkZYg",
+                "version": "Z7gISC0AXnc8FoCMoiMGbw"
+              },
+              {
+                "parent": "TCdCfvQoFvnww9k7sPkZYg",
+                "transformer": "ms-plugin.custom-structure-properties",
+                "params": {
+                  "autoAttach": [],
+                  "properties": {
+                    "index": {
+                      "value": 0
+                    },
+                    "max_index": {
+                      "value": 0
+                    },
+                    "molstar_accessible_surface_area": {
+                      "numberOfSpherePoints": 92,
+                      "probeSize": 1.4,
+                      "nonPolymer": false,
+                      "traceOnly": false
+                    },
+                    "molstar_computed_interactions": {
+                      "providers": {
+                        "ionic": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "pi-stacking": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 5.5,
+                            "offsetMax": 2,
+                            "angleDevMax": 30
+                          }
+                        },
+                        "cation-pi": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 6,
+                            "offsetMax": 2
+                          }
+                        },
+                        "halogen-bonds": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 4,
+                            "angleMax": 30
+                          }
+                        },
+                        "hydrogen-bonds": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 3.5,
+                            "backbone": true,
+                            "accAngleDevMax": 45,
+                            "ignoreHydrogens": false,
+                            "donAngleDevMax": 45,
+                            "accOutOfPlaneAngleMax": 90,
+                            "donOutOfPlaneAngleMax": 45,
+                            "water": false,
+                            "sulfurDistanceMax": 4.1
+                          }
+                        },
+                        "weak-hydrogen-bonds": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "hydrophobic": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "metal-coordination": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 3
+                          }
+                        }
+                      },
+                      "contacts": {
+                        "lineOfSightDistFactor": 1
+                      }
+                    },
+                    "molstar_computed_secondary_structure": {
+                      "type": {
+                        "name": "auto",
+                        "params": {}
+                      }
+                    },
+                    "molstar_computed_valence_model": {
+                      "assignCharge": "auto",
+                      "assignH": "auto"
+                    },
+                    "molstar_struct_symmetry": {
+                      "serverType": "rcsb",
+                      "serverUrl": "https://data.rcsb.org/graphql",
+                      "symmetryIndex": 0
+                    },
+                    "mvs-custom-tooltips": {
+                      "tooltips": []
+                    },
+                    "mvs-annotation-tooltips": {
+                      "tooltips": []
+                    }
+                  }
+                },
+                "ref": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "version": "Oqw5rJ0WoRr41KFJC9pgHQ"
+              },
+              {
+                "parent": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "transformer": "ms-plugin.structure-component",
+                "params": {
+                  "type": {
+                    "name": "static",
+                    "params": "all"
+                  },
+                  "nullIfEmpty": true,
+                  "label": ""
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-component-static-all"
+                ],
+                "ref": "nyvWkeIOyfi7jZ3YiV3HNw",
+                "version": "aqU9vM1ZgPJejpzymxBQeA"
+              },
+              {
+                "parent": "nyvWkeIOyfi7jZ3YiV3HNw",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "ball-and-stick",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.1,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": false,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 0,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic"
+                      ],
+                      "includeParent": false,
+                      "sizeFactor": 0.15,
+                      "solidInterior": true,
+                      "clipPrimitive": false,
+                      "approximate": false,
+                      "alphaThickness": 0,
+                      "lodLevels": [],
+                      "detail": 0,
+                      "ignoreHydrogens": false,
+                      "ignoreHydrogensVariant": "all",
+                      "traceOnly": false,
+                      "tryUseImpostor": true,
+                      "stride": 1,
+                      "sizeAspectRatio": 0.6666666666666666,
+                      "colorMode": "default",
+                      "linkScale": 0.45,
+                      "linkSpacing": 1,
+                      "linkCap": false,
+                      "aromaticScale": 0.3,
+                      "aromaticSpacing": 1.5,
+                      "aromaticDashCount": 2,
+                      "dashCount": 4,
+                      "dashScale": 0.8,
+                      "dashCap": true,
+                      "stubCap": true,
+                      "radialSegments": 16,
+                      "includeTypes": [
+                        "covalent",
+                        "metal-coordination",
+                        "hydrogen-bond",
+                        "disulfide",
+                        "aromatic",
+                        "computed"
+                      ],
+                      "excludeTypes": [],
+                      "aromaticBonds": true,
+                      "multipleBonds": "symmetric",
+                      "adjustCylinderLength": false,
+                      "visuals": [
+                        "element-sphere",
+                        "intra-bond",
+                        "inter-bond"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "element-symbol",
+                    "params": {
+                      "carbonColor": {
+                        "name": "chain-id",
+                        "params": {
+                          "asymId": "auth",
+                          "palette": {
+                            "name": "colors",
+                            "params": {
+                              "list": {
+                                "kind": "set",
+                                "colors": [
+                                  1810039,
+                                  14245634,
+                                  7696563,
+                                  15149450,
+                                  6727198,
+                                  15117058,
+                                  10909213,
+                                  6710886,
+                                  14948892,
+                                  3636920,
+                                  5091146,
+                                  9981603,
+                                  16744192,
+                                  16777011,
+                                  10901032,
+                                  16220607,
+                                  10066329,
+                                  6734501,
+                                  16551266,
+                                  9281739,
+                                  15174339,
+                                  10934356,
+                                  16767279,
+                                  15058068,
+                                  11776947
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "saturation": 0,
+                      "lightness": 0.2,
+                      "colors": {
+                        "name": "default",
+                        "params": {}
+                      }
+                    }
+                  },
+                  "sizeTheme": {
+                    "name": "physical",
+                    "params": {
+                      "scale": 1
+                    }
+                  }
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "all"
+                ],
+                "ref": "YtKxT_pv3fOQTN7a8Hub7g",
+                "version": "gdozEmhNBB3svJaB8M4tWg"
+              },
+              {
+                "parent": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "transformer": "ms-plugin.create-volume-streaming-info",
+                "params": {
+                  "serverUrl": "https://www.ebi.ac.uk/pdbe/densities",
+                  "entries": [
+                    {
+                      "dataId": "3hyd",
+                      "source": {
+                        "name": "x-ray",
+                        "params": {}
+                      }
+                    }
+                  ]
+                },
+                "tags": [
+                  "volume-streaming-info"
+                ],
+                "ref": "XY7T3iyBvcvbItGD910Rmw",
+                "version": "_NfbPzYYJcbctzz5zgLCdg"
+              },
+              {
+                "parent": "XY7T3iyBvcvbItGD910Rmw",
+                "transformer": "ms-plugin.create-volume-streaming-behavior",
+                "params": {
+                  "entry": {
+                    "name": "3hyd",
+                    "params": {
+                      "view": {
+                        "name": "selection-box",
+                        "params": {
+                          "radius": 5,
+                          "bottomLeft": [
+                            12.808,
+                            5.881,
+                            -0.705
+                          ],
+                          "topRight": [
+                            20.024,
+                            9.113,
+                            4.445
+                          ]
+                        }
+                      },
+                      "detailLevel": 0,
+                      "channels": {
+                        "2fo-fc": {
+                          "isoValue": {
+                            "kind": "relative",
+                            "relativeValue": 1.5
+                          },
+                          "color": 3367602,
+                          "wireframe": false,
+                          "opacity": 0.3
+                        },
+                        "fo-fc(+ve)": {
+                          "isoValue": {
+                            "kind": "relative",
+                            "relativeValue": 3
+                          },
+                          "color": 3390259,
+                          "wireframe": false,
+                          "opacity": 0.3
+                        },
+                        "fo-fc(-ve)": {
+                          "isoValue": {
+                            "kind": "relative",
+                            "relativeValue": -3
+                          },
+                          "color": 12268339,
+                          "wireframe": false,
+                          "opacity": 0.3
+                        }
+                      }
+                    }
+                  }
+                },
+                "ref": "wP6VCt-dRXV1pumjDLNgBw",
+                "version": "3ZVvCeG3Az6Tt7negeF1NQ"
+              },
+              {
+                "parent": "wP6VCt-dRXV1pumjDLNgBw",
+                "transformer": "ms-plugin.create-volume-streaming-visual",
+                "params": {
+                  "channel": "2fo-fc"
+                },
+                "state": {
+                  "isGhost": true
+                },
+                "tags": [
+                  "2fo-fc"
+                ],
+                "ref": "JMoZ2nSKVyraj012jK7d-A",
+                "version": "y-bEnvugJ1E-XGuQz2N1Gw"
+              },
+              {
+                "parent": "wP6VCt-dRXV1pumjDLNgBw",
+                "transformer": "ms-plugin.create-volume-streaming-visual",
+                "params": {
+                  "channel": "fo-fc(+ve)"
+                },
+                "state": {
+                  "isGhost": true
+                },
+                "tags": [
+                  "fo-fc(+ve)"
+                ],
+                "ref": "M97ODW6Tz9MrsWt6ops3hg",
+                "version": "XZGUp5_pixZg9lZ_XEGAhQ"
+              },
+              {
+                "parent": "wP6VCt-dRXV1pumjDLNgBw",
+                "transformer": "ms-plugin.create-volume-streaming-visual",
+                "params": {
+                  "channel": "fo-fc(-ve)"
+                },
+                "state": {
+                  "isGhost": true
+                },
+                "tags": [
+                  "fo-fc(-ve)"
+                ],
+                "ref": "o9l7Dtk7PLmNiVFKiHX2QQ",
+                "version": "bmiZ9u8Sjg0gwcjtvgQXLQ"
+              },
+              {
+                "parent": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "transformer": "ms-plugin.structure-selection-from-bundle",
+                "params": {
+                  "bundle": {
+                    "hash": 1076073288,
+                    "elements": [
+                      {
+                        "groupedUnits": [
+                          [
+                            2
+                          ]
+                        ],
+                        "set": [],
+                        "ranges": [
+                          92,
+                          112
+                        ]
+                      }
+                    ]
+                  },
+                  "label": "[Focus] Target"
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-focus-target-sel"
+                ],
+                "ref": "FQEh0-aXqKMt3WUzK34brg",
+                "version": "t565kB1UJzIemZeGDh9FEQ"
+              },
+              {
+                "parent": "FQEh0-aXqKMt3WUzK34brg",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "ball-and-stick",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.1,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": true,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 0,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic"
+                      ],
+                      "includeParent": false,
+                      "sizeFactor": 0.22,
+                      "solidInterior": true,
+                      "clipPrimitive": false,
+                      "approximate": false,
+                      "alphaThickness": 0,
+                      "lodLevels": [],
+                      "detail": 0,
+                      "ignoreHydrogens": false,
+                      "ignoreHydrogensVariant": "all",
+                      "traceOnly": false,
+                      "tryUseImpostor": true,
+                      "stride": 1,
+                      "sizeAspectRatio": 0.73,
+                      "colorMode": "default",
+                      "linkScale": 0.45,
+                      "linkSpacing": 1,
+                      "linkCap": false,
+                      "aromaticScale": 0.3,
+                      "aromaticSpacing": 1.5,
+                      "aromaticDashCount": 2,
+                      "dashCount": 4,
+                      "dashScale": 0.8,
+                      "dashCap": true,
+                      "stubCap": true,
+                      "radialSegments": 16,
+                      "includeTypes": [
+                        "covalent",
+                        "metal-coordination",
+                        "hydrogen-bond",
+                        "disulfide",
+                        "aromatic",
+                        "computed"
+                      ],
+                      "excludeTypes": [
+                        "hydrogen-bond",
+                        "metal-coordination"
+                      ],
+                      "aromaticBonds": false,
+                      "multipleBonds": "off",
+                      "adjustCylinderLength": true,
+                      "visuals": [
+                        "element-sphere",
+                        "intra-bond",
+                        "inter-bond"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "element-symbol",
+                    "params": {
+                      "carbonColor": {
+                        "name": "chain-id",
+                        "params": {
+                          "asymId": "auth",
+                          "palette": {
+                            "name": "colors",
+                            "params": {
+                              "list": {
+                                "kind": "set",
+                                "colors": [
+                                  1810039,
+                                  14245634,
+                                  7696563,
+                                  15149450,
+                                  6727198,
+                                  15117058,
+                                  10909213,
+                                  6710886,
+                                  14948892,
+                                  3636920,
+                                  5091146,
+                                  9981603,
+                                  16744192,
+                                  16777011,
+                                  10901032,
+                                  16220607,
+                                  10066329,
+                                  6734501,
+                                  16551266,
+                                  9281739,
+                                  15174339,
+                                  10934356,
+                                  16767279,
+                                  15058068,
+                                  11776947
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "saturation": 0,
+                      "lightness": 0.2,
+                      "colors": {
+                        "name": "default",
+                        "params": {}
+                      }
+                    }
+                  },
+                  "sizeTheme": {
+                    "name": "physical",
+                    "params": {
+                      "scale": 1
+                    }
+                  }
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-focus-target-repr"
+                ],
+                "ref": "ebW20B4UC4m0CDbBLHEXKA",
+                "version": "X79bFmDet3hTJngZriFrOQ"
+              },
+              {
+                "parent": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "transformer": "ms-plugin.structure-selection-from-expression",
+                "params": {
+                  "expression": {
+                    "head": {
+                      "name": "structure-query.modifier.include-surroundings"
+                    },
+                    "args": {
+                      "0": {
+                        "head": {
+                          "name": "internal.generator.bundle"
+                        },
+                        "args": {
+                          "elements": {
+                            "head": {
+                              "name": "core.type.list"
+                            },
+                            "args": [
+                              {
+                                "head": {
+                                  "name": "internal.generator.bundle-element"
+                                },
+                                "args": {
+                                  "groupedUnits": {
+                                    "head": {
+                                      "name": "core.type.list"
+                                    },
+                                    "args": [
+                                      {
+                                        "head": {
+                                          "name": "core.type.list"
+                                        },
+                                        "args": [
+                                          2
+                                        ]
+                                      }
+                                    ]
+                                  },
+                                  "ranges": {
+                                    "head": {
+                                      "name": "core.type.list"
+                                    },
+                                    "args": [
+                                      92,
+                                      112
+                                    ]
+                                  },
+                                  "set": {
+                                    "head": {
+                                      "name": "core.type.list"
+                                    },
+                                    "args": []
+                                  }
+                                }
+                              }
+                            ]
+                          }
+                        }
+                      },
+                      "radius": 5,
+                      "as-whole-residues": true
+                    }
+                  },
+                  "label": "[Focus] Surroundings (5 Å)"
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-focus-surr-sel"
+                ],
+                "ref": "z62SLENjYyVn2Z13zpq3Xw",
+                "version": "Dh-s4-ICOCeqw4Gd85ocdA"
+              },
+              {
+                "parent": "z62SLENjYyVn2Z13zpq3Xw",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "ball-and-stick",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.1,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": false,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 0,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic"
+                      ],
+                      "includeParent": false,
+                      "sizeFactor": 0.16,
+                      "solidInterior": true,
+                      "clipPrimitive": false,
+                      "approximate": false,
+                      "alphaThickness": 0,
+                      "lodLevels": [],
+                      "detail": 0,
+                      "ignoreHydrogens": false,
+                      "ignoreHydrogensVariant": "all",
+                      "traceOnly": false,
+                      "tryUseImpostor": true,
+                      "stride": 1,
+                      "sizeAspectRatio": 0.6666666666666666,
+                      "colorMode": "default",
+                      "linkScale": 0.45,
+                      "linkSpacing": 1,
+                      "linkCap": false,
+                      "aromaticScale": 0.3,
+                      "aromaticSpacing": 1.5,
+                      "aromaticDashCount": 2,
+                      "dashCount": 4,
+                      "dashScale": 0.8,
+                      "dashCap": true,
+                      "stubCap": true,
+                      "radialSegments": 16,
+                      "includeTypes": [
+                        "covalent",
+                        "metal-coordination",
+                        "hydrogen-bond",
+                        "disulfide",
+                        "aromatic",
+                        "computed"
+                      ],
+                      "excludeTypes": [
+                        "hydrogen-bond",
+                        "metal-coordination"
+                      ],
+                      "aromaticBonds": true,
+                      "multipleBonds": "symmetric",
+                      "adjustCylinderLength": false,
+                      "visuals": [
+                        "element-sphere",
+                        "intra-bond",
+                        "inter-bond"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "element-symbol",
+                    "params": {
+                      "carbonColor": {
+                        "name": "chain-id",
+                        "params": {
+                          "asymId": "auth",
+                          "palette": {
+                            "name": "colors",
+                            "params": {
+                              "list": {
+                                "kind": "set",
+                                "colors": [
+                                  1810039,
+                                  14245634,
+                                  7696563,
+                                  15149450,
+                                  6727198,
+                                  15117058,
+                                  10909213,
+                                  6710886,
+                                  14948892,
+                                  3636920,
+                                  5091146,
+                                  9981603,
+                                  16744192,
+                                  16777011,
+                                  10901032,
+                                  16220607,
+                                  10066329,
+                                  6734501,
+                                  16551266,
+                                  9281739,
+                                  15174339,
+                                  10934356,
+                                  16767279,
+                                  15058068,
+                                  11776947
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "saturation": 0,
+                      "lightness": 0.2,
+                      "colors": {
+                        "name": "default",
+                        "params": {}
+                      }
+                    }
+                  },
+                  "sizeTheme": {
+                    "name": "physical",
+                    "params": {
+                      "scale": 1
+                    }
+                  }
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-focus-surr-repr"
+                ],
+                "ref": "8j4lzqVPFr04AVGIWs7Kwg",
+                "version": "bve2SSfMMl1gd11lrOIePg"
+              },
+              {
+                "parent": "z62SLENjYyVn2Z13zpq3Xw",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "interactions",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.2,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": false,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 0,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic"
+                      ],
+                      "includeParent": false,
+                      "linkScale": 0.45,
+                      "linkSpacing": 1,
+                      "linkCap": false,
+                      "aromaticScale": 0.3,
+                      "aromaticSpacing": 1.5,
+                      "aromaticDashCount": 2,
+                      "dashCount": 6,
+                      "dashScale": 0.4,
+                      "dashCap": true,
+                      "stubCap": true,
+                      "radialSegments": 16,
+                      "colorMode": "default",
+                      "sizeFactor": 0.2,
+                      "ignoreHydrogens": false,
+                      "ignoreHydrogensVariant": "all",
+                      "parentDisplay": "stub",
+                      "visuals": [
+                        "intra-unit",
+                        "inter-unit"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "interaction-type",
+                    "params": {}
+                  },
+                  "sizeTheme": {
+                    "name": "uniform",
+                    "params": {
+                      "value": 1
+                    }
+                  }
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "tags": [
+                  "structure-focus-surr-nci-repr"
+                ],
+                "ref": "f6XRhC1RF0O6UWKpA86caQ",
+                "version": "k2g8vfIkFHQLpuf2kuuqJg"
+              },
+              {
+                "parent": "V2cv3cc1KPDH4zdj6PaxLQ",
+                "transformer": "ms-plugin.structure-component",
+                "params": {
+                  "type": {
+                    "name": "bundle",
+                    "params": {
+                      "hash": 1076073288,
+                      "elements": [
+                        {
+                          "groupedUnits": [
+                            [
+                              2
+                            ]
+                          ],
+                          "set": [],
+                          "ranges": [
+                            92,
+                            112
+                          ]
+                        }
+                      ]
+                    }
+                  },
+                  "nullIfEmpty": true,
+                  "label": "residue"
+                },
+                "tags": [
+                  "structure-component-2Bd7m-OvXQV9yrJvpgA7JQ"
+                ],
+                "ref": "lT0kQsYd4l-9QXvmafe-Tg",
+                "version": "_EY0Oh9RsoAf3UBRpgXKZw"
+              },
+              {
+                "parent": "lT0kQsYd4l-9QXvmafe-Tg",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "ball-and-stick",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.1,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": false,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 0,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic"
+                      ],
+                      "includeParent": false,
+                      "sizeFactor": 0.15,
+                      "solidInterior": true,
+                      "clipPrimitive": false,
+                      "approximate": false,
+                      "alphaThickness": 0,
+                      "lodLevels": [],
+                      "detail": 0,
+                      "ignoreHydrogens": false,
+                      "ignoreHydrogensVariant": "all",
+                      "traceOnly": false,
+                      "tryUseImpostor": true,
+                      "stride": 1,
+                      "sizeAspectRatio": 0.6666666666666666,
+                      "colorMode": "default",
+                      "linkScale": 0.45,
+                      "linkSpacing": 1,
+                      "linkCap": false,
+                      "aromaticScale": 0.3,
+                      "aromaticSpacing": 1.5,
+                      "aromaticDashCount": 2,
+                      "dashCount": 4,
+                      "dashScale": 0.8,
+                      "dashCap": true,
+                      "stubCap": true,
+                      "radialSegments": 16,
+                      "includeTypes": [
+                        "covalent",
+                        "metal-coordination",
+                        "hydrogen-bond",
+                        "disulfide",
+                        "aromatic",
+                        "computed"
+                      ],
+                      "excludeTypes": [],
+                      "aromaticBonds": true,
+                      "multipleBonds": "symmetric",
+                      "adjustCylinderLength": false,
+                      "visuals": [
+                        "element-sphere",
+                        "intra-bond",
+                        "inter-bond"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "element-symbol",
+                    "params": {
+                      "carbonColor": {
+                        "name": "chain-id",
+                        "params": {
+                          "asymId": "auth",
+                          "palette": {
+                            "name": "colors",
+                            "params": {
+                              "list": {
+                                "kind": "set",
+                                "colors": [
+                                  1810039,
+                                  14245634,
+                                  7696563,
+                                  15149450,
+                                  6727198,
+                                  15117058,
+                                  10909213,
+                                  6710886,
+                                  14948892,
+                                  3636920,
+                                  5091146,
+                                  9981603,
+                                  16744192,
+                                  16777011,
+                                  10901032,
+                                  16220607,
+                                  10066329,
+                                  6734501,
+                                  16551266,
+                                  9281739,
+                                  15174339,
+                                  10934356,
+                                  16767279,
+                                  15058068,
+                                  11776947
+                                ]
+                              }
+                            }
+                          }
+                        }
+                      },
+                      "saturation": 0,
+                      "lightness": 0.2,
+                      "colors": {
+                        "name": "default",
+                        "params": {}
+                      }
+                    }
+                  },
+                  "sizeTheme": {
+                    "name": "physical",
+                    "params": {
+                      "scale": 1
+                    }
+                  }
+                },
+                "ref": "bst_pEX-WTTx7_q3HEzw1Q",
+                "version": "LNpuu3UXYkJKfj1A2zI_8g"
+              },
+              {
+                "parent": "Td_6jE82uShyL4_u6eackg",
+                "transformer": "ms-plugin.model-unitcell-3d",
+                "params": {
+                  "alpha": 1,
+                  "quality": "auto",
+                  "material": {
+                    "metalness": 0,
+                    "roughness": 1,
+                    "bumpiness": 0
+                  },
+                  "clip": {
+                    "variant": "pixel",
+                    "objects": []
+                  },
+                  "emissive": 0,
+                  "density": 0.2,
+                  "instanceGranularity": false,
+                  "lod": [
+                    0,
+                    0,
+                    0
+                  ],
+                  "cellSize": 200,
+                  "batchSize": 2000,
+                  "doubleSided": false,
+                  "flipSided": false,
+                  "flatShaded": false,
+                  "ignoreLight": false,
+                  "celShaded": false,
+                  "xrayShaded": false,
+                  "transparentBackfaces": "off",
+                  "bumpFrequency": 0,
+                  "bumpAmplitude": 1,
+                  "cellColor": 16753920,
+                  "cellScale": 2,
+                  "ref": "model",
+                  "attachment": "corner"
+                },
+                "state": {
+                  "isHidden": true
+                },
+                "ref": "Uh7oy0GhcZ8XsF24ZPFxYw",
+                "version": "jcRmet_4Vgz6pofIQoLpCA"
+              },
+              {
+                "parent": "-=root=-",
+                "transformer": "ms-plugin.create-group",
+                "params": {
+                  "label": "Measurements",
+                  "description": ""
+                },
+                "tags": [
+                  "measurement-group"
+                ],
+                "ref": "5F-MrS0MUCJ2YSB2gricWA",
+                "version": "QG0939AYLa79bUqZWlvFDQ"
+              }
+            ]
+          }
+        },
+        "animation": {
+          "state": {
+            "params": {
+              "current": "built-in.animate-model-index"
+            },
+            "animationState": "stopped"
+          },
+          "current": {
+            "paramValues": {
+              "mode": {
+                "name": "loop",
+                "params": {
+                  "direction": "forward"
+                }
+              },
+              "duration": {
+                "name": "fixed",
+                "params": {
+                  "durationInS": 5
+                }
+              }
+            },
+            "state": {}
+          }
+        },
+        "camera": {
+          "current": {
+            "mode": "perspective",
+            "fov": 0.17453292519943295,
+            "position": [
+              32.23153738323664,
+              36.90469338188524,
+              -36.26701953632798
+            ],
+            "up": [
+              -0.9036779539531345,
+              -0.06257757334765197,
+              -0.423615631030236
+            ],
+            "target": [
+              16.483030612244896,
+              7.7143469387755115,
+              1.6405510204081644
+            ],
+            "radius": 3.436330493492289,
+            "radiusMax": 28.63608744576908,
+            "fog": 57,
+            "clipFar": true,
+            "minNear": 11.6,
+            "minFar": 0
+          },
+          "transitionStyle": "animate",
+          "transitionDurationInMs": 250
+        },
+        "canvas3dContext": {
+          "props": {
+            "resolutionMode": "auto",
+            "pixelScale": 1,
+            "pickScale": 0.25,
+            "transparency": "wboit"
+          }
+        },
+        "canvas3d": {
+          "props": {
+            "camera": {
+              "mode": "perspective",
+              "helper": {
+                "axes": {
+                  "name": "on",
+                  "params": {
+                    "alpha": 0.51,
+                    "colorX": 16711680,
+                    "colorY": 32768,
+                    "colorZ": 255,
+                    "scale": 0.33,
+                    "location": "bottom-left",
+                    "locationOffsetX": 0,
+                    "locationOffsetY": 0,
+                    "originColor": 8421504,
+                    "radiusScale": 0.075,
+                    "showPlanes": true,
+                    "planeColorXY": 8421504,
+                    "planeColorXZ": 8421504,
+                    "planeColorYZ": 8421504,
+                    "showLabels": false,
+                    "labelX": "X",
+                    "labelY": "Y",
+                    "labelZ": "Z",
+                    "labelColorX": 8421504,
+                    "labelColorY": 8421504,
+                    "labelColorZ": 8421504,
+                    "labelOpacity": 1,
+                    "labelScale": 0.25
+                  }
+                }
+              },
+              "stereo": {
+                "name": "off",
+                "params": {}
+              },
+              "fov": 10,
+              "manualReset": false
+            },
+            "cameraFog": {
+              "name": "on",
+              "params": {
+                "intensity": 57
+              }
+            },
+            "cameraClipping": {
+              "far": true,
+              "radius": 88,
+              "minNear": 11.6
+            },
+            "cameraResetDurationMs": 250,
+            "sceneRadiusFactor": 1,
+            "transparentBackground": false,
+            "dpoitIterations": 2,
+            "pickPadding": 3,
+            "userInteractionReleaseMs": 250,
+            "viewport": {
+              "name": "canvas",
+              "params": {}
+            },
+            "postprocessing": {
+              "occlusion": {
+                "name": "on",
+                "params": {
+                  "samples": 32,
+                  "multiScale": {
+                    "name": "off",
+                    "params": {}
+                  },
+                  "radius": 5,
+                  "bias": 0.8,
+                  "blurKernelSize": 15,
+                  "blurDepthBias": 0.5,
+                  "resolutionScale": 1,
+                  "color": 0,
+                  "transparentThreshold": 0.4
+                }
+              },
+              "shadow": {
+                "name": "off",
+                "params": {}
+              },
+              "outline": {
+                "name": "on",
+                "params": {
+                  "scale": 1,
+                  "threshold": 0.33,
+                  "color": 0,
+                  "includeTransparent": true
+                }
+              },
+              "dof": {
+                "name": "off",
+                "params": {}
+              },
+              "antialiasing": {
+                "name": "smaa",
+                "params": {
+                  "edgeThreshold": 0.1,
+                  "maxSearchSteps": 16
+                }
+              },
+              "sharpening": {
+                "name": "off",
+                "params": {}
+              },
+              "background": {
+                "variant": {
+                  "name": "off",
+                  "params": {}
+                }
+              },
+              "bloom": {
+                "name": "on",
+                "params": {
+                  "strength": 1,
+                  "radius": 0,
+                  "threshold": 0,
+                  "mode": "emissive"
+                }
+              }
+            },
+            "marking": {
+              "enabled": true,
+              "highlightEdgeColor": 13119595,
+              "selectEdgeColor": 51712,
+              "edgeScale": 1,
+              "highlightEdgeStrength": 1,
+              "selectEdgeStrength": 1,
+              "ghostEdgeStrength": 0.3,
+              "innerEdgeFactor": 1.5
+            },
+            "multiSample": {
+              "mode": "temporal",
+              "sampleLevel": 2,
+              "reduceFlicker": true,
+              "reuseOcclusion": true
+            },
+            "illumination": {
+              "enabled": false,
+              "maxIterations": 5,
+              "denoise": true,
+              "denoiseThreshold": [
+                0.15,
+                1
+              ],
+              "ignoreOutline": true,
+              "rendersPerFrame": [
+                1,
+                16
+              ],
+              "targetFps": 30,
+              "steps": 32,
+              "firstStepSize": 0.01,
+              "refineSteps": 4,
+              "rayDistance": 256,
+              "thicknessMode": "auto",
+              "minThickness": 0.5,
+              "thicknessFactor": 1,
+              "thickness": 4,
+              "bounces": 4,
+              "glow": true,
+              "shadowEnable": false,
+              "shadowSoftness": 0.1,
+              "shadowThickness": 0.5
+            },
+            "hiZ": {
+              "enabled": false,
+              "maxFrameLag": 10,
+              "minLevel": 3
+            },
+            "renderer": {
+              "backgroundColor": 16579577,
+              "pickingAlphaThreshold": 0.5,
+              "interiorDarkening": 0.5,
+              "interiorColorFlag": true,
+              "interiorColor": 5000268,
+              "colorMarker": true,
+              "highlightColor": 16737945,
+              "selectColor": 3407641,
+              "dimColor": 16777215,
+              "highlightStrength": 0.3,
+              "selectStrength": 0.3,
+              "dimStrength": 0,
+              "markerPriority": 1,
+              "xrayEdgeFalloff": 1,
+              "celSteps": 5,
+              "exposure": 1,
+              "light": [
+                {
+                  "inclination": 150,
+                  "azimuth": 320,
+                  "color": 16777215,
+                  "intensity": 0.6
+                }
+              ],
+              "ambientColor": 16777215,
+              "ambientIntensity": 0.4
+            },
+            "trackball": {
+              "noScroll": true,
+              "rotateSpeed": 5,
+              "zoomSpeed": 7,
+              "panSpeed": 1,
+              "moveSpeed": 0.75,
+              "boostMoveFactor": 5,
+              "flyMode": false,
+              "animate": {
+                "name": "off",
+                "params": {}
+              },
+              "staticMoving": true,
+              "dynamicDampingFactor": 0.2,
+              "minDistance": 5,
+              "maxDistance": 50.36939245711299,
+              "gestureScaleFactor": 1,
+              "maxWheelDelta": 0.02,
+              "bindings": {
+                "dragRotate": {
+                  "triggers": [
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Rotate",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragRotateZ": {
+                  "triggers": [
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Rotate around z-axis (roll)",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragPan": {
+                  "triggers": [
+                    {
+                      "buttons": 2,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    },
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Pan",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragZoom": {
+                  "triggers": [],
+                  "action": "",
+                  "description": ""
+                },
+                "dragFocus": {
+                  "triggers": [
+                    {
+                      "buttons": 8,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Focus",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragFocusZoom": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Focus and zoom",
+                  "description": "Drag using ${triggers}"
+                },
+                "scrollZoom": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Zoom",
+                  "description": "Scroll using ${triggers}"
+                },
+                "scrollFocus": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Clip",
+                  "description": "Scroll using ${triggers}"
+                },
+                "scrollFocusZoom": {
+                  "triggers": [],
+                  "action": "",
+                  "description": ""
+                },
+                "keyMoveForward": {
+                  "triggers": [
+                    {
+                      "code": "KeyW"
+                    }
+                  ],
+                  "action": "Move forward",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveBack": {
+                  "triggers": [
+                    {
+                      "code": "KeyS"
+                    }
+                  ],
+                  "action": "Move back",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveLeft": {
+                  "triggers": [
+                    {
+                      "code": "KeyA"
+                    }
+                  ],
+                  "action": "Move left",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveRight": {
+                  "triggers": [
+                    {
+                      "code": "KeyD"
+                    }
+                  ],
+                  "action": "Move right",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveUp": {
+                  "triggers": [
+                    {
+                      "code": "KeyR"
+                    }
+                  ],
+                  "action": "Move up",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveDown": {
+                  "triggers": [
+                    {
+                      "code": "KeyF"
+                    }
+                  ],
+                  "action": "Move down",
+                  "description": "Press ${triggers}"
+                },
+                "keyRollLeft": {
+                  "triggers": [
+                    {
+                      "code": "KeyQ"
+                    }
+                  ],
+                  "action": "Roll left",
+                  "description": "Press ${triggers}"
+                },
+                "keyRollRight": {
+                  "triggers": [
+                    {
+                      "code": "KeyE"
+                    }
+                  ],
+                  "action": "Roll right",
+                  "description": "Press ${triggers}"
+                },
+                "keyPitchUp": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowUp"
+                    }
+                  ],
+                  "action": "Pitch up",
+                  "description": "Press ${triggers}"
+                },
+                "keyPitchDown": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowDown"
+                    }
+                  ],
+                  "action": "Pitch down",
+                  "description": "Press ${triggers}"
+                },
+                "keyYawLeft": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowLeft"
+                    }
+                  ],
+                  "action": "Yaw left",
+                  "description": "Press ${triggers}"
+                },
+                "keyYawRight": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowRight"
+                    }
+                  ],
+                  "action": "Yaw right",
+                  "description": "Press ${triggers}"
+                },
+                "boostMove": {
+                  "triggers": [
+                    {
+                      "code": "ShiftLeft"
+                    }
+                  ],
+                  "action": "Boost move",
+                  "description": "Press ${triggers}"
+                },
+                "enablePointerLock": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      },
+                      "code": "Space"
+                    }
+                  ],
+                  "action": "Enable pointer lock",
+                  "description": "Press ${triggers}"
+                }
+              },
+              "autoAdjustMinMaxDistance": {
+                "name": "on",
+                "params": {
+                  "minDistanceFactor": 0,
+                  "minDistancePadding": 5,
+                  "maxDistanceFactor": 10,
+                  "maxDistanceMin": 20
+                }
+              }
+            },
+            "interaction": {
+              "maxFps": 30,
+              "preferAtomPixelPadding": 3
+            },
+            "debug": {
+              "sceneBoundingSpheres": false,
+              "visibleSceneBoundingSpheres": false,
+              "objectBoundingSpheres": false,
+              "instanceBoundingSpheres": false
+            },
+            "handle": {
+              "handle": {
+                "name": "off",
+                "params": {}
+              }
+            }
+          }
+        },
+        "interactivity": {
+          "props": {
+            "granularity": "residue"
+          }
+        },
+        "structureFocus": {
+          "current": {
+            "label": "TYR 6 | A",
+            "ref": "V2cv3cc1KPDH4zdj6PaxLQ",
+            "bundle": {
+              "hash": 1076073288,
+              "elements": [
+                {
+                  "groupedUnits": [
+                    [
+                      2
+                    ]
+                  ],
+                  "set": [],
+                  "ranges": [
+                    92,
+                    112
+                  ]
+                }
+              ]
+            }
+          }
+        },
+        "structureComponentManager": {
+          "options": {
+            "hydrogens": "all",
+            "visualQuality": "auto",
+            "ignoreLight": false,
+            "materialStyle": {
+              "metalness": 0,
+              "roughness": 1,
+              "bumpiness": 0
+            },
+            "clipObjects": {
+              "variant": "pixel",
+              "objects": []
+            },
+            "interactions": {
+              "providers": {
+                "ionic": {
+                  "name": "off",
+                  "params": {}
+                },
+                "pi-stacking": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 5.5,
+                    "offsetMax": 2,
+                    "angleDevMax": 30
+                  }
+                },
+                "cation-pi": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 6,
+                    "offsetMax": 2
+                  }
+                },
+                "halogen-bonds": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 4,
+                    "angleMax": 30
+                  }
+                },
+                "hydrogen-bonds": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 3.5,
+                    "backbone": true,
+                    "accAngleDevMax": 45,
+                    "ignoreHydrogens": false,
+                    "donAngleDevMax": 45,
+                    "accOutOfPlaneAngleMax": 90,
+                    "donOutOfPlaneAngleMax": 45,
+                    "water": false,
+                    "sulfurDistanceMax": 4.1
+                  }
+                },
+                "weak-hydrogen-bonds": {
+                  "name": "off",
+                  "params": {}
+                },
+                "hydrophobic": {
+                  "name": "off",
+                  "params": {}
+                },
+                "metal-coordination": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 3
+                  }
+                }
+              },
+              "contacts": {
+                "lineOfSightDistFactor": 1
+              }
+            }
+          }
+        },
+        "durationInMs": 1500
+      }
+    }
+  ]
+};
+        molstar.Viewer.create('app', {
+            layoutShowControls: false,
+            layoutIsExpanded: false,
+            viewportShowControls: false,
+            viewportShowExpand: false,
+            viewportShowSettings: false,
+            viewportShowSelectionMode: false,
+        }).then(viewer => {
+            var data64 = btoa(JSON.stringify(state));
+            viewer.loadSnapshotFromUrl(`data:text/plain;base64,${data64}`, 'molj');
+        });
+    </script>
+</div>
+
+<h3 id="cryo-electron-microscopy-cryo-em">Cryo-Electron Microscopy (cryo-EM)</h3>
+
+<p>In cryo-EM, samples are rapidly frozen in a thin layer of ice and imaged using an electron microscope. 2D images of many individual particles or regions are captured and computationally processed to reconstruct a Coulomb potential map (often referred to simply as an “EM map”). This map is then used to build the atomic model. This method is particularly powerful for determining the structures of large protein complexes, viruses, and membrane proteins that are difficult to crystallise (<a href="https://doi.org/10.1007/s00109-018-1640-y">Quentin, D., Raunser, S., 2018</a>).</p>
+
+<p>There are subtypes of cryo-EM:</p>
+
+<ul>
+  <li><strong>Averaging techniques:</strong> These include Subtomogram Averaging (STA), Helical Reconstruction (HR), and, finally, the most commonly known, Single Particle Analysis (SPA), which focuses on obtaining high-resolution structures of purified, isolated macromolecules or complexes by imaging and averaging many thousands of identical particles (<a href="https://doi.org/10.1016/j.bpj.2020.08.027">Wu M, Lander GC., 2020</a>).</li>
+  <li><strong>Cryo-Electron Tomography (cryo-ET)</strong> is a technique used to visualise large fields of view in three dimensions (<a href="https://www.science.org/doi/10.1126/science.abb3758">Francis J. O’Reilly et al., 2020)</a>. It is particularly useful for studying membrane proteins and their interactions in their normal environment (<em>in situ</em>), providing insights into their function and organisation within cells.</li>
+</ul>
+
+<div style="max-width: 850px; margin: 0 auto; text-align: center;"><img loading="lazy" decoding="async" width="498" height="264" src="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1.png" alt="" class="wp-image-1365" srcset="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1.png 498w, https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1-300x159.png 300w" sizes="auto, (max-width: 498px) 100vw, 498px" />
+</div>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Cryo-EM sample preparation. Grid setup. In cryo-electron microscopy, the protein sample is applied as a thin layer onto a specialised grid, typically made of copper or gold, with a perforated carbon film. This grid, shown here with the protein sample distributed across its holes, is then rapidly plunge-cooled into liquid ethane. This vitrification process ensures that the water surrounding the macromolecules turns into amorphous ice, preventing the formation of ice crystals that would damage the sample and obscure the structural details. The individual protein particles are then imaged in these vitrified ice layers.</figcaption>
+
+<p>Through improvements to sample preparation, instrumentation and software solutions, the field saw a “<a href="https://www.science.org/doi/10.1126/science.1251652">resolution revolution</a>” which was awarded the Nobel Prize for Chemistry in 2017. The technique now routinely solves structures to resolutions that allow for confident building of model coordinates.</p>
+
+<h3 id="nuclear-magnetic-resonance-nmr-spectroscopy">Nuclear Magnetic Resonance (NMR) Spectroscopy</h3>
+
+<p>This technique uses strong magnetic fields and radio waves to probe the local environment of atomic nuclei within the macromolecule. By analysing the NMR spectra, structural information, such as distances and rotation angles between atoms, can be determined. These measured distances and angles serve as restraints that guide the calculation of a set (an ensemble) of possible 3D structure models that satisfy these restraints.</p>
+
+<p>NMR is particularly useful for smaller proteins (25-30 kDa) and provides information about dynamics and flexibility. Structures can be determined using both solution NMR (molecules freely moving in liquid) and solid-state NMR (molecules in a solid or semi-solid state).</p>
+
+<div class="molstar-viewer">
+    <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
+    <style>
+        .container {
+            display: flex;
+            justify-content: space-around; /* Adjust as needed */
+            flex-wrap: wrap; /* Allow items to wrap to the next line */
+        }
+        .item {
+            flex: 1;
+            margin: 5px; /* Adjust margin as needed */
+            text-align: center; /* Center text within each item */
+            display: flex;
+            flex-direction: column;
+            align-items: center; /* Center content horizontally */
+        }
+        .item .app {
+            height: 500px;
+            width: 500px;
+            position: relative;
+        }
+        .item .text {
+            text-align: center; /* Center the text */
+            margin-top: 5px; /* Adjust margin as needed */
+        }
+        .item h5 {
+          text-align: center;
+          margin-block-start: 0.5em !important;;
+          margin-block-end: 0.5em !important;;
+      }
+        .msp-plugin small {
+          display: initial !important;
+          color: inherit !important;
+    }
+  </style>
+  <div class="container">
+    <div class="item">
+        <div id="app1" class="app"></div>
+        <div id="text">
+          <h5>An NMR structural ensemble (PDB ID: <a href="https://www.ebi.ac.uk/pdbe/entry/pdb/5kgq" target="_blank" rel="noreferrer noopener">5KGQ</a>)</h5>
+          <p style="text-align: center; margin-top: 5px; margin-left:20px; margin-right:20px; font-size: 16px; color: #54585a;">
+            Unlike X-ray crystallography or cryo-EM, which typically yield a single static model, Nuclear Magnetic Resonance (NMR) spectroscopy often produces an ensemble of possible 3D structure models, reflecting the inherent flexibility and dynamic nature of molecules in solution. In this Mol* viewer representation, you can click through the &#8220;Model 1 / 20&#8221; navigation in the top left corner to visualise the slightly varying conformations within the calculated ensemble.</p>
+        </div>
+      </div>
+    </div>
+    <script type="text/javascript" src="https://molstar.org/viewer/molstar.js"></script>
+    <script type="text/javascript">
+        const state1 = //FROM HERE//
+       {
+  "timestamp": 1750328485504,
+  "version": "4.18.0",
+  "current": "XdVSss2K3cXCjL2brTVwNA",
+  "playback": {
+    "isPlaying": false,
+    "nextSnapshotDelayInMs": 1500
+  },
+  "entries": [
+    {
+      "timestamp": 1750328485503,
+      "snapshot": {
+        "id": "XdVSss2K3cXCjL2brTVwNA",
+        "data": {
+          "tree": {
+            "transforms": [
+              {
+                "parent": "-=root=-",
+                "transformer": "build-in.root",
+                "params": {},
+                "ref": "-=root=-",
+                "version": "xgcLWsJ-dgwKZqv-5U3nVQ"
+              },
+              {
+                "parent": "-=root=-",
+                "transformer": "ms-plugin.download",
+                "params": {
+                  "url": {
+                    "kind": "url",
+                    "id": "jV_H4nonrVq0m8aWhKp5CQ",
+                    "url": "https://www.ebi.ac.uk/pdbe/entry-files/download/5kgq.bcif"
+                  },
+                  "label": "PDBe: 5kgq (updated cif)",
+                  "isBinary": true
+                },
+                "state": {
+                  "isGhost": true
+                },
+                "ref": "kjSR4t4O1N2b1R94cNQikg",
+                "version": "WxoEwBtyjkdFYoMIUjFiJw"
+              },
+              {
+                "parent": "kjSR4t4O1N2b1R94cNQikg",
+                "transformer": "ms-plugin.parse-cif",
+                "params": {},
+                "state": {
+                  "isGhost": true
+                },
+                "ref": "-4qe2Ub6jQGZz03XDuGLsg",
+                "version": "OY8dDlmLjkEMHRJYlPrFbA"
+              },
+              {
+                "parent": "-4qe2Ub6jQGZz03XDuGLsg",
+                "transformer": "ms-plugin.trajectory-from-mmcif",
+                "params": {},
+                "ref": "cqwJfoFzdikzyRIfSfvltA",
+                "version": "GkMy7xryjNErrO53_ma3KA"
+              },
+              {
+                "parent": "cqwJfoFzdikzyRIfSfvltA",
+                "transformer": "ms-plugin.model-from-trajectory",
+                "params": {
+                  "modelIndex": 0
+                },
+                "ref": "LZ8r41xLivRRwb_I1eqSUg",
+                "version": "4DpiuBU52UlAegc31-Hj5A"
+              },
+              {
+                "parent": "LZ8r41xLivRRwb_I1eqSUg",
+                "transformer": "ms-plugin.custom-model-properties",
+                "params": {
+                  "autoAttach": [
+                    "sifts_sequence_mapping"
+                  ],
+                  "properties": {
+                    "asym_id_offset": {
+                      "value": {
+                        "auth": 0,
+                        "label": 0
+                      }
+                    },
+                    "index": {
+                      "value": 0
+                    },
+                    "max_index": {
+                      "value": 0
+                    },
+                    "sifts_sequence_mapping": {},
+                    "pdbe_structure_quality_report": {
+                      "serverUrl": "https://www.ebi.ac.uk/pdbe/api/validation/residuewise_outlier_summary/entry/"
+                    },
+                    "rcsb_validation_report": {
+                      "source": {
+                        "name": "server",
+                        "params": {
+                          "baseUrl": "https://files.rcsb.org/pub/pdb/validation_reports"
+                        }
+                      }
+                    },
+                    "mvs-is-mvs-model": {
+                      "isMvs": false
+                    },
+                    "mvs-annotations": {
+                      "annotations": []
+                    }
+                  }
+                },
+                "ref": "U9VwIWsKcIROTA7BzrWX0g",
+                "version": "Fx0cvphXAVwzL1gHDBLo0w"
+              },
+              {
+                "parent": "U9VwIWsKcIROTA7BzrWX0g",
+                "transformer": "ms-plugin.structure-from-model",
+                "params": {
+                  "type": {
+                    "name": "assembly",
+                    "params": {
+                      "id": "1",
+                      "dynamicBonds": false
+                    }
+                  }
+                },
+                "ref": "jQSW7HpLxvVgSnJBSmGcAQ",
+                "version": "GwkfqDs1nwcVhYxTT9z1VA"
+              },
+              {
+                "parent": "jQSW7HpLxvVgSnJBSmGcAQ",
+                "transformer": "ms-plugin.custom-structure-properties",
+                "params": {
+                  "autoAttach": [],
+                  "properties": {
+                    "index": {
+                      "value": 0
+                    },
+                    "max_index": {
+                      "value": 0
+                    },
+                    "molstar_accessible_surface_area": {
+                      "numberOfSpherePoints": 92,
+                      "probeSize": 1.4,
+                      "nonPolymer": false,
+                      "traceOnly": false
+                    },
+                    "molstar_computed_interactions": {
+                      "providers": {
+                        "ionic": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "pi-stacking": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 5.5,
+                            "offsetMax": 2,
+                            "angleDevMax": 30
+                          }
+                        },
+                        "cation-pi": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 6,
+                            "offsetMax": 2
+                          }
+                        },
+                        "halogen-bonds": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 4,
+                            "angleMax": 30
+                          }
+                        },
+                        "hydrogen-bonds": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 3.5,
+                            "backbone": true,
+                            "accAngleDevMax": 45,
+                            "ignoreHydrogens": false,
+                            "donAngleDevMax": 45,
+                            "accOutOfPlaneAngleMax": 90,
+                            "donOutOfPlaneAngleMax": 45,
+                            "water": false,
+                            "sulfurDistanceMax": 4.1
+                          }
+                        },
+                        "weak-hydrogen-bonds": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "hydrophobic": {
+                          "name": "off",
+                          "params": {}
+                        },
+                        "metal-coordination": {
+                          "name": "on",
+                          "params": {
+                            "distanceMax": 3
+                          }
+                        }
+                      },
+                      "contacts": {
+                        "lineOfSightDistFactor": 1
+                      }
+                    },
+                    "molstar_computed_secondary_structure": {
+                      "type": {
+                        "name": "auto",
+                        "params": {}
+                      }
+                    },
+                    "molstar_computed_valence_model": {
+                      "assignCharge": "auto",
+                      "assignH": "auto"
+                    },
+                    "molstar_struct_symmetry": {
+                      "serverType": "rcsb",
+                      "serverUrl": "https://data.rcsb.org/graphql",
+                      "symmetryIndex": 0
+                    },
+                    "anvil_computed_membrane_orientation": {
+                      "numberOfSpherePoints": 175,
+                      "stepSize": 1,
+                      "minThickness": 20,
+                      "maxThickness": 40,
+                      "asaCutoff": 40,
+                      "adjust": 14,
+                      "tmdetDefinition": false
+                    },
+                    "mvs-custom-tooltips": {
+                      "tooltips": []
+                    },
+                    "mvs-annotation-tooltips": {
+                      "tooltips": []
+                    }
+                  }
+                },
+                "ref": "C603Yg4fuY14G31Oyln9Ow",
+                "version": "NKrhkITml7OBpGBB3gq51w"
+              },
+              {
+                "parent": "C603Yg4fuY14G31Oyln9Ow",
+                "transformer": "ms-plugin.structure-component",
+                "params": {
+                  "type": {
+                    "name": "static",
+                    "params": "polymer"
+                  },
+                  "nullIfEmpty": true,
+                  "label": ""
+                },
+                "tags": [
+                  "structure-component-static-polymer"
+                ],
+                "ref": "-FaoLybJ5W1m0Q_mst-EZg",
+                "version": "uQ7z5L_7pQcPzb4wz0c1OA"
+              },
+              {
+                "parent": "-FaoLybJ5W1m0Q_mst-EZg",
+                "transformer": "ms-plugin.structure-representation-3d",
+                "params": {
+                  "type": {
+                    "name": "cartoon",
+                    "params": {
+                      "alpha": 1,
+                      "quality": "auto",
+                      "material": {
+                        "metalness": 0,
+                        "roughness": 1,
+                        "bumpiness": 0
+                      },
+                      "clip": {
+                        "variant": "pixel",
+                        "objects": []
+                      },
+                      "emissive": 0,
+                      "density": 0.1,
+                      "instanceGranularity": false,
+                      "lod": [
+                        0,
+                        0,
+                        0
+                      ],
+                      "cellSize": 200,
+                      "batchSize": 2000,
+                      "doubleSided": false,
+                      "flipSided": false,
+                      "flatShaded": false,
+                      "ignoreLight": false,
+                      "celShaded": false,
+                      "xrayShaded": false,
+                      "transparentBackfaces": "off",
+                      "bumpFrequency": 2,
+                      "bumpAmplitude": 1,
+                      "unitKinds": [
+                        "atomic",
+                        "spheres"
+                      ],
+                      "includeParent": false,
+                      "sizeFactor": 0.2,
+                      "aspectRatio": 5,
+                      "arrowFactor": 1.5,
+                      "tubularHelices": false,
+                      "roundCap": false,
+                      "helixProfile": "elliptical",
+                      "nucleicProfile": "square",
+                      "detail": 0,
+                      "linearSegments": 8,
+                      "radialSegments": 16,
+                      "thicknessFactor": 1,
+                      "sizeAspectRatio": 1,
+                      "solidInterior": true,
+                      "colorMode": "default",
+                      "tryUseImpostor": true,
+                      "clipPrimitive": false,
+                      "approximate": false,
+                      "alphaThickness": 0,
+                      "lodLevels": [],
+                      "visuals": [
+                        "polymer-trace"
+                      ]
+                    }
+                  },
+                  "colorTheme": {
+                    "name": "chain-id",
+                    "params": {
+                      "asymId": "auth",
+                      "palette": {
+                        "name": "colors",
+                        "params": {
+                          "list": {
+                            "kind": "set",
+                            "colors": [
+                              1810039,
+                              14245634,
+                              7696563,
+                              15149450,
+                              6727198,
+                              15117058,
+                              10909213,
+                              6710886,
+                              14948892,
+                              3636920,
+                              5091146,
+                              9981603,
+                              16744192,
+                              16777011,
+                              10901032,
+                              16220607,
+                              10066329,
+                              6734501,
+                              16551266,
+                              9281739,
+                              15174339,
+                              10934356,
+                              16767279,
+                              15058068,
+                              11776947
+                            ]
+                          }
+                        }
+                      }
+                    }
+                  },
+                  "sizeTheme": {
+                    "name": "uniform",
+                    "params": {
+                      "value": 1
+                    }
+                  }
+                },
+                "tags": [
+                  "polymer"
+                ],
+                "ref": "QacduErNwy8Af_GpwFO6WA",
+                "version": "WWaILKmXMql1MtetF-OYLg"
+              },
+              {
+                "parent": "QacduErNwy8Af_GpwFO6WA",
+                "transformer": "ms-plugin.overpaint-structure-representation-3d-from-bundle",
+                "params": {
+                  "layers": [
+                    {
+                      "bundle": {
+                        "hash": 840570370,
+                        "elements": [
+                          {
+                            "groupedUnits": [
+                              [
+                                0
+                              ]
+                            ],
+                            "set": [],
+                            "ranges": [
+                              0,
+                              1740
+                            ]
+                          }
+                        ]
+                      },
+                      "color": 12806093,
+                      "clear": false
+                    }
+                  ]
+                },
+                "tags": [
+                  "overpaint-controls"
+                ],
+                "ref": "IIDMUvqx-86oW-RWDDNTWw",
+                "version": "XqeJ7s6aZYHr849aNFUDaQ"
+              },
+              {
+                "parent": "-=root=-",
+                "transformer": "ms-plugin.create-group",
+                "params": {
+                  "label": "Measurements",
+                  "description": ""
+                },
+                "tags": [
+                  "measurement-group"
+                ],
+                "ref": "R-88pp0GXdbbZ5sDdUrVAg",
+                "version": "QHVcsjZfk_A5eIBx71VR5g"
+              }
+            ]
+          }
+        },
+        "animation": {
+          "state": {
+            "params": {
+              "current": "built-in.animate-model-index"
+            },
+            "animationState": "stopped"
+          },
+          "current": {
+            "paramValues": {
+              "mode": {
+                "name": "loop",
+                "params": {
+                  "direction": "forward"
+                }
+              },
+              "duration": {
+                "name": "fixed",
+                "params": {
+                  "durationInS": 5
+                }
+              }
+            },
+            "state": {}
+          }
+        },
+        "camera": {
+          "current": {
+            "mode": "perspective",
+            "fov": 0.7853981633974483,
+            "position": [
+              14.352692907258174,
+              6.125582535969709,
+              63.63975575428362
+            ],
+            "up": [
+              -0.01892877377509871,
+              0.9958505879168607,
+              -0.08901296573534326
+            ],
+            "target": [
+              0.2857380092642239,
+              0.05156940791910987,
+              -1.3231324030229488
+            ],
+            "radius": 25.542362413534583,
+            "radiusMax": 25.542362413534583,
+            "fog": 63,
+            "clipFar": true,
+            "minNear": 5,
+            "minFar": 0
+          },
+          "transitionStyle": "animate",
+          "transitionDurationInMs": 250
+        },
+        "canvas3dContext": {
+          "props": {
+            "resolutionMode": "auto",
+            "pixelScale": 1,
+            "pickScale": 0.25,
+            "transparency": "wboit"
+          }
+        },
+        "canvas3d": {
+          "props": {
+            "camera": {
+              "mode": "perspective",
+              "helper": {
+                "axes": {
+                  "name": "on",
+                  "params": {
+                    "alpha": 0.51,
+                    "colorX": 16711680,
+                    "colorY": 32768,
+                    "colorZ": 255,
+                    "scale": 0.33,
+                    "location": "bottom-left",
+                    "locationOffsetX": 0,
+                    "locationOffsetY": 0,
+                    "originColor": 8421504,
+                    "radiusScale": 0.075,
+                    "showPlanes": true,
+                    "planeColorXY": 8421504,
+                    "planeColorXZ": 8421504,
+                    "planeColorYZ": 8421504,
+                    "showLabels": false,
+                    "labelX": "X",
+                    "labelY": "Y",
+                    "labelZ": "Z",
+                    "labelColorX": 8421504,
+                    "labelColorY": 8421504,
+                    "labelColorZ": 8421504,
+                    "labelOpacity": 1,
+                    "labelScale": 0.25
+                  }
+                }
+              },
+              "stereo": {
+                "name": "off",
+                "params": {}
+              },
+              "fov": 45,
+              "manualReset": false
+            },
+            "cameraFog": {
+              "name": "on",
+              "params": {
+                "intensity": 63
+              }
+            },
+            "cameraClipping": {
+              "far": true,
+              "radius": 0,
+              "minNear": 5
+            },
+            "cameraResetDurationMs": 250,
+            "sceneRadiusFactor": 1,
+            "transparentBackground": false,
+            "dpoitIterations": 2,
+            "pickPadding": 3,
+            "userInteractionReleaseMs": 250,
+            "viewport": {
+              "name": "canvas",
+              "params": {}
+            },
+            "postprocessing": {
+              "occlusion": {
+                "name": "on",
+                "params": {
+                  "samples": 32,
+                  "multiScale": {
+                    "name": "off",
+                    "params": {}
+                  },
+                  "radius": 5,
+                  "bias": 0.8,
+                  "blurKernelSize": 15,
+                  "blurDepthBias": 0.5,
+                  "resolutionScale": 1,
+                  "color": 0,
+                  "transparentThreshold": 0.4
+                }
+              },
+              "shadow": {
+                "name": "off",
+                "params": {}
+              },
+              "outline": {
+                "name": "on",
+                "params": {
+                  "scale": 1,
+                  "threshold": 1,
+                  "color": 0,
+                  "includeTransparent": true
+                }
+              },
+              "dof": {
+                "name": "off",
+                "params": {}
+              },
+              "antialiasing": {
+                "name": "smaa",
+                "params": {
+                  "edgeThreshold": 0.1,
+                  "maxSearchSteps": 16
+                }
+              },
+              "sharpening": {
+                "name": "off",
+                "params": {}
+              },
+              "background": {
+                "variant": {
+                  "name": "off",
+                  "params": {}
+                }
+              },
+              "bloom": {
+                "name": "on",
+                "params": {
+                  "strength": 1,
+                  "radius": 0,
+                  "threshold": 0,
+                  "mode": "emissive"
+                }
+              }
+            },
+            "marking": {
+              "enabled": true,
+              "highlightEdgeColor": 13119595,
+              "selectEdgeColor": 51712,
+              "edgeScale": 1,
+              "highlightEdgeStrength": 1,
+              "selectEdgeStrength": 1,
+              "ghostEdgeStrength": 0.3,
+              "innerEdgeFactor": 1.5
+            },
+            "multiSample": {
+              "mode": "temporal",
+              "sampleLevel": 2,
+              "reduceFlicker": true,
+              "reuseOcclusion": true
+            },
+            "illumination": {
+              "enabled": false,
+              "maxIterations": 5,
+              "denoise": true,
+              "denoiseThreshold": [
+                0.15,
+                1
+              ],
+              "ignoreOutline": true,
+              "rendersPerFrame": [
+                1,
+                16
+              ],
+              "targetFps": 30,
+              "steps": 32,
+              "firstStepSize": 0.01,
+              "refineSteps": 4,
+              "rayDistance": 256,
+              "thicknessMode": "auto",
+              "minThickness": 0.5,
+              "thicknessFactor": 1,
+              "thickness": 4,
+              "bounces": 4,
+              "glow": true,
+              "shadowEnable": false,
+              "shadowSoftness": 0.1,
+              "shadowThickness": 0.5
+            },
+            "hiZ": {
+              "enabled": false,
+              "maxFrameLag": 10,
+              "minLevel": 3
+            },
+            "renderer": {
+              "backgroundColor": 16579577,
+              "pickingAlphaThreshold": 0.5,
+              "interiorDarkening": 0.5,
+              "interiorColorFlag": true,
+              "interiorColor": 5000268,
+              "colorMarker": true,
+              "highlightColor": 16737945,
+              "selectColor": 3407641,
+              "dimColor": 16777215,
+              "highlightStrength": 0.3,
+              "selectStrength": 0.3,
+              "dimStrength": 0,
+              "markerPriority": 1,
+              "xrayEdgeFalloff": 1,
+              "celSteps": 5,
+              "exposure": 1,
+              "light": [
+                {
+                  "inclination": 150,
+                  "azimuth": 320,
+                  "color": 16777215,
+                  "intensity": 0.6
+                }
+              ],
+              "ambientColor": 16777215,
+              "ambientIntensity": 0.4
+            },
+            "trackball": {
+              "noScroll": true,
+              "rotateSpeed": 5,
+              "zoomSpeed": 7,
+              "panSpeed": 1,
+              "moveSpeed": 0.75,
+              "boostMoveFactor": 5,
+              "flyMode": false,
+              "animate": {
+                "name": "off",
+                "params": {}
+              },
+              "staticMoving": true,
+              "dynamicDampingFactor": 0.2,
+              "minDistance": 5,
+              "maxDistance": 255.42362413534585,
+              "gestureScaleFactor": 1,
+              "maxWheelDelta": 0.02,
+              "bindings": {
+                "dragRotate": {
+                  "triggers": [
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Rotate",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragRotateZ": {
+                  "triggers": [
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Rotate around z-axis (roll)",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragPan": {
+                  "triggers": [
+                    {
+                      "buttons": 2,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    },
+                    {
+                      "buttons": 1,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Pan",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragZoom": {
+                  "triggers": [],
+                  "action": "",
+                  "description": ""
+                },
+                "dragFocus": {
+                  "triggers": [
+                    {
+                      "buttons": 8,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Focus",
+                  "description": "Drag using ${triggers}"
+                },
+                "dragFocusZoom": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Focus and zoom",
+                  "description": "Drag using ${triggers}"
+                },
+                "scrollZoom": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Zoom",
+                  "description": "Scroll using ${triggers}"
+                },
+                "scrollFocus": {
+                  "triggers": [
+                    {
+                      "buttons": 4,
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      }
+                    }
+                  ],
+                  "action": "Clip",
+                  "description": "Scroll using ${triggers}"
+                },
+                "scrollFocusZoom": {
+                  "triggers": [],
+                  "action": "",
+                  "description": ""
+                },
+                "keyMoveForward": {
+                  "triggers": [
+                    {
+                      "code": "KeyW"
+                    }
+                  ],
+                  "action": "Move forward",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveBack": {
+                  "triggers": [
+                    {
+                      "code": "KeyS"
+                    }
+                  ],
+                  "action": "Move back",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveLeft": {
+                  "triggers": [
+                    {
+                      "code": "KeyA"
+                    }
+                  ],
+                  "action": "Move left",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveRight": {
+                  "triggers": [
+                    {
+                      "code": "KeyD"
+                    }
+                  ],
+                  "action": "Move right",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveUp": {
+                  "triggers": [
+                    {
+                      "code": "KeyR"
+                    }
+                  ],
+                  "action": "Move up",
+                  "description": "Press ${triggers}"
+                },
+                "keyMoveDown": {
+                  "triggers": [
+                    {
+                      "code": "KeyF"
+                    }
+                  ],
+                  "action": "Move down",
+                  "description": "Press ${triggers}"
+                },
+                "keyRollLeft": {
+                  "triggers": [
+                    {
+                      "code": "KeyQ"
+                    }
+                  ],
+                  "action": "Roll left",
+                  "description": "Press ${triggers}"
+                },
+                "keyRollRight": {
+                  "triggers": [
+                    {
+                      "code": "KeyE"
+                    }
+                  ],
+                  "action": "Roll right",
+                  "description": "Press ${triggers}"
+                },
+                "keyPitchUp": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowUp"
+                    }
+                  ],
+                  "action": "Pitch up",
+                  "description": "Press ${triggers}"
+                },
+                "keyPitchDown": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowDown"
+                    }
+                  ],
+                  "action": "Pitch down",
+                  "description": "Press ${triggers}"
+                },
+                "keyYawLeft": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowLeft"
+                    }
+                  ],
+                  "action": "Yaw left",
+                  "description": "Press ${triggers}"
+                },
+                "keyYawRight": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": true,
+                        "alt": false,
+                        "control": false,
+                        "meta": false
+                      },
+                      "code": "ArrowRight"
+                    }
+                  ],
+                  "action": "Yaw right",
+                  "description": "Press ${triggers}"
+                },
+                "boostMove": {
+                  "triggers": [
+                    {
+                      "code": "ShiftLeft"
+                    }
+                  ],
+                  "action": "Boost move",
+                  "description": "Press ${triggers}"
+                },
+                "enablePointerLock": {
+                  "triggers": [
+                    {
+                      "modifiers": {
+                        "shift": false,
+                        "alt": false,
+                        "control": true,
+                        "meta": false
+                      },
+                      "code": "Space"
+                    }
+                  ],
+                  "action": "Enable pointer lock",
+                  "description": "Press ${triggers}"
+                }
+              },
+              "autoAdjustMinMaxDistance": {
+                "name": "on",
+                "params": {
+                  "minDistanceFactor": 0,
+                  "minDistancePadding": 5,
+                  "maxDistanceFactor": 10,
+                  "maxDistanceMin": 20
+                }
+              }
+            },
+            "interaction": {
+              "maxFps": 30,
+              "preferAtomPixelPadding": 3
+            },
+            "debug": {
+              "sceneBoundingSpheres": false,
+              "visibleSceneBoundingSpheres": false,
+              "objectBoundingSpheres": false,
+              "instanceBoundingSpheres": false
+            },
+            "handle": {
+              "handle": {
+                "name": "off",
+                "params": {}
+              }
+            }
+          }
+        },
+        "interactivity": {
+          "props": {
+            "granularity": "chain"
+          }
+        },
+        "structureFocus": {},
+        "structureComponentManager": {
+          "options": {
+            "hydrogens": "all",
+            "visualQuality": "auto",
+            "ignoreLight": false,
+            "materialStyle": {
+              "metalness": 0,
+              "roughness": 1,
+              "bumpiness": 0
+            },
+            "clipObjects": {
+              "variant": "pixel",
+              "objects": []
+            },
+            "interactions": {
+              "providers": {
+                "ionic": {
+                  "name": "off",
+                  "params": {}
+                },
+                "pi-stacking": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 5.5,
+                    "offsetMax": 2,
+                    "angleDevMax": 30
+                  }
+                },
+                "cation-pi": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 6,
+                    "offsetMax": 2
+                  }
+                },
+                "halogen-bonds": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 4,
+                    "angleMax": 30
+                  }
+                },
+                "hydrogen-bonds": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 3.5,
+                    "backbone": true,
+                    "accAngleDevMax": 45,
+                    "ignoreHydrogens": false,
+                    "donAngleDevMax": 45,
+                    "accOutOfPlaneAngleMax": 90,
+                    "donOutOfPlaneAngleMax": 45,
+                    "water": false,
+                    "sulfurDistanceMax": 4.1
+                  }
+                },
+                "weak-hydrogen-bonds": {
+                  "name": "off",
+                  "params": {}
+                },
+                "hydrophobic": {
+                  "name": "off",
+                  "params": {}
+                },
+                "metal-coordination": {
+                  "name": "on",
+                  "params": {
+                    "distanceMax": 3
+                  }
+                }
+              },
+              "contacts": {
+                "lineOfSightDistFactor": 1
+              }
+            }
+          }
+        },
+        "durationInMs": 1500
+      }
+    }
+  ]
+};
+        molstar.Viewer.create('app1', {
+            layoutShowControls: false,
+            layoutIsExpanded: false,
+            viewportShowControls: false,
+            viewportShowExpand: false,
+            viewportShowSettings: false,
+            viewportShowSelectionMode: false,
+        }).then(viewer => {
+            var data64 = btoa(JSON.stringify(state1));
+            viewer.loadSnapshotFromUrl(`data:text/plain;base64,${data64}`, 'molj');
+        });
+    </script>
+</div>
+
+
+												<!-- Navigation Links for Next/Previous Pages -->
+												<div class="vf-u-margin__top--1600"></div>
+												<nav class="vf-pagination" role="navigation" aria-label="Pagination">
+													<ul class="vf-pagination__list">
+														
+														
+
+														
+														
+														
+														
+
+														<!-- Iterate through all pages to find previous and next -->
+														
+
+														<!-- Check course home page -->
+														
+														
+														<!-- Default previous is the course home page, overwritten below if there is an earlier item -->
+														
+														
+														
+														<!-- Check all sections and children -->
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check fourth-level items -->
+														
+														
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+
+														<!-- Check grandchild items -->
+														
+														
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Check child items -->
+														
+														
+														
+
+														<!-- Display Previous and Next links -->
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--previous-page | vf-u-border-color--grey--lightest">
+															<a href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/" class="vf-pagination__link" style="display: table;">
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-left-circle-1_1</title>
+																	<path
+																		d="M24,12A12,12,0,1,0,12,24,12.013,12.013,0,0,0,24,12ZM10.293,17.2l-4.5-4.5a1,1,0,0,1,0-1.414l4.5-4.5a1,1,0,1,1,1.414,1.414L9.341,10.571A.25.25,0,0,0,9.518,11H18a1,1,0,0,1,0,2H9.518a.25.25,0,0,0-.177.426l2.366,2.367A1,1,0,0,1,10.293,17.2Z">
+																	</path>
+																</svg>
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">Types of models and their sources</span>
+															</a>
+														</li>
+														
+
+														
+														<li
+															class="vf-pagination__item vf-pagination__item--next-page | vf-u-border-color--grey--lightest">
+															<a href="/Analysing-evaluating-macromolecular-models/en/introduction-to-model-quality-assessment/types-of-models-and-their-sources/computational-methods/" class="vf-pagination__link" style="display: table;">
+																<span class="vf-u-type__text-body--2 vf-u-margin--0"
+																	style="display: table-cell; vertical-align: top;">Computational models</span>
+																<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24"
+																	style="display: table-cell;">
+																	<title>navigation-right-circle-1_1</title>
+																	<path
+																		d="M0,12A12,12,0,1,0,12,0,12.014,12.014,0,0,0,0,12ZM13.707,6.791l4.5,4.5a1,1,0,0,1,0,1.414l-4.5,4.5a1,1,0,0,1-1.414-1.414l2.366-2.367A.25.25,0,0,0,14.482,13H6a1,1,0,1,1,0-2h8.482a.25.25,0,0,0,.177-.427L12.293,8.205a1,1,0,0,1,1.414-1.414Z">
+																	</path>
+																</svg>
+															</a>
+														</li>
+														
+											</div>
+											</nav>
+									</div>
+									</section>
+								</div>
+						</div>
+						</article>
+					</div>
+				</div>
+		</div>
+		</main>
+		<script src="https://assets.emblstatic.net/vf/v2.5.26/scripts/scripts.js"></script>
+	</div>
+
+	</div>
+	<footer class="vf-footer vf-minimal-footer  | vf-u-background-color-ui--dark-grey">
+		<div class="vf-footer__inner">
+			<div class="vf-minimal-footer__intro">
+				<a href="https://www.ebi.ac.uk" class="vf-logo">
+					<img class="vf-logo__image"
+						src="https://stable.visual-framework.dev/assets/vf-minimal-footer/assets/embl-ebi-rgb-all-white.png"
+						alt="EMBL-EBI Logo" loading="eager">
+				</a>
+				<p class="vf-footer__notice">BioInfoTraining-Community - A community driven collaborative platform where members
+					can contribute to the translations of the existing content or submit their specific use cases.</p>
+			</div>
+			<div class="vf-footer__licence">
+				<a href="https://creativecommons.org/licenses/by/4.0/"><img alt="Creative Commons Attribution 4.0"
+						src="https://trainingcontent.embl.org/themes/custom/ebi_academy/images/CC_BY.png"
+						width="88" height="31"></a>
+				<p class="vf-footer__notice">All materials are free cultural works licensed under a Creative Commons
+					<a class="vf-footer__link vf-u-text-color--white" href="https://creativecommons.org/licenses/by/4.0/">Attribution 4.0
+						International (CC BY 4.0) license</a>, except where further licensing details are provided.</p>
+			</div>
+			<section class="vf-footer__legal vf-grid__col--span-all | vf-grid vf-grid__col-1">
+				<span class="vf-footer__link vf-u-text-color--grey--lightest">Copyright © BioInfoTraining-Community</span>
+				<a class="vf-footer__link vf-u-text-color--white" href="JavaScript:Void(0);">Terms of use</a>
+				<a class="vf-footer__link vf-u-text-color--grey--lightest" href="JavaScript:Void(0);">Contact</a>
+			</section>
+		</div>
+	</footer>
+</body>
+
+</html>
