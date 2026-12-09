@@ -3,8 +3,10 @@ course:
   subtitle: "Model quality assessment"
   hero_kicker_text: "Online tutorial"
   slug: "Analysing-evaluating-macromolecular-models"
-  image: ""
+  image: "https://trainingcontent.embl.org/sites/default/files/book-images/pdbe%20tutorial%20coverpage.png"
   training_url: "https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/"
+  space_url: "https://www.bioinfotraining-community.org/spaces/alphafold/"
+  space_text: "AlphaFold and structural biology"
 
 languages:
   - code: en
