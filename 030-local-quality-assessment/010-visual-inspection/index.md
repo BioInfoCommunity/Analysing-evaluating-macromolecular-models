@@ -1,38 +1,32 @@
 ---
 layout: default
-title: 'Visual inspection'
+title: 'Inspeção visual'
 ---
 
-# Visual inspection
+# Inspeção Visual
 
-While numerical metrics are invaluable, nothing replaces the ability to see the model and its relationship with the experimental data in 3D.
+Embora as métricas numéricas sejam inestimáveis, nada substitui a capacidade de ver o modelo e a sua relação com os dados experimentais em 3D.
 
-Visual inspection is an indispensable part of local quality assessment. It involves using molecular visualisation software to examine the structure in detail. Common software includes [Mol\*](https://molstar.org/) viewer (available directly on the web browser), [PyMOL](https://www.pymol.org/), [ChimeraX](https://www.cgl.ucsf.edu/chimera/download.html), [Moorhen](https://moorhen.org/), and [Coot](https://www2.mrc-lmb.cam.ac.uk/personal/pemsley/coot/) (often used for model building and validation).
+A inspeção visual é uma parte indispensável da avaliação da qualidade local. Envolve a utilização de software de visualização molecular para examinar a estrutura em detalhe. Software comum inclui [Mol\*](https://molstar.org/) viewer (disponível diretamente no navegador web), [PyMOL](https://www.pymol.org/), [ChimeraX](https://www.cgl.ucsf.edu/chimera/download.html), [Moorhen](https://moorhen.org/) e [Coot](https://www2.mrc-lmb.cam.ac.uk/personal/pemsley/coot/) (frequentemente utilizado para construção e validação de modelos).
 
-Here’s what to look for during visual inspection:
+Aqui está o que procurar durante a inspeção visual:
 
-## Examining the Fit to Experimental Data (for X-ray and cryo-EM)
+## Examinar o Ajuste aos Dados Experimentais (para raios-X e criomicroscopia eletrónica)
 
-For structures determined by techniques that produce a density map (X-ray crystallography and cryo-EM), the map is your most direct visual evidence of the molecule’s shape and position. The atomic model should fit snugly within this density.
+Para estruturas determinadas por técnicas que produzem um mapa de densidade (cristalografia de raios-X e criomicroscopia eletrónica), o mapa é a sua evidência visual mais direta da forma e posição da molécula. O modelo atómico deve encaixar-se confortavelmente dentro desta densidade.
 
-What to check visually in the density:
+O que verificar visualmente na densidade:
 
-* **Backbone trace:** Does the protein or nucleic acid backbone follow continuous density? Are there breaks or places where the backbone seems forced into a position without density support?
-* **Side chain / Base placement:** Do the side chains of amino acids or bases of nucleotides fit neatly into distinct lobes of density? Or do they appear to stick out into empty space, or clash with the surrounding density?
-* **Ligand fit:** Does a bound ligand fit neatly into the density within the binding site? Is there a significant positive or negative difference in density around the ligand, suggesting it is mismodelled, partially occupied, or not present?
+* **Traçado da cadeia principal:** A cadeia principal da proteína ou ácido nucleico segue uma densidade contínua? Existem interrupções ou locais onde a cadeia principal parece forçada a uma posição sem suporte de densidade?
+* **Posicionamento da cadeia lateral / Base:** As cadeias laterais dos aminoácidos ou as bases dos nucleótidos encaixam-se de forma organizada em lobos distintos de densidade? Ou parecem projetar-se para o espaço vazio ou colidir com a densidade circundante?
+* **Ajuste do ligando:** Um ligando ligado encaixa-se de forma organizada na densidade dentro do sítio de ligação? Existe uma diferença positiva ou negativa significativa na densidade à volta do ligando, sugerindo que está mal modelado, parcialmente ocupado ou ausente?
 
+Texto Explicativo com Dica de Ferramenta
 
-
-
-
-Explainer Text with Tooltip
-
-
-
-* Ligand fit: Does a bound ligand fit neatly into the density within the binding site? Is there a
-  significant positive or negative difference
-  This refers to peaks (positive difference) or troughs (negative difference) in the electron density map, indicating where atoms might be present or absent compared to the current model.
-  in density around the ligand, suggesting it is mismodelled, partially occupied, or not present?
+* Ajuste do ligando: Um ligando ligado encaixa-se de forma organizada na densidade dentro do sítio de ligação? Existe uma
+  diferença positiva ou negativa significativa
+  Isto refere-se a picos (diferença positiva) ou vales (diferença negativa) no mapa de densidade eletrónica, indicando onde os átomos podem estar presentes ou ausentes em comparação com o modelo atual.
+  na densidade à volta do ligando, sugerindo que está mal modelado, parcialmente ocupado ou ausente?
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -4308,7 +4302,7 @@ Poor ligand fit: Diclofenac in the binding site of C-lobe complex (PDB ID:
     </script>
 </div>
 
-* **Areas of weak or missing density:** Are there regions (like loops or termini) where the density is very weak or completely absent? This indicates that these parts of the molecule are likely flexible or disordered and may not have a single fixed conformation in the crystal or sample. Models built into weak or missing density are less reliable. Researchers may still model these regions, perhaps based on prior knowledge or connecting segments, but their accuracy is lower. You must decide if the model quality in such a region is sufficient for your needs.
+* **Áreas de densidade fraca ou ausente:** Existem regiões (como laços ou terminais) onde a densidade é muito fraca ou completamente ausente? Isto indica que estas partes da molécula são provavelmente flexíveis ou desordenadas e podem não ter uma única conformação fixa no cristal ou na amostra. Os modelos construídos em densidade fraca ou ausente são menos fiáveis. Os investigadores podem ainda modelar estas regiões, talvez com base em conhecimento prévio ou conectando segmentos, mas a sua precisão é menor. Tem de decidir se a qualidade do modelo numa região destas é suficiente para as suas necessidades.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

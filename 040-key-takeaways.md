@@ -1,42 +1,42 @@
 ---
 layout: default
-title: 'Key takeaways'
+title: 'Principais conclusões'
 ---
 
-# Key takeaways
+# Principais conclusões
 
-You have now explored the key concepts, tools, and metrics used to assess the quality of experimental macromolecular structures deposited in the PDB. Remember that every model is a representation of the experimental data and the way it was processed, and its reliability can vary. Your ability to critically evaluate these structures is vital for the success and validity of your research.
+Já explorou os principais conceitos, ferramentas e métricas utilizadas para avaliar a qualidade de estruturas macromoleculares experimentais depositadas no PDB. Lembre-se que cada modelo é uma representação dos dados experimentais e da forma como foram processados, e a sua fiabilidade pode variar. A sua capacidade de avaliar criticamente estas estruturas é vital para o sucesso e validade da sua investigação.
 
-To confidently use a structural model, you need to synthesise information from several sources. Here are the key takeaways and guiding questions to help you “put it all together”.
+Para utilizar um modelo estrutural com confiança, precisa de sintetizar informações de várias fontes. Aqui estão as principais conclusões e questões orientadoras para o ajudar a “juntar tudo”.
 
-Start with a **[global overview](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/global-quality-assessment/key-global-validation-metrics/)**; get a general sense of the structure’s overall quality using global metrics.
+Comece por uma **[visão geral global](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/global-quality-assessment/key-global-validation-metrics/)**; obtenha uma noção geral da qualidade global da estrutura utilizando métricas globais.
 
-* Check the resolution.
-* Look at the Validation Slider on the PDB entry page for a quick visual summary and comparison to other structures. Are the key metrics (R-free, Clashscore, outlier percentages, RSRZ/Residue Inclusion) in the blue (better than average) or red (worse than average) regions?
-* Consult the summary page of the PDB Validation Report for specific values and percentile ranks for metrics like R-free, clashscore, Ramachandran and sidechain outliers, RSRZ outliers, assignment completeness, restraint violations or Q-score.
-* If your structure has ligands, quickly check the overall fit using metrics like Ligand RSCC and RSR.
+* Verifique a resolução.
+* Consulte o Validation Slider na página de entrada do PDB para um resumo visual rápido e comparação com outras estruturas. As principais métricas (R-free, Clashscore, percentagens de outliers, RSRZ/Inclusão de Resíduos) estão nas regiões azul (melhor que a média) ou vermelha (pior que a média)?
+* Consulte a página de resumo do PDB Validation Report para valores específicos e percentis para métricas como R-free, clashscore, Ramachandran e outliers de cadeia lateral, outliers RSRZ, completude da atribuição, violações de restrições ou Q-score.
+* Se a sua estrutura tiver ligandos, verifique rapidamente o ajuste geral utilizando métricas como Ligand RSCC e RSR.
 
-Perform **[local assessment](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/local-quality-assesment/)** on regions of interest; global metrics can mask local issues. You must evaluate the quality of the specific parts of the structure relevant to your research.
+Realize uma **[avaliação local](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/local-quality-assesment/)** nas regiões de interesse; as métricas globais podem mascarar problemas locais. Tem de avaliar a qualidade das partes específicas da estrutura relevantes para a sua investigação.
 
-* Use visual inspection with molecular viewers (like [PyMol](https://www.pymol.org/), [ChimeraX](https://www.cgl.ucsf.edu/chimerax/) or [YASARA](https://www.yasara.org/)) to examine the model in 3D.
-* Crucially, inspect the model’s fit to the experimental data. Does the model follow the density map? Are there signs of missing atoms or density where the model shouldn’t be?
-* Check the local geometry of residues or ligands in your region of interest. Are there Ramachandran outliers, sidechain outliers, or unusual bond lengths/angles listed in the Validation Report for these specific residues? Is this unusual geometry supported by clear experimental data?
-* Identify and assess the significance of atomic clashes in your region of interest using the Validation Report or molecular viewers.
-* If studying a ligand, carefully assess its fit to density (RSCC/RSR values) and its stereochemistry.
-* Is this region modelled despite weak or missing experimental density? If so, be aware of the lower confidence in its accuracy.
-* For NMR structures, check for restraint violations in this region. These violations indicate that the model is inconsistent with the experimental data and suggest potential inaccuracies in the local structure.
+* Utilize visualização molecular (como [PyMol](https://www.pymol.org/), [ChimeraX](https://www.cgl.ucsf.edu/chimerax/) ou [YASARA](https://www.yasara.org/)) para examinar o modelo em 3D.
+* Crucialmente, inspecione a adequação do modelo aos dados experimentais. O modelo segue o mapa de densidade? Existem sinais de átomos em falta ou densidade onde o modelo não deveria estar?
+* Verifique a geometria local de resíduos ou ligandos na sua região de interesse. Existem valores atípicos de Ramachandran, valores atípicos de cadeia lateral ou comprimentos/ângulos de ligação invulgares listados no Relatório de Validação para estes resíduos específicos? Esta geometria invulgar é suportada por dados experimentais claros?
+* Identifique e avalie a importância de colisões atómicas na sua região de interesse utilizando o Relatório de Validação ou visualizadores moleculares.
+* Se estiver a estudar um ligando, avalie cuidadosamente a sua adequação à densidade (valores RSCC/RSR) e a sua estereoquímica.
+* Esta região está modelada apesar de uma densidade experimental fraca ou inexistente? Se sim, esteja ciente da menor confiança na sua precisão.
+* Para estruturas de RMN, verifique se existem violações de restrições nesta região. Estas violações indicam que o modelo é inconsistente com os dados experimentais e sugerem potenciais imprecisões na estrutura local.
 
-**Consider other important factors**; think about factors that influence the model’s completeness, flexibility, and relevance.
+**Considere outros fatores importantes**; pense em fatores que influenciam a completude, flexibilidade e relevância do modelo.
 
-* Are there missing regions in the model, especially in areas important for your research? Remember, these are often disordered or flexible regions not visible in the experimental data.
-* Does the structure represent the correct conformational state of the molecule for your study (e.g., bound vs. unbound)?
-* Be aware of how hydrogen atoms are handled by different experimental methods, as this can affect the interpretation of interactions and side chain identity.
-* If dealing with very large proteins, remember that they might be assembled from fragments or domains solved separately.
+* Existem regiões em falta no modelo, especialmente em áreas importantes para a sua investigação? Lembre-se, estas são frequentemente regiões desordenadas ou flexíveis não visíveis nos dados experimentais.
+* A estrutura representa o estado conformacional correto da molécula para o seu estudo (por exemplo, ligado vs. não ligado)?
+* Esteja ciente de como os átomos de hidrogénio são tratados por diferentes métodos experimentais, pois isso pode afetar a interpretação das interações e da identidade da cadeia lateral.
+* Se estiver a lidar com proteínas muito grandes, lembre-se que podem ser montadas a partir de fragmentos ou domínios resolvidos separadamente.
 
-The scientific paper provides essential context about the experiment, data, modelling choices, and the authors’ interpretation of the structure. This is crucial for understanding the strengths and limitations of the model in its biological context.
+O artigo científico fornece um contexto essencial sobre o experimento, os dados, as escolhas de modelação e a interpretação da estrutura pelos autores. Isto é crucial para compreender os pontos fortes e as limitações do modelo no seu contexto biológico.
 
-By systematically evaluating structures using this multi-faceted approach, starting global, checking locally, considering other factors, and consulting the original literature, you can gain confidence in the models you use and ensure their appropriateness for your research questions.
+Ao avaliar sistematicamente as estruturas utilizando esta abordagem multifacetada, começando globalmente, verificando localmente, considerando outros fatores e consultando a literatura original, pode ganhar confiança nos modelos que utiliza e garantir a sua adequação para as suas questões de investigação.
 
-Remember that validation is an ongoing process. The wwPDB provides comprehensive [Validation Report user guides](https://www.wwpdb.org/validation/validation-reports) on their website if you wish to delve deeper into specific metrics or sections of the report.
+Lembre-se que a validação é um processo contínuo. O wwPDB fornece guias de utilizador abrangentes para o [Relatório de Validação](https://www.wwpdb.org/validation/validation-reports) no seu website se desejar aprofundar métricas ou secções específicas do relatório.
 
-Sometimes, the quality of a structure can be improved through re-refinement using automated procedures like those available through [PDB-REDO](https://pdb-redo.eu/). This service re-refines structures deposited in the PDB using updated software and protocols and can sometimes result in models with improved validation statistics, especially for older entries or those determined at lower resolution. Comparing the original PDB entry with a corresponding PDB-REDO entry (if available) can be another way to assess potential model improvements.
+Por vezes, a qualidade de uma estrutura pode ser melhorada através de um novo refinamento utilizando procedimentos automatizados como os disponíveis através do [PDB-REDO](https://pdb-redo.eu/). Este serviço refina novamente as estruturas depositadas no PDB utilizando software e protocolos atualizados e, por vezes, pode resultar em modelos com estatísticas de validação melhoradas, especialmente para entradas mais antigas ou aquelas determinadas a menor resolução. Comparar a entrada PDB original com uma entrada PDB-REDO correspondente (se disponível) pode ser outra forma de avaliar potenciais melhorias do modelo.

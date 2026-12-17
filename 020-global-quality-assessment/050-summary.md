@@ -1,27 +1,27 @@
 ---
 layout: default
-title: 'Summary'
+title: 'Resumo'
 ---
 
-# Summary
+# Resumo
 
-Macromolecular models are hypotheses about atomic arrangements and must be validated against experimental data and fundamental chemical/physical principles.
+Modelos macromoleculares são hipóteses sobre arranjos atómicos e devem ser validados com base em dados experimentais e princípios químicos/físicos fundamentais.
 
-Global quality assessment gives you an overall picture of a model’s reliability. It’s a crucial first step before looking at specific regions.
+A avaliação global da qualidade fornece uma visão geral da fiabilidade de um modelo. É um passo crucial antes de analisar regiões específicas.
 
-Look for these key global metrics, especially in the PDB Validation Slider and the PDB Validation Report:
+Procure estas métricas globais chave, especialmente no PDB Validation Slider e no PDB Validation Report:
 
-* **Resolution (X-ray, cryo-EM):** Indicates the level of detail. Lower Ångström values mean higher resolution and generally more accurate atomic positions.
-* **R-free (X-ray):** A key measure of how well the model fits unseen experimental data, helping detect overfitting. Lower values are better.
-* **Clashscore:** Quantifies physically improbable atomic overlaps (atoms too close together). Lower values are better.
-* **Ramachandran outliers:** Percentage of protein backbone residues with unfavourable angles. Lower percentages are better and can flag potential errors.
-* **Sidechain outliers:** Percentage of residues with unusual sidechain arrangements. Lower percentages are better.
-* **RSRZ outliers (X-ray) / Residue inclusion outliers (cryo-EM):** Percentage of residues that don’t fit well into the experimental density map. Lower percentages are better.
-* **Q-score (high-res cryo-EM):** Measures how well atoms/residues are resolved in the EM map. Higher values indicate a better fit and more reliability in that area.
-* **Ligand RSCC and RSR (with ligands):** Assess how well a ligand fits the experimental density in its binding site. High RSCC (near 1.0) and low RSR (near 0) indicate a good fit. If a ligand has an RSCC value below 0.8 and/or an RSR value above 0.4, it is highlighted in the validation report as a potential issue. This indicates that the experimental data may not fully support the modelled ligand, and its interpretation should be approached with caution.
-* **Assignment completeness (NMR):** Percentage of expected chemical shifts that have been assigned. Higher percentages are better.
-* **Restraint violations (NMR):** Number and magnitude of distance and dihedral angle restraints violated by the model. Lower numbers and magnitudes are better, especially for “consistently violated” restraints.
+* **Resolução (raios-X, criomicroscopia eletrónica):** Indica o nível de detalhe. Valores de Ångström mais baixos significam maior resolução e, geralmente, posições atómicas mais precisas.
+* **R-free (raios-X):** Uma medida chave de quão bem o modelo se ajusta a dados experimentais não observados, ajudando a detetar o sobreajuste. Valores mais baixos são melhores.
+* **Clashscore:** Quantifica sobreposições atómicas fisicamente improváveis (átomos demasiado próximos). Valores mais baixos são melhores.
+* **Outliers de Ramachandran:** Percentagem de resíduos da cadeia principal da proteína com ângulos desfavoráveis. Percentagens mais baixas são melhores e podem indicar potenciais erros.
+* **Outliers de cadeias laterais:** Percentagem de resíduos com arranjos de cadeias laterais invulgares. Percentagens mais baixas são melhores.
+* **Outliers RSRZ (raios-X) / Outliers de inclusão de resíduos (criomicroscopia eletrónica):** Percentagem de resíduos que não se ajustam bem ao mapa de densidade experimental. Percentagens mais baixas são melhores.
+* **Q-score (criomicroscopia eletrónica de alta resolução):** Mede quão bem os átomos/resíduos são resolvidos no mapa de ME. Valores mais altos indicam um melhor ajuste e maior fiabilidade nessa área.
+* **RSCC e RSR do ligando (com ligandos):** Avaliam quão bem um ligando se ajusta à densidade experimental no seu sítio de ligação. RSCC alto (próximo de 1,0) e RSR baixo (próximo de 0) indicam um bom ajuste. Se um ligando tiver um valor de RSCC inferior a 0,8 e/ou um valor de RSR superior a 0,4, é destacado no relatório de validação como um potencial problema. Isto indica que os dados experimentais podem não suportar totalmente o ligando modelado e a sua interpretação deve ser abordada com cautela.
+* **Completude da atribuição (RMN):** Percentagem de deslocamentos químicos esperados que foram atribuídos. Percentagens mais altas são melhores.
+* **Violações de restrição (RMN):** Número e magnitude das restrições de distância e ângulo diedro violadas pelo modelo. Números e magnitudes mais baixos são melhores, especialmente para restrições “consistentemente violadas”.
 
-Use the PDB Validation Slider for a quick comparison of these metrics to other structures. The PDB Validation Report (PDF) provides a detailed summary on its first page and visual chain-by-chain summaries that highlight regions with geometric or density fit issues.
+Utilize o PDB Validation Slider para uma comparação rápida destas métricas com outras estruturas. O PDB Validation Report (PDF) fornece um resumo detalhado na sua primeira página e resumos visuais cadeia a cadeia que destacam regiões com problemas geométricos ou de ajuste de densidade.
 
-No single global metric is perfect; global scores can sometimes hide problems in specific regions of the model. Always consider the resolution, the experimental method, and the biological question you are trying to answer when evaluating quality. The original scientific publication can provide valuable context.
+Não existe uma métrica global perfeita; as pontuações globais podem, por vezes, ocultar problemas em regiões específicas do modelo. Considere sempre a resolução, o método experimental e a questão biológica que está a tentar responder ao avaliar a qualidade. A publicação científica original pode fornecer um contexto valioso.

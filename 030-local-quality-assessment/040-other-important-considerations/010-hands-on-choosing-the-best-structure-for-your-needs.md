@@ -1,27 +1,27 @@
 ---
 layout: default
-title: 'Hands-on: Choosing the best structure for your needs'
+title: 'Prático: Escolher a melhor estrutura para as suas necessidades'
 ---
 
-# Hands-on: Choosing the best structure for your needs
+# Prática: Escolher a melhor estrutura para as suas necessidades
 
-When deciding on a structure to use to support your research, you may need to consider more than just validation. For example, you may want to consider:
+Ao decidir sobre uma estrutura a utilizar para apoiar a sua investigação, poderá precisar de considerar mais do que apenas a validação. Por exemplo, poderá querer considerar:
 
-* Structural coverage of the protein chain
-* The experimental technique used to determine the structure
-* Resolution of the data used to build the model
-* Presence of bound small molecules in the structure
-* Presence of protein-protein interactions in the structure
+* Cobertura estrutural da cadeia proteica
+* A técnica experimental utilizada para determinar a estrutura
+* Resolução dos dados utilizados para construir o modelo
+* Presença de pequenas moléculas ligadas na estrutura
+* Presença de interações proteína-proteína na estrutura
 
-Each of the wwPDB partner sites has search functionalities that allow you to fine-tune your search around a selection of these features. All sites allow you to refine your search by molecule name, experimental technique and resolution, while the search results then allow you to see the molecules within the particular structures.
+Cada um dos sítios parceiros do wwPDB tem funcionalidades de pesquisa que lhe permitem ajustar a sua pesquisa em torno de uma seleção destas características. Todos os sítios permitem-lhe refinar a sua pesquisa por nome da molécula, técnica experimental e resolução, enquanto os resultados da pesquisa permitem-lhe ver as moléculas dentro das estruturas particulares.
 
-For the following example, we are looking for alcohol dehydrogenase structures solved by X-ray diffraction to a resolution better than 1.5 Angstrom.
+Para o exemplo seguinte, estamos à procura de estruturas de álcool desidrogenase resolvidas por difração de raios-X a uma resolução superior a 1,5 Angstrom.
 
-In both cases, 3 entries are returned:
+Em ambos os casos, são devolvidas 3 entradas:
 
-The search allows you to further sort these results by other metrics, though the options for sorting differ between the two sites.
+A pesquisa permite-lhe ordenar ainda mais estes resultados por outras métricas, embora as opções de ordenação difiram entre os dois sítios.
 
-* **Question 1.**Try sorting the search by ‘Entry all residues: more to less’ – this sorts the search so that the top result has the highest coverage. Which entry is given at the top?
-* **Question 2.**Try sorting the search by ‘Quality (desc)’ – this sorts your results by a combination of coverage, resolution and validation score. Which entry is given at the top?
+* **Questão 1.** Tente ordenar a pesquisa por ‘Entry all residues: more to less’ – isto ordena a pesquisa de forma que o resultado principal tenha a cobertura mais elevada. Qual é a entrada dada no topo?
+* **Questão 2.** Tente ordenar a pesquisa por ‘Quality (desc)’ – isto ordena os seus resultados por uma combinação de cobertura, resolução e pontuação de validação. Qual é a entrada dada no topo?
 
-Try changing some of the parameters at each website to specify your own search criteria and sort your results using some of the metrics suggested above. Work out which website works best for you!
+Tente alterar alguns dos parâmetros em cada sítio para especificar os seus próprios critérios de pesquisa e ordenar os seus resultados utilizando algumas das métricas sugeridas acima. Descubra qual o sítio que funciona melhor para si!

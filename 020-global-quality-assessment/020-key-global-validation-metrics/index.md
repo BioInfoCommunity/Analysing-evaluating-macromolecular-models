@@ -1,10 +1,10 @@
 ---
 layout: default
-title: 'Key global validation metrics'
+title: 'Métricas globais de validação chave'
 ---
 
-# Key global validation metrics
+# Métricas globais de validação
 
-A range of metrics is used to evaluate the overall quality of macromolecular models. These metrics can broadly be grouped based on whether they assess how well the model fits the experimental data or how well it conforms to prior knowledge (fundamental chemical and physical principles or statistical properties of large groups of structure models).
+Uma variedade de métricas é utilizada para avaliar a qualidade geral de modelos macromoleculares. Estas métricas podem ser agrupadas de forma geral com base em se avaliam o quão bem o modelo se ajusta aos dados experimentais ou o quão bem ele está em conformidade com o conhecimento prévio (princípios químicos e físicos fundamentais ou propriedades estatísticas de grandes grupos de modelos de estrutura).
 
-Some of these global metrics are calculated by aggregating results from checks performed at a more local level (e.g., per-residue or per-atom) into overall summary statistics (like percentages or average deviations) that provide an overall picture.
+Algumas destas métricas globais são calculadas agregando resultados de verificações realizadas a um nível mais local (por exemplo, por resíduo ou por átomo) em estatísticas sumárias gerais (como percentagens ou desvios médios) que fornecem uma visão geral.

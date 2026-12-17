@@ -1,22 +1,22 @@
 ---
 layout: default
-title: 'For AlphaFold models'
+title: 'Para modelos AlphaFold'
 ---
 
-# For AlphaFold models
+# Para modelos AlphaFold
 
-Computational models, especially those from AlphaFold, do not have experimental data fit metrics like R-factors or FSC because they are not derived directly from experimental scattering or resonance data. Instead, their quality is assessed by their predicted accuracy and confidence scores.
+Os modelos computacionais, especialmente aqueles do AlphaFold, não têm métricas de ajuste de dados experimentais como fatores R ou FSC porque não são derivados diretamente de dados experimentais de dispersão ou ressonância. Em vez disso, a sua qualidade é avaliada pela sua precisão predita e pontuações de confiança.
 
-### **Predicted Local Distance Difference Test (pLDDT)**
+### **Teste de Diferença de Distância Local Predita (pLDDT)**
 
-pLDDT is a per-residue score (ranging from 0 to 100) that estimates the local confidence of the model at each amino acid residue. It predicts how well the model’s predicted structure for that residue would agree with the true structure.
+O pLDDT é uma pontuação por resíduo (que varia de 0 a 100) que estima a confiança local do modelo em cada resíduo de aminoácido. Prediz o quão bem a estrutura predita do modelo para esse resíduo concordaria com a estrutura real.
 
-Visually, pLDDT is often colour-coded onto the protein backbone (e.g., dark blue for very high confidence, light blue for high, yellow for low, and red for very low). Pay close attention to the pLDDT of your region of interest.
+Visualmente, o pLDDT é frequentemente codificado por cores na espinha dorsal da proteína (por exemplo, azul escuro para confiança muito alta, azul claro para alta, amarelo para baixa e vermelho para muito baixa). Preste muita atenção ao pLDDT da sua região de interesse.
 
-### **Predicted Aligned Error (PAE)**
+### **Erro Alinhado Predito (PAE)**
 
-This metric shows the expected error in the relative positions of any two residues. PAE is defined as the expected positional error at residue X, measured in Ångströms (Å), if the predicted and actual structures were aligned on residue Y.
+Esta métrica mostra o erro esperado nas posições relativas de quaisquer dois resíduos. O PAE é definido como o erro posicional esperado no resíduo X, medido em Ångströms (Å), se as estruturas predita e real fossem alinhadas no resíduo Y.
 
-PAE is particularly useful for understanding the relative orientations of domains or subunits in multi-domain proteins, indicating which parts are confidently positioned relative to each other versus those that might be flexible.
+O PAE é particularmente útil para compreender as orientações relativas de domínios ou subunidades em proteínas multidomínio, indicando quais partes estão posicionadas com confiança em relação umas às outras versus aquelas que podem ser flexíveis.
 
-For a deeper dive into AlphaFold usage and model interpretation, refer to the **[AlphaFold: A Practical Guide](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/)** online course.
+Para um aprofundamento sobre a utilização do AlphaFold e a interpretação dos modelos, consulte o curso online **[AlphaFold: A Practical Guide](https://www.ebi.ac.uk/training/online/courses/alphafold/inputs-and-outputs/evaluating-alphafolds-predicted-structures-using-confidence-scores/)**.

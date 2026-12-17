@@ -1,16 +1,16 @@
 ---
 layout: default
-title: 'Other important considerations for global assessment'
+title: 'Outras considerações importantes para avaliação global'
 ---
 
-# Other important considerations for global assessment
+# Outras considerações importantes para a avaliação global
 
-In experimental structure determination (particularly X-ray and cryo-EM), the process of building and refining a model can introduce “model bias”. This means the resulting model might reflect the *a priori* knowledge or assumptions used during refinement (e.g., ideal bond lengths, preferred angles) more strongly than the experimental data itself, specifically if the data is weak or at a lower resolution. Global validation metrics, such as R-free and RSRZ, help identify potential areas where the model may be biased away from the actual experimental data.
+Na determinação experimental de estruturas (particularmente por raios-X e criomicroscopia eletrónica), o processo de construção e refinamento de um modelo pode introduzir um “vies de modelo”. Isto significa que o modelo resultante pode refletir o conhecimento ou as assunções *a priori* utilizadas durante o refinamento (por exemplo, comprimentos de ligação ideais, ângulos preferidos) mais fortemente do que os dados experimentais em si, especialmente se os dados forem fracos ou tiverem uma resolução inferior. As métricas de validação global, como R-free e RSRZ, ajudam a identificar potenciais áreas onde o modelo pode estar enviesado em relação aos dados experimentais reais.
 
-The reported resolution is an average for the entire dataset or map. Some parts of the structure might be much better resolved than others. Global metrics give an average, but a local assessment is needed to check regions of specific interest
+A resolução reportada é uma média para todo o conjunto de dados ou mapa. Algumas partes da estrutura podem estar muito melhor resolvidas do que outras. As métricas globais fornecem uma média, mas é necessária uma avaliação local para verificar regiões de interesse específico.
 
-While validation metrics allow comparison of structures determined by the same method and a similar resolution, comparing metrics directly between structures from different methods (e.g. a high-resolution X-ray structure vs. a medium-resolution cryo-EM structure) requires caution. The strengths, weaknesses, and the nature of the data are different.
+Embora as métricas de validação permitam a comparação de estruturas determinadas pelo mesmo método e com uma resolução semelhante, comparar métricas diretamente entre estruturas de métodos diferentes (por exemplo, uma estrutura de raios-X de alta resolução versus uma estrutura de criomicroscopia eletrónica de resolução média) requer cautela. As forças, fraquezas e a natureza dos dados são diferentes.
 
-No single metric tells the whole story; always consider the biological question you are asking and the experimental method used. What might be acceptable quality for one type of study (e.g., overall shape) might be insufficient for another (e.g., drug design targeting a specific pocket).
+Nenhuma métrica única conta toda a história; considere sempre a questão biológica que está a colocar e o método experimental utilizado. O que pode ser uma qualidade aceitável para um tipo de estudo (por exemplo, a forma geral) pode ser insuficiente para outro (por exemplo, o desenho de fármacos que visam um bolso específico).
 
-Always refer to the original scientific publication associated with the PDB entry. The paper provides essential context about the biological question, the experimental conditions, the methods used, additional validation data (e.g., biochemical assays, spectroscopy), and the authors’ own assessment and interpretation of the structure. This is crucial for understanding the limitations and strengths of the model in its biological context and for interpreting global metrics in the proper context.
+Consulte sempre a publicação científica original associada à entrada PDB. O artigo fornece um contexto essencial sobre a questão biológica, as condições experimentais, os métodos utilizados, dados de validação adicionais (por exemplo, ensaios bioquímicos, espectroscopia) e a própria avaliação e interpretação da estrutura pelos autores. Isto é crucial para compreender as limitações e os pontos fortes do modelo no seu contexto biológico e para interpretar as métricas globais no contexto adequado.

@@ -1,120 +1,120 @@
 ---
 layout: default
-title: 'Your feedback'
+title: 'Predição da Estrutura de Proteínas com AlphaFold e Avaliação com AlphaMissense'
 ---
 
-# Your feedback
+# O seu feedback
 
-Your feedback 2024 new
-Please tell us your thoughts about this tutorial. Your feedback helps us improve our training and enhance your learning experience.
+O seu feedback 2024 novo
+Por favor, diga-nos o que pensa sobre este tutorial. O seu feedback ajuda-nos a melhorar a nossa formação e a melhorar a sua experiência de aprendizagem.
 
-Please tell us your overall rating for the tutorial.
+Por favor, indique a sua avaliação geral para o tutorial.
 \*
 
-Poor
+Mau
 
-Satisfactory
+Satisfatório
 
-Good
+Bom
 
-Very good
+Muito bom
 
-Excellent
+Excelente
 
-Did you complete all of this tutorial?
+Concluiu todo este tutorial?
 \*
 
-Yes
+Sim
 
-No
+Não
 
-Will you apply what you have learnt in your research/work?
+Irá aplicar o que aprendeu na sua investigação/trabalho?
 \*
 
-Yes
+Sim
 
-No
+Não
 
-Maybe
+Talvez
 
-If yes, please tell us how will you use the knowledge learned in this tutorial (you may chose more than one option):
+Se sim, por favor, diga-nos como irá usar o conhecimento aprendido neste tutorial (pode escolher mais do que uma opção):
 
-To analyse data
+Para analisar dados
 
-To submit data to a data resource
+Para submeter dados a um recurso de dados
 
-To use publicly available data
+Para usar dados publicamente disponíveis
 
-To teach others
+Para ensinar outras pessoas
 
-To use in my studies
+Para usar nos meus estudos
 
-Other
+Outro
 
-If you selected other, please tell us more.
+Se selecionou outro, por favor, diga-nos mais.
 
-What did you like about the tutorial?
+O que gostou no tutorial?
 
-What could be improved?
+O que poderia ser melhorado?
 
-Any other comments?
+Algum outro comentário?
 
-Please select the option that best describes your current career stage.
+Por favor, selecione a opção que melhor descreve o seu estágio de carreira atual.
 \*
 
-Undergraduate student
+Estudante de licenciatura
 
-Masters student
+Estudante de mestrado
 
-PhD student
+Doutorando
 
-Postdoctoral researcher
+Investigador pós-doutorado
 
-Principal investigator
+Investigador principal
 
-Research technician
+Técnico de investigação
 
-Staff scientist
+Cientista de pessoal
 
-Other
+Outro
 
-What is your primary discipline?
+Qual é a sua principal área de estudo?
 \*
 
-Structural biology
+Biologia estrutural
 
-Molecular biology/Biochemistry/Cell Biology
+Biologia molecular/Bioquímica/Biologia celular
 
-Medicinal chemistry / drug discovery
+Química medicinal / descoberta de fármacos
 
-Protein design
+Desenho de proteínas
 
-Bioinformatics
+Bioinformática
 
-AI/ML research
+Investigação em IA/ML
 
-Other
+Outro
 
-If you selected other, please tell us more.
+Se selecionou outro, por favor, diga-nos mais.
 
-How would you describe the organisation in which you work?
+Como descreveria a organização em que trabalha?
 \*
 
-An academic/research institute
+Um instituto académico/de investigação
 
-An industrial organisation
+Uma organização industrial
 
-A clinical/healthcare organisation
+Uma organização clínica/de saúde
 
-Other
+Outro
 
-Country of residence
+País de residência
 \*
 
-AfghanistanAland IslandsAlbaniaAlgeriaAmerican SamoaAndorraAngolaAnguillaAntarcticaAntigua and BarbudaArgentinaArmeniaArubaAustraliaAustriaAzerbaijanBahamasBahrainBangladeshBarbadosBelarusBelgiumBelizeBeninBermudaBhutanBoliviaBonaire, Sint Eustatius and SabaBosnia and HerzegovinaBotswanaBouvet IslandBrazilBritish Indian Ocean TerritoryBruneiBulgariaBurkina FasoBurundiCôte d'IvoireCambodiaCameroonCanadaCape VerdeCayman IslandsCentral African RepublicChadChileChinaChristmas IslandCocos (Keeling) IslandsColombiaComorosCongoCook IslandsCosta RicaCroatiaCubaCuracaoCyprusCzech RepublicDenmarkDjiboutiDominicaDominican RepublicEast TimorEcuadorEgyptEl SalvadorEquatorial GuineaEritreaEstoniaEthiopiaFalkland Islands (Malvinas)Faroe IslandsFijiFinlandFranceFrench GuianaFrench PolynesiaFrench Southern TerritoriesGabonGambiaGeorgiaGermanyGhanaGibraltarGreeceGreenlandGrenadaGuadeloupeGuamGuatemalaGuernseyGuineaGuinea-BissauGuyanaHaitiHeard Island and McDonald IslandsHoly SeeHondurasHong KongHungaryIcelandIndiaIndonesiaIranIraqIrelandIsle of ManIsraelItalyJamaicaJapanJerseyJordanKazakhstanKenyaKiribatiKosovoKuwaitKyrgyzstanLaosLatviaLebanonLesothoLiberiaLibyaLiechtensteinLithuaniaLuxembourgMacaoMacedoniaMadagascarMalawiMalaysiaMaldivesMaliMaltaMarshall IslandsMartiniqueMauritaniaMauritiusMayotteMexicoMicronesiaMoldovaMonacoMongoliaMontenegroMontserratMoroccoMozambiqueMyanmarNamibiaNauruNepalNetherlandsNew CaledoniaNew ZealandNicaraguaNigerNigeriaNiueNorfolk IslandNorth KoreaNorthern Mariana IslandsNorwayOmanPakistanPalauPalestinePanamaPapua New GuineaParaguayPeruPhilippinesPitcairnPolandPortugalPuerto RicoQatarReunionRomaniaRussiaRwandaSaint BarthelemySaint Helena, Ascension and Tristan da CunhaSaint Kitts and NevisSaint LuciaSaint Martin (French part)Saint Pierre and MiquelonSaint Vincent and the GrenadinesSamoaSan MarinoSao Tome and PrincipeSaudi ArabiaSenegalSerbiaSeychellesSierra LeoneSingaporeSint Maarten (Dutch part)SlovakiaSloveniaSolomon IslandsSomaliaSouth AfricaSouth Georgia and the South Sandwich IslandsSouth KoreaSouth SudanSpainSri LankaSudanSurinameSvalbard and Jan MayenSwazilandSwedenSwitzerlandSyriaTaiwanTajikistanTanzaniaThailandTimor-LesteTogoTokelauTongaTrinidad and TobagoTunisiaTurkeyTurkmenistanTurks and Caicos IslandsTuvaluUgandaUkraineUnited Arab EmiratesUnited KingdomUnited StatesUnited States Minor Outlying IslandsUruguayUzbekistanVanuatuVatican CityVenezuelaVietnamVirgin Islands, BritishVirgin Islands, U.S.Wallis and FutunaWestern SaharaYemenZambiaZimbabwe
+AfeganistãoIlhas ÅlandAlbâniaArgéliaSamoa AmericanaAndorraAngolaAnguillaAntártidaAntígua e BarbudaArgentinaArméniaArubaAustráliaÁustriaAzerbaijãoBahamasBahreinBangladeshBarbadosBielorrússiaBélgicaBelizeBenimBermudasButãoBolíviaBonaire, Santo Eustáquio e SabaBósnia e HerzegovinaBotswanaIlha BouvetBrasilTerritório Britânico do Oceano ÍndicoBruneiBulgáriaBurkina FasoBurundiCosta do MarfimCambojaCamarõesCanadáCabo VerdeIlhas CaimãoRepública Centro-AfricanaChadeChileChinaIlha de NatalIlhas Cocos (Keeling)ColômbiaComoresCongoIlhas CookCosta RicaCroáciaCubaCuraçauChipreRepública ChecaDinamarcaDjiboutiDominicaRepública DominicanaTimor-LesteEquadorEgitoEl SalvadorGuiné EquatorialEritreiaEstóniaEtiópiaIlhas MalvinasIlhas FaroéFijiFinlândiaFrançaGuiana FrancesaPolinésia FrancesaTerritórios Franceses do SulGabãoGâmbiaGeórgiaAlemanhaGanaGibraltarGréciaGroenlândiaGranadaGuadalupeGuamGuatemalaGuernseyGuinéGuiné-BissauGuianaHaitiIlha Heard e Ilhas McDonaldSanta SéHondurasHong KongHungriaIslândiaÍndiaIndonésiaIrãoIraqueIrlandaIlha de ManIsraelItáliaJamaicaJapãoJerseyJordâniaCazaquistãoQuéniaKiribatiKosovoKuwaitQuirguistãoLaosLetóniaLíbanoLesotoLibériaLíbiaLiechtensteinLituâniaLuxemburgoMacauMacedóniaMadagáscarMalawiMalásiaMaldivasMaliMaltaIlhas MarshallMartinicaMauritâniaMaurícioMaioteMéxicoMicronésiaMoldáviaMónacoMongóliaMontenegroMontserratMarrocosMoçambiqueMyanmarNamíbiaNauruNepalPaíses BaixosNova CaledóniaNova ZelândiaNicaráguaNígerNigériaNiueIlha NorfolkCoreia do NorteIlhas Marianas do NorteNoruegaOmãPaquistãoPalauPalestinaPanamáPapua Nova GuinéParaguaiPeruFilipinasPitcairnPolóniaPortugalPuerto RicoQatarReuniãoRoméniaRússiaRuandaSão BartolomeuSanta Helena, Ascensão e Tristão da CunhaSão Cristóvão e NevisSanta LúciaSão Martinho (parte francesa)São Pedro e MiquelonSão Vicente e GranadinasSamoaSan MarinoSão Tomé e PríncipeArábia SauditaSenegalSérviaSeychellesSerra LeoaSingapuraSint Maarten (parte holandesa)EslováquiaEslovéniaIlhas SalomãoSomáliaÁfrica do SulIlhas Geórgia do Sul e Sandwich do SulCoreia do SulSudão do SulEspanhaSri LankaSudãoSurinameSvalbard e Jan MayenSuazilândiaSuéciaSuíçaSíriaTaiwanTajiquistãoTanzâniaTailândiaTimor-LesteTogoTokelauTongaTrinidad e TobagoTunísiaTurquiaTurcomenistãoIlhas Turks e CaicosTuvaluUgandaUcrâniaEmirados Árabes UnidosReino UnidoEstados UnidosIlhas Menores Distantes dos Estados UnidosUruguaiUzbequistãoVanuatuCidade do VaticanoVenezuelaVietnameIlhas Virgens, BritânicasIlhas Virgens, AmericanasWallis e FutunaSaara OcidentalIémenZâmbiaZimbabué
 
-If you are human, leave this field blank.
+Se for humano, deixe este campo em branco.
 
-If you would like some help, please email [trainonline@ebi.ac.uk](mailto: trainonline@ebi.ac.uk) or contact the relevant EMBL-EBI data resource directly using the [EMBL-EBI contact us](https://www.ebi.ac.uk/about/contact/support/) form.
+Se precisar de ajuda, por favor, envie um e-mail para [trainonline@ebi.ac.uk](mailto: trainonline@ebi.ac.uk) ou contacte o recurso de dados EMBL-EBI relevante diretamente usando o formulário [EMBL-EBI contact us](https://www.ebi.ac.uk/about/contact/support/).
 
-Submit
+Submeter

@@ -1,10 +1,10 @@
 ---
 layout: default
-title: 'Finding global metrics in the PDB'
+title: 'Encontrar métricas globais no PDB'
 ---
 
-# Finding global metrics in the PDB
+# Encontrar métricas globais no PDB
 
-The [wwPDB](https://www.wwpdb.org/) (Worldwide Protein Data Bank) provides comprehensive validation information for every deposited entry. This information is crucial for users to assess model quality.
+O [wwPDB](https://www.wwpdb.org/) (Worldwide Protein Data Bank) fornece informação de validação abrangente para cada entrada depositada. Esta informação é crucial para que os utilizadores avaliem a qualidade do modelo.
 
-The two primary ways to access global quality metrics for any PDB entry are the “**Validation slider**” and the detailed PDB “**Validation report**“.
+As duas principais formas de aceder a métricas globais de qualidade para qualquer entrada do PDB são o “**Deslizador de Validação**” e o detalhado “**Relatório de Validação**” do PDB.

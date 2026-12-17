@@ -11,6 +11,8 @@ course:
 languages:
   - code: en
     name: English
+  - code: pt
+    name: Português
 
 labels:
   time_to_complete_text: "Time to complete"

@@ -1,17 +1,17 @@
 ---
 layout: default
-title: 'Walkthrough: Visualising validation metrics on structure'
+title: 'Percorrer: Visualização de métricas de validação na estrutura'
 ---
 
-# Walkthrough: Visualising validation metrics on structure
+# Passo a passo: Visualização de métricas de validação na estrutura
 
-When evaluating a macromolecular structure on the PDBe website, the “Model quality” tab provides crucial insights into the model’s reliability.
+Ao avaliar uma estrutura macromolecular no site PDBe, o separador “Qualidade do modelo” fornece informações cruciais sobre a fiabilidade do modelo.
 
-On this tab, you can find the slider, which contains the visual indicators of clashscore, bond angles/lengths, sidechain rotamer outliers, and RSRZ outliers. These highlight steric clashes, geometric inconsistencies with expected values, and poor model-to-data fit. Along with other key data quality metrics.
+Neste separador, pode encontrar o deslizador, que contém os indicadores visuais de *clashscore*, ângulos/comprimentos de ligação, valores atípicos de rotâmeros de cadeias laterais e valores atípicos de RSRZ. Estes destacam colisões estéricas, inconsistências geométricas com valores esperados e um mau ajuste do modelo aos dados. Juntamente com outras métricas de qualidade de dados importantes.
 
-Crucially, the 3D structure viewer on the right-hand side of the page offers a powerful way to visualise these metrics directly on the model. You can colour the residues in the structure based on validation criteria:
+Crucialmente, o visualizador de estrutura 3D no lado direito da página oferece uma forma poderosa de visualizar estas métricas diretamente no modelo. Pode colorir os resíduos na estrutura com base em critérios de validação:
 
-* **“Issue count”:** This option colours residues based on the total number of validation criteria they are an outlier, providing an immediate visual indication of problematic regions.
-* **“Specific issue”:** Use the dropdown menu to select how the structure is colored. Selecting this allows you to colour the structure according to individual validation problems. This is invaluable for pinpointing specific types of errors. Examples of specific issues you can highlight include: bond lengths, bond angles, clashes, sidechain outliers, Ramachandran outliers, symmetry clashes, planarity deviations
+* **“Contagem de problemas”:** Esta opção colore os resíduos com base no número total de critérios de validação em que são valores atípicos, fornecendo uma indicação visual imediata de regiões problemáticas.
+* **“Problema específico”:** Utilize o menu pendente para selecionar como a estrutura é colorida. Selecionar isto permite-lhe colorir a estrutura de acordo com problemas de validação individuais. Isto é inestimável para identificar tipos específicos de erros. Exemplos de problemas específicos que pode destacar incluem: comprimentos de ligação, ângulos de ligação, colisões, valores atípicos de cadeias laterais, valores atípicos de Ramachandran, colisões de simetria, desvios de planaridade
 
-By interactively exploring these visualisation options, you can quickly identify and focus on areas of the structure that require closer inspection due to validation flags.
+Ao explorar interativamente estas opções de visualização, pode identificar e focar-se rapidamente em áreas da estrutura que requerem uma inspeção mais atenta devido a sinais de validação.

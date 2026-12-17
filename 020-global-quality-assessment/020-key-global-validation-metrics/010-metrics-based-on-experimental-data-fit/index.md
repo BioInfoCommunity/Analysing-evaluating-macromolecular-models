@@ -1,19 +1,19 @@
 ---
 layout: default
-title: 'Key metrics based on experimental data fit'
+title: 'Métricas-chave baseadas no ajuste a dados experimentais'
 ---
 
-# Key metrics based on experimental data fit
+# Métricas-chave baseadas no ajuste aos dados experimentais
 
-These metrics evaluate how well the atomic coordinates of the model explain the experimental data collected.
+Estas métricas avaliam o quão bem as coordenadas atómicas do modelo explicam os dados experimentais recolhidos.
 
-## Resolution (for X-ray and cryoEM)
+## Resolução (para raios-X e criomicroscopia eletrónica)
 
-Resolution, primarily used in X-ray crystallography and cryo-EM, is a fundamental measure of the level of fine detail that can be distinguished in the experimental data and, consequently, in the resulting structural model. It indicates the smallest distance between two points that can be resolved as separate entities.
+A resolução, utilizada principalmente em cristalografia de raios-X e criomicroscopia eletrónica, é uma medida fundamental do nível de detalhe fino que pode ser distinguido nos dados experimentais e, consequentemente, no modelo estrutural resultante. Indica a menor distância entre dois pontos que podem ser resolvidos como entidades separadas.
 
-Resolution is expressed in Ångströms (Å), where 1 Å = 10<sup>-10</sup> meters. Lower values signify higher resolution, meaning you can distinguish finer details. For example, a covalently bonded carbon atom is approximately 1.5 Å in diameter. Therefore, a structure determined at 1.5 Å resolution has a higher level of detail, potentially allowing individual atoms to be clearly distinguished. In contrast, a 3.0 Å resolution structure provides less detail.
+A resolução é expressa em Ångströms (Å), onde 1 Å = 10<sup>-10</sup> metros. Valores mais baixos significam maior resolução, o que significa que pode distinguir detalhes mais finos. Por exemplo, um átomo de carbono ligado covalentemente tem aproximadamente 1,5 Å de diâmetro. Portanto, uma estrutura determinada com uma resolução de 1,5 Å tem um nível de detalhe mais elevado, permitindo potencialmente distinguir átomos individuais com clareza. Em contraste, uma estrutura com resolução de 3,0 Å fornece menos detalhes.
 
-Higher resolution data generally allows for more precise placement of atoms in the model and clearer visualisation of individual atoms and their interactions, typically leading to more accurate and reliable models. Lower resolution structures can still provide valuable information about the overall fold and shape of the macromolecule, but fine details, side-chain conformations, and flexible loop regions might be less reliable.
+Dados de maior resolução permitem geralmente um posicionamento mais preciso dos átomos no modelo e uma visualização mais clara dos átomos individuais e das suas interações, levando tipicamente a modelos mais precisos e fiáveis. Estruturas de menor resolução ainda podem fornecer informações valiosas sobre a dobra e a forma geral da macromolécula, mas detalhes finos, conformações das cadeias laterais e regiões de laço flexíveis podem ser menos fiáveis.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -7283,18 +7283,18 @@ Higher resolution data generally allows for more precise placement of atoms in t
     </script>
 </div>
 
-It is important to note that resolution figures from different techniques (e.g., X-ray vs. cryo-EM) are calculated differently and are not always directly comparable in terms of the level of detail visible throughout the entire model. Local variations in data and model quality can exist even in structures reported at high nominal resolution.
+É importante notar que as resoluções obtidas com diferentes técnicas (por exemplo, raios-X vs. criomicroscopia eletrónica) são calculadas de forma diferente e nem sempre são diretamente comparáveis em termos do nível de detalhe visível em todo o modelo. Variações locais na qualidade dos dados e do modelo podem existir mesmo em estruturas reportadas com alta resolução nominal.
 
 ---
 
-## Hands-on activity: Comparing resolution and detail
+## Atividade prática: Comparar resolução e detalhe
 
-Goal: To visually understand how resolution impacts the level of detail in an X-ray structure.  
-Instructions:
+Objetivo: Compreender visualmente como a resolução afeta o nível de detalhe numa estrutura de raios-X.
+Instruções:
 
-1. Go to the PDBe website ([www.ebi.ac.uk/pdbe/](http://www.ebi.ac.uk/pdbe/)).
-2. Find the PDB entry 1A6M. What is its reported resolution?
-3. Now, find the PDB entry 108M. What is its reported resolution?
-4. Using the Mol\* viewer on the PDB page for each entry, visually compare a specific amino acid, like Tyr103. Can you observe differences in the clarity of the side-chain density and atomic positions between the two resolutions?
+1. Aceda ao site PDBe ([www.ebi.ac.uk/pdbe/](http://www.ebi.ac.uk/pdbe/)).
+2. Encontre a entrada PDB 1A6M. Qual é a resolução reportada?
+3. Agora, encontre a entrada PDB 108M. Qual é a resolução reportada?
+4. Usando o visualizador Mol\* na página PDB para cada entrada, compare visualmente um aminoácido específico, como Tyr103. Consegue observar diferenças na clareza da densidade da cadeia lateral e das posições atómicas entre as duas resoluções?
 
 ## ​

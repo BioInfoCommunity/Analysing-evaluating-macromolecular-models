@@ -1,24 +1,24 @@
 ---
 layout: default
 landing: true
-title: Analysing and evaluating macromolecular models
+title: 'Analisar e avaliar modelos macromoleculares'
 ---
 
-# Analysing and evaluating macromolecular models
+# Analisando e avaliando modelos macromoleculares
 
-This tutorial introduces essential tools and metrics to assess macromolecular model quality, a crucial step for research using structural data.
+Este tutorial introduz ferramentas e métricas essenciais para avaliar a qualidade de modelos macromoleculares, um passo crucial para a investigação que utiliza dados estruturais.
 
-## Who is this course for?
+## Para quem é este curso?
 
-This course is for scientists who are interested in incorporating macromolecular structures or models into their research and want to learn how to critically evaluate their quality. It is particularly relevant for those who need to assess the reliability and applicability of structural data for their biological questions.
+Este curso destina-se a cientistas interessados em incorporar estruturas ou modelos macromoleculares na sua investigação e que pretendem aprender a avaliar criticamente a sua qualidade. É particularmente relevante para aqueles que precisam de avaliar a fiabilidade e a aplicabilidade de dados estruturais para as suas questões biológicas.
 
-## What will I achieve?
+## O que irei alcançar?
 
-By the end of the course, you will be able to:
+No final do curso, será capaz de:
 
-- Explain why assessing the quality of macromolecular models is important in biological research.
-- Evaluate the overall accuracy of macromolecular structures by integrating global and local quality assessments.
-- Identify important global quality metrics for structures determined by X-ray crystallography, cryo-electron microscopy (cryo-EM), and nuclear magnetic resonance (NMR) spectroscopy.
-- List common indicators of local modelling problems.
+- Explicar por que avaliar a qualidade de modelos macromoleculares é importante na investigação biológica.
+- Avaliar a precisão global de estruturas macromoleculares integrando avaliações de qualidade global e local.
+- Identificar métricas globais de qualidade importantes para estruturas determinadas por cristalografia de raios-X, microscopia crioeletrónica (cryo-EM) e espectroscopia de ressonância magnética nuclear (RMN).
+- Listar indicadores comuns de problemas de modelação local.
 
-The original course is available from [EMBL-EBI Training](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/). The source course states that its materials are licensed under [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), except where further licensing details are provided.
+O curso original está disponível em [EMBL-EBI Training](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/). O curso de origem declara que os seus materiais estão licenciados sob [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/), exceto quando são fornecidos detalhes de licenciamento adicionais.

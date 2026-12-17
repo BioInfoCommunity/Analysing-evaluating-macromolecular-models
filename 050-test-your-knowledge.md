@@ -1,8 +1,8 @@
 ---
 layout: default
-title: 'Crosscheck with a crossword'
+title: 'Verificação cruzada com um palavras cruzado'
 ---
 
-# Crosscheck with a crossword
+# Verificar com um palavras cruzado
 
-Are terms still fresh on your mind?
+Os termos ainda estão frescos na sua mente?

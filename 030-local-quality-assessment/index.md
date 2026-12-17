@@ -1,22 +1,22 @@
 ---
 layout: default
-title: 'Local quality assessment'
+title: 'Avaliação local da qualidade'
 ---
 
-# Local quality assessment
+# Avaliação da qualidade local
 
-In the previous section, we explored global metrics that give you an overall sense of a model’s quality. However, a good global score doesn’t guarantee that every part of the model is equally reliable. Flexible regions, surface loops, or specific binding pockets might have lower accuracy than the more rigid core of the molecule. This is why local quality assessment is essential; it allows you to evaluate the reliability of specific regions relevant to your research question.
+Na secção anterior, explorámos métricas globais que fornecem uma ideia geral da qualidade de um modelo. No entanto, uma boa pontuação global não garante que todas as partes do modelo sejam igualmente fiáveis. Regiões flexíveis, laços de superfície ou bolsas de ligação específicas podem ter uma precisão inferior à do núcleo mais rígido da molécula. É por isso que a avaliação da qualidade local é essencial; permite-lhe avaliar a fiabilidade de regiões específicas relevantes para a sua questão de investigação.
 
-Different biological questions require different levels of model accuracy. For example, if you are only interested in the overall fold of a protein or how two large domains are arranged, a lower-resolution model with some local inaccuracies might be sufficient. However, if you are studying how a ligand binds to a specific pocket, designing mutations in an active site, or analysing the dynamics of a flexible loop, you need to be confident in the accuracy of the model in that specific region.
+Diferentes questões biológicas exigem diferentes níveis de precisão do modelo. Por exemplo, se estiver apenas interessado no dobramento geral de uma proteína ou na forma como dois domínios grandes estão dispostos, um modelo de baixa resolução com algumas imprecisões locais pode ser suficiente. No entanto, se estiver a estudar como um ligando se liga a uma bolsa específica, a conceber mutações num sítio ativo ou a analisar a dinâmica de um laço flexível, precisa de ter confiança na precisão do modelo nessa região específica.
 
-Local quality assessment provides the tools to determine if the model details are trustworthy for your intended use.
+A avaliação da qualidade local fornece as ferramentas para determinar se os detalhes do modelo são fiáveis para o seu uso pretendido.
 
-In this section, we will focus on evaluating specific regions of the structure, primarily using visual inspection with molecular graphics software and by examining local indicators derived from experimental data and stereochemical principles.
+Nesta secção, focaremos na avaliação de regiões específicas da estrutura, principalmente utilizando inspeção visual com software de gráficos moleculares e examinando indicadores locais derivados de dados experimentais e princípios estereoquímicos.
 
-### By the end of this section, you will be able to:
+### No final desta secção, será capaz de:
 
-* Use visual inspection in the molecular viewer, Mol\*, to assess the quality of specific regions in a structure.
-* Interpret electron density maps (for X-ray and cryo-EM) to evaluate how well the model fits the experimental data at a local level.
-* Identify common indicators of local modelling problems, such as poor fit to density, stereochemical outliers, and atomic clashes.
-* Understand how factors like occupancy and multiple conformations affect local model reliability.
-* Assess the quality of bound ligands, which is particularly important for drug discovery studies.
+* Utilizar inspeção visual no visualizador molecular, Mol\*, para avaliar a qualidade de regiões específicas numa estrutura.
+* Interpretar mapas de densidade eletrónica (para raios-X e criomicroscopia eletrónica) para avaliar o quão bem o modelo se ajusta aos dados experimentais a nível local.
+* Identificar indicadores comuns de problemas de modelação local, como um ajuste pobre à densidade, valores atípicos estereoquímicos e colisões atómicas.
+* Compreender como fatores como a ocupação e múltiplas conformações afetam a fiabilidade local do modelo.
+* Avaliar a qualidade de ligandos ligados, o que é particularmente importante para estudos de descoberta de fármacos.

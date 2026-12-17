@@ -1,7 +1,6 @@
 ---
 layout: default
-title: 'Test your knowledge'
+title: 'Teste os seus conhecimentos'
 ---
 
-# Test your knowledge
-
+# Teste os seus conhecimentos

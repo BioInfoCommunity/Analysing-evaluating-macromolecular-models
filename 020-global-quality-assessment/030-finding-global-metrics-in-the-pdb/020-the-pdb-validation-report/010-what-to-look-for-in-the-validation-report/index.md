@@ -1,31 +1,31 @@
 ---
 layout: default
-title: 'What to look for in the validation report'
+title: 'O que procurar no relatório de validação'
 ---
 
-# What to look for in the validation report
+# O que procurar no relatório de validação
 
-Each validation report is tailored to the experimental method used (X-ray, cryo-EM, or NMR), but generally includes the following sections:
+Cada relatório de validação é adaptado ao método experimental utilizado (raios-X, criomicroscopia eletrónica ou RMN), mas inclui geralmente as seguintes secções:
 
-### Overall quality at a glance
+### Qualidade geral à primeira vista
 
-This section provides a succinct “executive summary” of key global quality indicators, similar to the “Validation Slider” discussed previously. It presents a graphical overview of important metrics (like R-free, Clashscore, Ramachandran outliers, Sidechain outliers, and RSRZ outliers for X-ray, or their equivalents for cryo-EM/NMR), comparing the current structure to all other entries in the PDB, and to those determined by the same technique or at a similar resolution. This is your first quick check for serious overall issues.
+Esta secção fornece um “resumo executivo” conciso de indicadores-chave de qualidade globais, semelhante ao “Slider de Validação” discutido anteriormente. Apresenta uma visão gráfica geral de métricas importantes (como R-free, Clashscore, outliers de Ramachandran, outliers de cadeia lateral e outliers de RSRZ para raios-X, ou os seus equivalentes para criomicroscopia eletrónica/RMN), comparando a estrutura atual com todas as outras entradas no PDB e com aquelas determinadas pela mesma técnica ou a uma resolução semelhante. Esta é a sua primeira verificação rápida para problemas gerais graves.
 
-### Entry composition
+### Composição da entrada
 
-This section summarises the unique molecules in the entry (proteins, nucleic acids, ligands, water) and how they are modelled, including the number of atoms, residues, and any issues like zero occupancy or alternative conformations (which will be discussed in Section 3). For X-ray reports, it also notes the number of atoms modelled with zero occupancy and residues with alternative conformations. For NMR, it details the number of unique molecules and instances, and whether any chains are modelled with a reduced set of atoms (“Trace”).
+Esta secção resume as moléculas únicas na entrada (proteínas, ácidos nucleicos, ligandos, água) e como são modeladas, incluindo o número de átomos, resíduos e quaisquer problemas como ocupação zero ou conformações alternativas (que serão discutidas na Secção 3). Para relatórios de raios-X, também indica o número de átomos modelados com ocupação zero e resíduos com conformações alternativas. Para RMN, detalha o número de moléculas e instâncias únicas e se alguma cadeia é modelada com um conjunto reduzido de átomos (“Trace”).
 
-### Residue-property plots
+### Gráficos de propriedades dos resíduos
 
-These plots provide a sequence-centric graphical summary of quality information on a per-residue basis for all polymeric chains (protein, DNA, RNA). They are crucial for quickly identifying problematic regions in the linear sequence. The first graphic for a chain summarises the proportions of the various outlier classes displayed in the second graphic. The second graphic shows the sequence view annotated by issues in geometry and inclusion.
+Estes gráficos fornecem um resumo gráfico centrado na sequência de informações de qualidade a nível de cada resíduo para todas as cadeias poliméricas (proteína, ADN, ARN). São cruciais para identificar rapidamente regiões problemáticas na sequência linear. O primeiro gráfico para uma cadeia resume as proporções das várias classes de outliers apresentadas no segundo gráfico. O segundo gráfico mostra a vista da sequência anotada com problemas de geometria e inclusão.
 
-And these are colour-coded (as seen below):
+E estes são codificados por cores (como se vê abaixo):
 
-* Green: Residues with no geometric quality outliers.
-* Yellow, orange, red: Indicate residues with 1, 2, or 3 types of geometric quality criteria outliers, respectively (e.g., unusual bond lengths, too-close contacts).
-* Red dot (X-ray) / Red diamond (cryo-EM): Marks residues with a poor fit to the experimental electron density (RSRZ outlier for X-ray, or low all-atom inclusion for cryo-EM).
-* Cyan segment (NMR): Indicates residues classified as “ill-defined” within the NMR ensemble (e.g., highly flexible regions that do not adopt a single well-defined conformation).
-* Grey segment: Represents residues present in the sample but not modelled in the final structure.
+* Verde: Resíduos sem outliers de qualidade geométrica.
+* Amarelo, laranja, vermelho: Indicam resíduos com 1, 2 ou 3 tipos de outliers de critérios de qualidade geométrica, respetivamente (por exemplo, comprimentos de ligação invulgares, contactos demasiado próximos).
+* Ponto vermelho (raios-X) / Diamante vermelho (criomicroscopia eletrónica): Marca os resíduos com um ajuste pobre à densidade eletrónica experimental (outlier de RSRZ para raios-X, ou baixa inclusão de todos os átomos para criomicroscopia eletrónica).
+* Segmento ciano (RMN): Indica os resíduos classificados como “mal definidos” dentro do conjunto de RMN (por exemplo, regiões altamente flexíveis que não adotam uma única conformação bem definida).
+* Segmento cinzento: Representa os resíduos presentes na amostra, mas não modelados na estrutura final.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-12.00.07.png" alt=""
@@ -33,7 +33,7 @@ And these are colour-coded (as seen below):
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for a cryo-EM structure (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006VJA" target="_blank" rel="noreferrer noopener">6VJA</a>, Chain C). The colored segments (green, yellow, orange, red) indicate residues with geometric quality outliers. The red diamonds above certain residues mark a poor fit to the EM map (all-atom inclusion < 40%). Stretches of 2 or more consecutive residues without any outlier are shown as a green connector. Residues present in the sample, but not in the model, are shown in grey.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Exemplo de gráfico de propriedades de resíduos para uma estrutura de criomicroscopia eletrónica (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006VJA" target="_blank" rel="noreferrer noopener">6VJA</a>, Cadeia C). Os segmentos coloridos (verde, amarelo, laranja, vermelho) indicam resíduos com valores atípicos na qualidade geométrica. Os diamantes vermelhos acima de certos resíduos marcam um ajuste pobre ao mapa de EM (inclusão de todos os átomos < 40%). Estretches de 2 ou mais resíduos consecutivos sem quaisquer valores atípicos são mostrados como um conector verde. Os resíduos presentes na amostra, mas não no modelo, são mostrados em cinzento.</figcaption>
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-11.54.16.png" alt=""
@@ -41,7 +41,7 @@ And these are colour-coded (as seen below):
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for an X-ray structure with issues (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00001FCC" target="_blank" rel="noreferrer noopener">1FCC</a>, Chain B). The presence of yellow, orange, and red segments, along with a red bar above, indicates residues with geometric problems and/or poor fit to electron density (RSRZ outliers).</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Exemplo de gráfico de propriedades de resíduos para uma estrutura de difração de raios X com problemas (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00001FCC" target="_blank" rel="noreferrer noopener">1FCC</a>, Cadeia B). A presença de segmentos amarelos, laranja e vermelhos, juntamente com uma barra vermelha acima, indica resíduos com problemas geométricos e/ou ajuste pobre à densidade eletrónica (valores atípicos de RSRZ).</figcaption>
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-01-at-11.48.50.png" alt=""
@@ -49,16 +49,16 @@ And these are colour-coded (as seen below):
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Example of Residue-property plot for an NMR structure (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006QWR" target="_blank" rel="noreferrer noopener">6QWR</a>, Chain A). This plot includes green, and yellow segments, for geometric outliers, and importantly, cyan segments indicating &#8220;ill-defined&#8221; regions within the NMR ensemble.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Exemplo de gráfico de propriedades de resíduos para uma estrutura de RMN (PDB ID: <a href="https://www.wwpdb.org/pdb?id=pdb_00006QWR" target="_blank" rel="noreferrer noopener">6QWR</a>, Cadeia A). Este gráfico inclui segmentos verdes e amarelos para valores atípicos geométricos, e, importante, segmentos ciano que indicam regiões “mal definidas” dentro do conjunto de RMN.</figcaption>
 
-In general, the less red, orange, yellow, and grey these plots contain, the better. It is important to realise that residues that are outliers on one or more model-validation criteria could be either errors in the model or reflect genuine features of the structure. Careful analysis of the experimental data is typically required to make the distinction. Outlier residues that are important for structure or function (e.g., enzymatic residues, interface residues, ligand-binding residues) should be inspected extra carefully.
+Em geral, quanto menos vermelho, laranja, amarelo e cinzento estes gráficos contiverem, melhor. É importante perceber que os resíduos que são valores atípicos num ou mais critérios de validação do modelo podem ser erros no modelo ou refletir características genuínas da estrutura. Uma análise cuidadosa dos dados experimentais é normalmente necessária para fazer a distinção. Os resíduos atípicos que são importantes para a estrutura ou função (por exemplo, resíduos enzimáticos, resíduos de interface, resíduos de ligação de ligandos) devem ser inspecionados com especial cuidado.
 
-### Model quality
+### Qualidade do modelo
 
-This section details the geometric quality of the model, breaking down the global metrics into specific issues.
+Esta secção detalha a qualidade geométrica do modelo, decompondo as métricas globais em questões específicas.
 
-* **Standard geometry**: provides tables summarising bond lengths, bond angles, chirality, and planarity deviations. These tables indicate the RMSZ (Root Mean Squared Z-score) values and the number of outliers (deviations outside a statistically expected range). Individual outliers (e.g., a specific bond that is too long) will be listed in sub-tables.
-* **Too-close contacts** (Clashscore details): this section lists every identified atomic clash (atoms packed too closely together, violating physical space). The “clashscore” is a global summary, but here you see the individual problematic contacts. It’s worth noting that MolProbity’s clashscore calculation adds hydrogen atoms to the structure before analysis, which helps identify potential improvements even if hydrogen atoms weren’t explicitly modelled in the original structure.
-* **Torsion angles** (Protein backbone, protein sidechains, RNA): provides detailed summaries and lists of outliers for Ramachandran angles, rotamers (protein sidechains), and RNA backbone torsion angles, supporting the global outlier percentages.
-* **Ligand geometry:** this is particularly important for small molecules. It assesses bond lengths, angles, chirality, torsions, and rings of bound ligands against the [Cambridge Structural Database (CSD)](https://www.ccdc.cam.ac.uk/solutions/software/webcsd/) of small molecule organic structures.
-  + If you are using information about a small molecule ligand in a PDB entry to make functional conclusions about its interactions, then it is important to check the quality of that specific ligand in the validation report. The report will also highlight if a ligand is a “Ligand Of Interest (LOI),” meaning it was specifically flagged by the authors during deposition as central to their research.
+* **Geometria padrão**: fornece tabelas que resumem comprimentos de ligação, ângulos de ligação, quiralidade e desvios de planaridade. Estas tabelas indicam os valores RMSZ (Root Mean Squared Z-score) e o número de valores atípicos (desvios fora de um intervalo estatisticamente esperado). Valores atípicos individuais (por exemplo, uma ligação específica que é demasiado longa) serão listados em sub-tabelas.
+* **Contactos demasiado próximos** (Detalhes do Clashscore): esta secção lista cada colisão atómica identificada (átomos embalados demasiado próximos, violando o espaço físico). O “clashscore” é um resumo global, mas aqui vê os contactos problemáticos individuais. Vale a pena notar que o cálculo do clashscore do MolProbity adiciona átomos de hidrogénio à estrutura antes da análise, o que ajuda a identificar potenciais melhorias, mesmo que os átomos de hidrogénio não tenham sido explicitamente modelados na estrutura original.
+* **Ângulos de torção** (Coluna vertebral da proteína, cadeias laterais da proteína, ARN): fornece resumos detalhados e listas de valores atípicos para ângulos de Ramachandran, rotâmeros (cadeias laterais da proteína) e ângulos de torção da coluna vertebral do ARN, suportando as percentagens globais de valores atípicos.
+* **Geometria do ligando**: isto é particularmente importante para moléculas pequenas. Avalia comprimentos de ligação, ângulos, quiralidade, torções e anéis de ligandos ligados em relação à [Base de Dados Estrutural de Cambridge (CSD)](https://www.ccdc.cam.ac.uk/solutions/software/webcsd/) de estruturas orgânicas de moléculas pequenas.
+  + Se estiver a usar informações sobre um ligando de molécula pequena numa entrada PDB para tirar conclusões funcionais sobre as suas interações, então é importante verificar a qualidade desse ligando específico no relatório de validação. O relatório também destacará se um ligando é um “Ligando de Interesse (LOI)”, o que significa que foi especificamente sinalizado pelos autores durante a deposição como central para a sua investigação.

@@ -1,34 +1,34 @@
 ---
 layout: default
-title: 'Summary'
+title: 'Resumo'
 ---
 
-# Summary
+# Resumo
 
-Local assessment is crucial to evaluate the reliability of specific regions in a structure (like binding sites or loops), even if global scores are good. Different research questions require different levels of local accuracy.
+A avaliação local é crucial para avaliar a fiabilidade de regiões específicas numa estrutura (como locais de ligação ou alças), mesmo que as pontuações globais sejam boas. Diferentes questões de investigação requerem diferentes níveis de precisão local.
 
-Visual inspection in a molecular viewer (like [PyMOL](https://www.pymol.org/), [Chimera](https://www.cgl.ucsf.edu/chimera/download.html), [Moorhen](https://moorhen.org/), and [Coot](https://www2.mrc-lmb.cam.ac.uk/personal/pemsley/coot/) ) is essential for local assessment.
+A inspeção visual num visualizador molecular (como [PyMOL](https://www.pymol.org/), [Chimera](https://www.cgl.ucsf.edu/chimera/download.html), [Moorhen](https://moorhen.org/), e [Coot](https://www2.mrc-lmb.cam.ac.uk/personal/pemsley/coot/) ) é essencial para a avaliação local.
 
-**For X-ray and cryo-EM structures**, visually assess the fit of the atomic model to the experimental data:
+**Para estruturas de raios-X e criomicroscopia eletrónica**, avalie visualmente o ajuste do modelo atómico aos dados experimentais:
 
-* Pay attention to areas with weak or missing density, as models in these regions are less reliable.
-* Identify local modelling issues using visual inspection and detailed information from the PDB Validation Report:
-  + Examine specific stereochemical outliers (Ramachandran, sidechain, bond/angle deviations) flagged in the report. Is the unusual geometry supported by density?
-  + Locate and assess the impact of atomic clashes, especially in regions of interest.
-  + Understand that occupancy and multiple conformations indicate flexibility or partial presence, affecting local model certainty. Lower occupancy means less confidence in that specific position.
+* Preste atenção às áreas com densidade fraca ou ausente, pois os modelos nessas regiões são menos fiáveis.
+* Identifique problemas de modelação local usando inspeção visual e informações detalhadas do Relatório de Validação do PDB:
+  + Examine anomalias estereoquímicas específicas (Ramachandran, cadeia lateral, desvios de ligação/ângulo) assinaladas no relatório. A geometria invulgar é suportada pela densidade?
+  + Localize e avalie o impacto de colisões atómicas, especialmente em regiões de interesse.
+  + Compreenda que a ocupação e múltiplas conformações indicam flexibilidade ou presença parcial, afetando a certeza do modelo local. Uma ocupação mais baixa significa menos confiança nessa posição específica.
 
-**For structures with ligands**, perform careful local assessment:
+**Para estruturas com ligandos**, realize uma avaliação local cuidadosa:
 
-* Visually check the ligand’s fit to the density.
-* Consult the validation report for ligand-specific RSCC values.
+* Verifique visualmente o ajuste do ligando à densidade.
+* Consulte o relatório de validação para valores RSCC específicos do ligando.
 
-Use the detailed sections and residue-property plots in the PDB Validation Report to pinpoint the location and nature of local issues.
+Utilize as secções detalhadas e os gráficos de propriedades de resíduos no Relatório de Validação do PDB para identificar a localização e a natureza de problemas locais.
 
-Consider **other factors** that influence a model’s completeness, flexibility, and relevance:
+Considere **outros fatores** que influenciam a completude, a flexibilidade e a relevância de um modelo:
 
-* Be aware of unmodeled parts of the protein chain, especially if they are critical to your research. NMR structures often provide ensembles that capture flexibility rather than simply omitting regions.
-* For large proteins, structures may be determined from individual fragments. You may need to consult sequence data and molecular biology reports to understand the full functional molecule.
-* Understand that X-ray structures often lack explicit hydrogen atoms, which can lead to ambiguity in certain side chains (e.g., asparagines, glutamines). NMR structures typically include all hydrogen atoms.
-* Ensure the structure represents the biological state relevant to your study (e.g., bound vs. unbound, active vs. inactive).
+* Esteja ciente de partes não modeladas da cadeia proteica, especialmente se forem críticas para a sua investigação. As estruturas de RMN fornecem frequentemente conjuntos que capturam a flexibilidade em vez de simplesmente omitir regiões.
+* Para proteínas grandes, as estruturas podem ser determinadas a partir de fragmentos individuais. Pode precisar de consultar dados de sequência e relatórios de biologia molecular para compreender a molécula funcional completa.
+* Compreenda que as estruturas de raios-X frequentemente não têm átomos de hidrogénio explícitos, o que pode levar à ambiguidade em certas cadeias laterais (por exemplo, asparaginas, glutaminas). As estruturas de RMN incluem tipicamente todos os átomos de hidrogénio.
+* Certifique-se de que a estrutura representa o estado biológico relevante para o seu estudo (por exemplo, ligado vs. não ligado, ativo vs. inativo).
 
-Finally, when choosing a structure, consider its relevance to your specific research question, the experimental technique, resolution, and the presence of any bound molecules or interactions.
+Finalmente, ao escolher uma estrutura, considere a sua relevância para a sua questão de investigação específica, a técnica experimental, a resolução e a presença de quaisquer moléculas ou interações ligadas.

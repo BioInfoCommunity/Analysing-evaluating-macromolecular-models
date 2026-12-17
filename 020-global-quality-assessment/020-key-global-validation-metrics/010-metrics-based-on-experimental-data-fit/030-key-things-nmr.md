@@ -1,17 +1,17 @@
 ---
 layout: default
-title: 'For NMR models'
+title: 'Para modelos de RMN'
 ---
 
-# For NMR models
+# Para modelos de RMN
 
-Since NMR does not produce a density map, validation relies heavily on how well the atomic model(s) satisfy the experimental restraints derived from the NMR data.
+Como a RMN não produz um mapa de densidade, a validação assenta fortemente em quão bem o(s) modelo(s) atómico(s) satisfazem as restrições experimentais derivadas dos dados de RMN.
 
-### Assignment completeness
+### Completude da atribuição
 
-For NMR structures, assignment completeness is a **crucial metric** that reflects how much of the expected chemical shift data for a molecule has actually been assigned to specific atoms in the model. Chemical shifts are the primary experimental data in NMR, providing information about the local electronic environment of atomic nuclei (e.g., hydrogen, carbon, nitrogen).
+Para estruturas de RMN, a completude da atribuição é uma **métrica crucial** que reflete a quantidade de dados de deslocamento químico esperados para uma molécula que foi efetivamente atribuída a átomos específicos no modelo. Os deslocamentos químicos são os principais dados experimentais em RMN, fornecendo informações sobre o ambiente eletrónico local dos núcleos atómicos (por exemplo, hidrogénio, carbono, azoto).
 
-A higher percentage of assigned chemical shifts (closer to 100%) generally indicates a more complete model. Lower completeness might mean that the experimental data collection or analysis was incomplete. However, completeness alone does not guarantee a well-defined 3D structure. The final model’s quality also depends critically on the number and distribution of structural restraints. For instance, flexible regions may have complete assignments but remain structurally ambiguous due to a lack of sufficient restraints.
+Uma percentagem mais elevada de deslocamentos químicos atribuídos (mais próxima de 100%) indica geralmente um modelo mais completo. Uma completude mais baixa pode significar que a recolha ou análise de dados experimentais foi incompleta. No entanto, a completude por si só não garante uma estrutura 3D bem definida. A qualidade do modelo final depende também criticamente do número e da distribuição de restrições estruturais. Por exemplo, regiões flexíveis podem ter atribuições completas, mas permanecer estruturalmente ambíguas devido à falta de restrições suficientes.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -1356,28 +1356,28 @@ A higher percentage of assigned chemical shifts (closer to 100%) generally indic
     </script>
 </div>
 
-### Restraint violations
+### Violações de restrições
 
-This is **arguably the most crucial metric** for NMR structures, as it directly assesses how well the calculated 3D model(s) adhere to the experimental data used to build them. It quantifies how many of the experimentally derived restraints (e.g., distance restraints from NOEs – Nuclear Overhauser Effects, or dihedral angle restraints) are violated by the calculated structure(s).
+Este é **arguavelmente o indicador mais crucial** para estruturas de RMN, pois avalia diretamente o quão bem o(s) modelo(s) 3D calculado(s) cumpre(m) os dados experimentais utilizados para os construir. Quantifica quantas das restrições derivadas experimentalmente (por exemplo, restrições de distância de NOEs – Efeitos de Overhauser Nuclear, ou restrições de ângulo diedro) são violadas pelo(s) estrutura(s) calculada(s).
 
-NMR restraints are spatial constraints derived from experimental data, such as NOE distance measurements and dihedral angle measurements derived from chemical shifts. These restraints act as guidelines for the structure calculation software, directing it to find a structure that satisfies the experimental data.
+As restrições de RMN são constrangimentos espaciais derivados de dados experimentais, como medições de distância NOE e medições de ângulo diedro derivadas de deslocamentos químicos. Estas restrições atuam como diretrizes para o software de cálculo da estrutura, direcionando-o para encontrar uma estrutura que satisfaça os dados experimentais.
 
-Violations occur when a structural parameter (e.g., a distance between two atoms) in a model structure falls outside the allowed range defined by a restraint. For example, if an NOE restraint specifies that two atoms should be within 5 Ångstroms of each other, and in the calculated structure, they are 6 Ångstroms apart, a violation occurs. Violations can be categorised as either upper-bound or lower-bound, depending on whether the measured value exceeds the upper limit or falls below the lower limit of the restraint. A lower number and magnitude of restraint violations indicate a more accurate and reliable NMR model that is consistent with the experimental data. Large or numerous violations suggest issues with the model building or the interpretation of the NMR data.
+As violações ocorrem quando um parâmetro estrutural (por exemplo, uma distância entre dois átomos) numa estrutura modelo cai fora da gama permitida definida por uma restrição. Por exemplo, se uma restrição NOE especificar que dois átomos devem estar a menos de 5 Ångstroms um do outro, e na estrutura calculada, eles estiverem a 6 Ångstroms de distância, ocorre uma violação. As violações podem ser categorizadas como limite superior ou limite inferior, dependendo se o valor medido excede o limite superior ou cai abaixo do limite inferior da restrição. Um número e magnitude mais baixos de violações de restrições indicam um modelo de RMN mais preciso e fiável que é consistente com os dados experimentais. Violações grandes ou numerosas sugerem problemas com a construção do modelo ou a interpretação dos dados de RMN.
 
-Restraints that are violated in at least one model are counted as violated, and restraints that are violated in all the models are counted as consistently violated.
+As restrições que são violadas em pelo menos um modelo são contadas como violadas, e as restrições que são violadas em todos os modelos são contadas como consistentemente violadas.
 
-### Distance violations
+### Violações de distância
 
-Distance violations occur when the distance between two atoms in the model is significantly different from the distance range determined experimentally by NMR. These are typically reported with a threshold (e.g., a violation if the distance differs by more than 0.5 Å). If the measured distance in a model lies outside the boundaries defined by the restraint, then the absolute difference between the measured value and the nearest boundary is reported as the violation value.
+As violações de distância ocorrem quando a distância entre dois átomos no modelo é significativamente diferente do intervalo de distância determinado experimentalmente por RMN. Estas são normalmente reportadas com um limite (por exemplo, uma violação se a distância diferir em mais de 0,5 Å). Se a distância medida num modelo estiver fora dos limites definidos pela restrição, então a diferença absoluta entre o valor medido e o limite mais próximo é reportada como o valor da violação.
 
-The results are reported and binned into small, medium, and large violation categories based on the magnitude of the violation values. In each bin, the average number of violations per model is calculated by dividing the total number of violations in each bin by the size of the ensemble. The maximum value of the violation in each bin is also reported.
+Os resultados são reportados e agrupados em categorias de violação pequena, média e grande com base na magnitude dos valores de violação. Em cada grupo, o número médio de violações por modelo é calculado dividindo o número total de violações em cada grupo pelo tamanho do conjunto. O valor máximo da violação em cada grupo também é reportado.
 
-The table below lists distance violations per bin in the *de novo* designed protein PDB ID [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t).
+A tabela abaixo lista as violações de distância por bin na proteína desenhada *de novo* com o ID PDB [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t).
 
 ![](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2026/08/image.png)
 
-Average number of distance violations per model (PDB ID: [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t)).
+Número médio de violações de distância por modelo (ID PDB: [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t)).
 
-### Dihedral-angle violations
+### Violações de ângulos diedrais
 
-Dihedral angle violations occur when a bond rotation angle (Ramachandran ϕ or ψ angle) in the model deviates significantly from an experimentally determined range. For proteins, dihedral-angle restraints can be derived using backbone chemical shift data.
+As violações de ângulos diedrais ocorrem quando um ângulo de rotação de ligação (ângulo ϕ ou ψ de Ramachandran) no modelo desvia-se significativamente de um intervalo determinado experimentalmente. Para proteínas, as restrições de ângulos diedrais podem ser derivadas utilizando dados de deslocamento químico da cadeia principal.

@@ -1,8 +1,8 @@
 ---
 layout: default
-title: 'Types of models and their sources'
+title: 'Tipos de modelos e as suas fontes'
 ---
 
-# Types of models and their sources
+# Tipos de modelos e as suas fontes
 
-Understanding the source of a model is the first step in assessing its potential quality and applicability. Macromolecular models can broadly be categorised into two main types based on their origin: **experimental methods** and **computational methods**.
+Compreender a fonte de um modelo é o primeiro passo para avaliar a sua potencial qualidade e aplicabilidade. Os modelos macromoleculares podem ser amplamente categorizados em dois tipos principais com base na sua origem: **métodos experimentais** e **métodos computacionais**.

@@ -1,24 +1,24 @@
 ---
 layout: default
-title: 'Other important considerations'
+title: 'Predição da Estrutura de Proteínas com AlphaFold e Avaliação com AlphaMissense'
 ---
 
-# Other important considerations
+# Outras considerações importantes
 
-While global and local quality metrics, along with visual inspection of experimental data, provide a strong foundation for assessing a macromolecular structure, several other factors can significantly influence a model’s overall reliability, completeness, and relevance to your research. Understanding these considerations will help you make more informed decisions when selecting and interpreting structural data.
+Embora as métricas de qualidade globais e locais, juntamente com a inspeção visual dos dados experimentais, forneçam uma base sólida para avaliar uma estrutura macromolecular, vários outros fatores podem influenciar significativamente a fiabilidade, a completude e a relevância de um modelo para a sua investigação. Compreender estas considerações ajudará a tomar decisões mais informadas ao selecionar e interpretar dados estruturais.
 
-## Missing regions/ Structural coverage of the protein chain
+## Regiões em falta / Cobertura estrutural da cadeia proteica
 
-When you look at a 3D structure in the PDB, you might notice that parts of the expected protein or nucleic acid sequence are not included in the atomic model. This means that the deposited structure model may not represent the entire molecule studied experimentally.
+Ao observar uma estrutura 3D no PDB, poderá notar que partes da sequência esperada da proteína ou do ácido nucleico não estão incluídas no modelo atómico. Isto significa que o modelo de estrutura depositado pode não representar toda a molécula estudada experimentalmente.
 
-Be aware that a deposited structure model may not represent the entire molecule studied experimentally.
+Tenha em atenção que um modelo de estrutura depositado pode não representar toda a molécula estudada experimentalmente.
 
-These missing regions occur for several reasons:
+Estas regiões em falta ocorrem por várias razões:
 
-* The most common reason is that these parts of the molecule are disordered or highly flexible in the crystal (X-ray) or in the frozen sample (cryo-EM). This means they don’t adopt a single, fixed 3D conformation but are instead moving around significantly. Since experimental techniques like X-ray diffraction and cryo-EM capture an average picture over time and across many molecules, highly flexible regions often don’t produce clear, well-defined experimental data. It’s therefore not possible to experimentally determine or model the atomic positions for these parts. In the PDB, these missing segments are typically indicated in the entry’s details and sometimes visually represented as dashed lines in molecular viewers.
-* Sometimes, even if a region isn’t completely disordered, the experimental data quality might be too low in that specific area to confidently build a model. Occasionally, researchers might intentionally omit parts of a chain if the data is ambiguous or if they are only focused on modelling a specific, well-ordered domain.
+* A razão mais comum é que estas partes da molécula estão desordenadas ou são altamente flexíveis no cristal (raios-X) ou na amostra congelada (criomicroscopia eletrónica). Isto significa que não adotam uma única conformação 3D fixa, mas estão em vez disso a mover-se significativamente. Uma vez que as técnicas experimentais como a difração de raios-X e a criomicroscopia eletrónica capturam uma imagem média ao longo do tempo e em muitas moléculas, as regiões altamente flexíveis frequentemente não produzem dados experimentais claros e bem definidos. Portanto, não é possível determinar ou modelar experimentalmente as posições atómicas destas partes. No PDB, estes segmentos em falta são normalmente indicados nos detalhes da entrada e, por vezes, representados visualmente como linhas tracejadas em visualizadores de moléculas.
+* Por vezes, mesmo que uma região não esteja completamente desordenada, a qualidade dos dados experimentais pode ser demasiado baixa nessa área específica para construir um modelo com confiança. Ocasionalmente, os investigadores podem omitir intencionalmente partes de uma cadeia se os dados forem ambíguos ou se estiverem focados apenas na modelação de um domínio bem ordenado.
 
-In contrast, structures derived from NMR typically do not have this “missing region” problem in the same way. Ensembles of NMR structures often include several different conformations for flexible regions, allowing you to choose one or use them all, providing insight into the molecule’s dynamic nature rather than simply omitting flexible parts.
+Em contraste, as estruturas derivadas de RMN normalmente não têm este problema de “região em falta” da mesma forma. Conjuntos de estruturas de RMN frequentemente incluem várias conformações diferentes para regiões flexíveis, permitindo-lhe escolher uma ou usá-las todas, fornecendo informações sobre a natureza dinâmica da molécula em vez de simplesmente omitir as partes flexíveis.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -1408,59 +1408,52 @@ In contrast, structures derived from NMR typically do not have this “missing r
 
 ![](http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-04-at-13.56.40.png)
 
-Residue property plot for SIV Protease (PDB ID: [1AZ5](https://www.wwpdb.org/pdb?id=pdb_00001az5)) showing a grey stretch for non-modelled residues. This residue property plot, extracted from the validation report for PDB ID 1AZ5, visually confirms the presence of missing regions in the protein chain.
+Gráfico de propriedades de resíduos para a Protease SIV (ID PDB: [1AZ5](https://www.wwpdb.org/pdb?id=pdb_00001az5)) mostrando uma faixa cinzenta para os resíduos não modelados. Este gráfico de propriedades de resíduos, extraído do relatório de validação para o ID PDB 1AZ5, confirma visualmente a presença de regiões ausentes na cadeia proteica.
 
-The presence of missing regions is important to consider. If the unmodelled part is in an area critical to your research (e.g., a binding site, a site of post-translational modification, or an interaction interface), the incomplete model might not be sufficient for your purposes. Unfortunately, there is no simple solution to this problem apart from modelling coordinates for the missing portions (molecular modelling programs can help with this). This problem can be significant, since flexible loops are often involved in the active site or binding site of the protein.
+A presença de regiões ausentes é importante a considerar. Se a parte não modelada estiver numa área crítica para a sua investigação (por exemplo, um sítio de ligação, um sítio de modificação pós-traducional ou uma interface de interação), o modelo incompleto pode não ser suficiente para os seus propósitos. Infelizmente, não existe uma solução simples para este problema, além de modelar coordenadas para as porções ausentes (programas de modelação molecular podem ajudar com isto). Este problema pode ser significativo, uma vez que os ciclos flexíveis estão frequentemente envolvidos no sítio ativo ou sítio de ligação da proteína.
 
-While sometimes tempting, using computational methods like homology modelling to “fill in” missing regions should be done with caution. The accuracy of such modelled loops or termini is highly dependent on the quality of the template used and may not reflect the true conformation in the experimental system, especially if the region is genuinely flexible. There are also cases where a missing loop can be added using the crystallographic data plus homologous structures (​​[van Beusekom et al., 2018](https://doi.org/10.1107/S2052252518010552))
+Embora por vezes tentador, usar métodos computacionais como a modelação por homologia para “preencher” regiões ausentes deve ser feito com cautela. A precisão de tais ciclos ou terminais modelados depende muito da qualidade do modelo utilizado e pode não refletir a verdadeira conformação no sistema experimental, especialmente se a região for genuinamente flexível. Existem também casos em que um ciclo ausente pode ser adicionado usando os dados cristalográficos mais estruturas homólogas ([van Beusekom et al., 2018](https://doi.org/10.1107/S2052252518010552))
 
-## Structural determination of large, multi-domain proteins
+## Determinação estrutural de proteínas grandes e multi-domínio
 
-For very large proteins, particularly those with multiple movable parts, determining the complete structure can be challenging or even impossible using a single experimental approach. In such cases, researchers often employ a piecewise approach. This involves breaking down the protein into smaller, more manageable fragments or individual domains, and the structure of each isolated piece is then determined independently using experimental methods. To understand the full protein, these individual pieces must then be reassembled in their correct relative orientations.
+Para proteínas muito grandes, particularmente aquelas com múltiplas partes móveis, determinar a estrutura completa pode ser desafiador ou até impossível usando uma única abordagem experimental. Nesses casos, os investigadores empregam frequentemente uma abordagem por partes. Isto envolve decompor a proteína em fragmentos ou domínios mais pequenos e gerenciáveis, e a estrutura de cada peça isolada é então determinada independentemente usando métodos experimentais. Para compreender a proteína completa, estas peças individuais devem então ser remontadas nas suas orientações relativas corretas.
 
-A key challenge with this approach is that there isn’t a comprehensive resource that automatically helps you piece together the complete functional molecule from its individual solved fragments. To understand the overall form and how these domains interact, you will typically consult sequence data, along with reports from molecular biology and biochemical studies that describe the full protein’s architecture and function.
+Um desafio fundamental com esta abordagem é que não existe um recurso abrangente que o ajude automaticamente a juntar a molécula funcional completa a partir dos seus fragmentos resolvidos individualmente. Para compreender a forma geral e como estes domínios interagem, normalmente consultará dados de sequência, juntamente com relatórios de estudos de biologia molecular e bioquímica que descrevem a arquitetura e a função da proteína completa.
 
-This is where **PDBe-KB (Protein Data Bank in Europe – Knowledge Base)** becomes an invaluable tool. As an open, collaborative consortium, PDBe-KB is dedicated to integrating and enriching 3D-structure data with functional annotations, offering a unique aggregated view of protein information crucial for basic and translational research. A key feature of PDBe-KB is its organisation around **UniProt IDs**. This means that for any given protein, PDBe-KB serves as an excellent central hub where you can find **all available annotations and structures** related to that specific UniProt entry. While it doesn’t automatically “piece together” fragments, by grouping entries by UniProt ID, PDBe-KB helps you contextualise individual domain structures by providing a holistic and easily searchable overview of a protein’s overall structural and functional landscape. This includes experimental models from the PDB, comparisons with AlphaFold models, and a comprehensive gallery of small molecules known to interact with the protein of interest, all under a single protein identifier.
+Este é o local onde a **PDBe-KB (Protein Data Bank in Europe – Knowledge Base)** se torna uma ferramenta inestimável. Como um consórcio aberto e colaborativo, a PDBe-KB dedica-se a integrar e enriquecer dados de estrutura 3D com anotações funcionais, oferecendo uma vista agregada única da informação proteica crucial para a investigação básica e translacional. Uma característica fundamental da PDBe-KB é a sua organização em torno dos **IDs UniProt**. Isto significa que, para qualquer proteína dada, a PDBe-KB serve como um excelente centro central onde pode encontrar **todas as anotações e estruturas disponíveis** relacionadas com essa entrada UniProt específica. Embora não “reúna” automaticamente fragmentos, ao agrupar entradas por ID UniProt, a PDBe-KB ajuda a contextualizar estruturas de domínios individuais, fornecendo uma visão geral holística e facilmente pesquisável do panorama estrutural e funcional de uma proteína. Isto inclui modelos experimentais do PDB, comparações com modelos AlphaFold e uma galeria abrangente de pequenas moléculas conhecidas por interagir com a proteína de interesse, tudo sob um único identificador proteico.
 
 <div style="width: 800px; margin: 0 auto; text-align: center;">
 <img loading="lazy" decoding="async" width="1024" height="977" src="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-25-at-16.44.17-1024x977.png" alt="" class="wp-image-1749" srcset="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-25-at-16.44.17-1024x977.png 1024w, https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-25-at-16.44.17-300x286.png 300w, https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-25-at-16.44.17-768x733.png 768w, https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-25-at-16.44.17.png 1188w" sizes="auto, (max-width: 1024px) 100vw, 1024px" /></div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">This image shows PDBe-KB&#8217;s comprehensive page for NCK1 (UniProt ID:  <a href="https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P16333" target="_blank" rel="noreferrer noopener">P16333</a>), illustrating how it aggregates all available structural models alongside annotations, ligands, interactions, and publications, all organised by UniProt ID.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Esta imagem mostra a página abrangente da PDBe-KB para NCK1 (ID UniProt:  <a href="https://www.ebi.ac.uk/pdbe/pdbe-kb/proteins/P16333" target="_blank" rel="noreferrer noopener">P16333</a>), ilustrando como agrega todos os modelos estruturais disponíveis juntamente com anotações, ligandos, interações e publicações, tudo organizado por ID UniProt.</figcaption>
 
-## Hydrogen atoms
+## Átomos de hidrogénio
 
-When evaluating a macromolecular model, you might notice that not all atoms are explicitly present in the coordinate file, particularly hydrogen atoms. The inclusion of hydrogen atoms depends heavily on the experimental method used.
+Ao avaliar um modelo macromolecular, poderá notar que nem todos os átomos estão explicitamente presentes no ficheiro de coordenadas, particularmente os átomos de hidrogénio. A inclusão de átomos de hidrogénio depende fortemente do método experimental utilizado.
 
-Most crystallographic experiments do not resolve hydrogen atoms; therefore, most crystallographic coordinate files in the PDB archive only include positions for the non-hydrogen (heavy) atoms. NMR-determined structures, on the other hand, most often include all of the hydrogen atoms in the structure. This is because much of the experimental information obtained in NMR experiments consists of distances and angles involving these hydrogen atoms.
+A maioria dos experimentos cristalográficos não resolvem átomos de hidrogénio; portanto, a maioria dos ficheiros de coordenadas cristalográficas no arquivo PDB inclui apenas posições para os átomos não hidrogénio (pesados). As estruturas determinadas por RMN, por outro lado, incluem mais frequentemente todos os átomos de hidrogénio na estrutura. Isto porque grande parte da informação experimental obtida em experimentos de RMN consiste em distâncias e ângulos envolvendo estes átomos de hidrogénio.
 
-Understanding which atoms are explicitly modelled and why is crucial for the accurate interpretation of hydrogen bonding networks and other fine-detail interactions.
+Compreender quais átomos são explicitamente modelados e porquê é crucial para a interpretação precisa das redes de ligações de hidrogénio e outras interações de detalhe fino.
 
-## Conformational variability
+## Variabilidade conformacional
 
-Biological macromolecules are not rigid, static objects; they are dynamic and can undergo significant changes in their 3D shape, or conformation, as part of their function. The functional state of the target protein is therefore an important factor to consider when selecting a PDB structure. For example, an enzyme might change shape upon binding a substrate, or a transporter protein might alternate between inward-facing and outward-facing conformations.
+As macromoléculas biológicas não são objetos rígidos e estáticos; são dinâmicas e podem sofrer alterações significativas na sua forma tridimensional, ou conformação, como parte da sua função. O estado funcional da proteína alvo é, portanto, um fator importante a considerar ao selecionar uma estrutura do PDB. Por exemplo, uma enzima pode alterar a sua forma ao ligar-se a um substrato, ou uma proteína transportadora pode alternar entre conformações voltadas para o interior e para o exterior.
 
-When you obtain a structure from the PDB, it represents the molecule in a specific state captured under the experimental conditions used (e.g., bound to a ligand, in the presence of a specific ion, or under particular buffer conditions). It’s important to ask: Does this structure represent the biological state I am interested in?
-
-
-
-
-
+Quando obtém uma estrutura do PDB, esta representa a molécula num estado específico capturado nas condições experimentais utilizadas (por exemplo, ligada a um ligando, na presença de um ião específico ou em condições de tampão particulares). É importante perguntar: esta estrutura representa o estado biológico que me interessa?
 
 Mol\* Viewer
 
+##### Alteração conformacional após a ligação de cálcio na Calmodulina (IDs do PDB: [1CLL](https://www.ebi.ac.uk/pdbe/entry/pdb/1CLL) e [1CFD](https://www.ebi.ac.uk/pdbe/entry/pdb/1CFD))
 
+A estrutura laranja (ID do PDB: 1CLL) representa a Calmodulina no seu estado ligado ao cálcio, enquanto a estrutura verde (ID do PDB: 1CFD) mostra a Calmodulina no seu estado apo (sem cálcio).
+Isto ilustra visualmente como as macromoléculas biológicas são dinâmicas e podem sofrer alterações significativas na sua forma tridimensional, ou conformação, como parte da sua função.
+Neste exemplo, a ligação de iões cálcio induz uma alteração conformacional notável na Calmodulina. Isto realça a importância de selecionar um modelo estrutural que represente com precisão o estado biológico específico relevante para a sua investigação.
 
-##### Conformational change upon calcium binding in Calmodulin (PDB IDs: [1CLL](https://www.ebi.ac.uk/pdbe/entry/pdb/1CLL) and [1CFD](https://www.ebi.ac.uk/pdbe/entry/pdb/1CFD))
+Se estiver interessado no estado ativo ou no sítio ativo da proteína, deve escolher uma estrutura do PDB da proteína em complexo com o seu ligando natural ou uma molécula semelhante. Se estiver a estudar um modo de ligação de um inibidor, não deve selecionar uma estrutura na forma apo (sem ligando) ou uma ligada a um agonista. Estas formas são suscetíveis de estarem em diferentes conformações. Neste caso, deve procurar uma estrutura ligada a um inibidor, preferencialmente um que tenha um modo de ligação semelhante ao do(s) seu(s) ligando(s).
 
-The orange structure (PDB ID: 1CLL) represents Calmodulin in its calcium-bound state, while the green structure (PDB ID: 1CFD) shows Calmodulin in its apo (calcium-free) state.
-This visually illustrates how biological macromolecules are dynamic and can undergo significant changes in their three-dimensional shape, or conformation, as part of their function.
-In this example, the binding of calcium ions induces a notable conformational change in Calmodulin. This highlights the importance of selecting a structural model that accurately represents the specific biological state relevant to your research.
+Em alguns casos, poderá não encontrar uma estrutura ligada a um inibidor, mas sim apenas na forma apo. Pode utilizá-la com precaução. Poderá precisar de empregar um protocolo de encaixe flexível ou executar uma simulação de dinâmica molecular para ter em conta as possíveis diferentes conformações entre as formas não ligadas (apo) e ligadas (holo) da sua estrutura alvo.
 
-If you are interested in the protein’s active state or active site, you should choose a PDB structure of the protein in complex with its natural ligand or a similar molecule. If you are studying an inhibitor binding mode, you should not select a structure in the apo form (without a ligand) or one bound to an agonist. These forms are likely to be in different conformations. In this case, you should be looking for a structure bound to an inhibitor, preferably one that has a similar binding mode to your ligand(s).
+Comparar estruturas da mesma molécula determinadas em diferentes estados ou por diferentes métodos experimentais pode fornecer informações valiosas sobre as alterações conformacionais e a dinâmica molecular.
 
-In some cases, you may not find a structure bound to an inhibitor, but rather in the apo form only. You can use this with caution. You may need to employ a flexible docking protocol or run a molecular dynamics simulation to account for the possible different conformations between the unbound (apo) and bound (holo) forms of your target structure.
+## Mutações
 
-Comparing structures of the same molecule determined in different states or by different experimental methods can provide valuable insights into conformational changes and molecular dynamics.
-
-## Mutations
-
-When selecting a structure from the PDB, it’s crucial to consider if any mutations were introduced to the protein’s native (wild type) sequence. If your goal is to study the wild type (WT) protein, you will want to avoid mutated structures. This is especially important if the mutation is located within a key region of interest, such as a ligand binding site or an active site, as it could alter the structure and function in ways that are not representative of the native protein. If you are interested in a mutant form of the protein, you should deliberately choose a PDB structure of that specific mutant.
+Ao selecionar uma estrutura da PDB, é crucial considerar se alguma mutação foi introduzida na sequência nativa (tipo selvagem) da proteína. Se o seu objetivo é estudar a proteína tipo selvagem (WT), irá querer evitar estruturas mutadas. Isto é especialmente importante se a mutação estiver localizada numa região chave de interesse, como um local de ligação de um ligando ou um local ativo, pois pode alterar a estrutura e a função de formas que não são representativas da proteína nativa. Se estiver interessado numa forma mutante da proteína, deverá escolher deliberadamente uma estrutura PDB desse mutante específico.

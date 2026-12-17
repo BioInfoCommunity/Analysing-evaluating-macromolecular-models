@@ -1,8 +1,8 @@
 ---
 layout: default
-title: 'Acknowledgements'
+title: 'Agradecimentos'
 ---
 
-# Acknowledgements
+# Agradecimentos
 
-It was a pleasure working with Robbie Joosten, Jennifer Fleming, and Sameer Velankar, and with the dedicated scientific curators from EMDB and PDBe: Miao Ma, Jack Turner, Deborah Harrus, Cristian Escobar Bravo; as well as the wider PDBe and EMBL-EBI training teams. Their helpful discussions, insightful reviews, and invaluable guidance were instrumental in the development and refinement of this work.
+Foi um prazer trabalhar com Robbie Joosten, Jennifer Fleming e Sameer Velankar, e com os dedicados curadores científicos do EMDB e do PDBe: Miao Ma, Jack Turner, Deborah Harrus, Cristian Escobar Bravo; bem como com as equipas de formação mais vastas do PDBe e do EMBL-EBI. As suas discussões úteis, análises perspicazes e orientação inestimável foram instrumentais no desenvolvimento e refinamento deste trabalho.

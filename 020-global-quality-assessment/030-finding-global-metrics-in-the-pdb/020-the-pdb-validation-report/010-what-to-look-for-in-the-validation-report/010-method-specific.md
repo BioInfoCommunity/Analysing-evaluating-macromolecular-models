@@ -1,43 +1,43 @@
 ---
 layout: default
-title: 'Method specific'
+title: 'Específico do método'
 ---
 
-# Method specific
+# Específico do método
 
-### Fit of model and data (X-ray and cryo-EM specific)
+### Ajuste do modelo e dos dados (específico para raios-X e criomicroscopia eletrónica)
 
-This section, primarily for X-ray and cryo-EM, details how well the atomic model fits the experimental electron density map. For X-ray, you’ll find details on RSRZ outliers, indicating residues with poor fit to density. For cryo-EM, it will include Q-score summaries, showing how well atoms are resolved and fit within the EM map.
+Esta secção, principalmente para raios-X e criomicroscopia eletrónica, detalha o quão bem o modelo atómico se ajusta ao mapa de densidade eletrónica experimental. Para raios-X, encontrará detalhes sobre os valores atípicos de RSRZ, indicando resíduos com um ajuste pobre à densidade. Para criomicroscopia eletrónica, incluirá resumos de Q-score, mostrando o quão bem os átomos são resolvidos e se ajustam ao mapa de EM.
 
-### NMR specific
+### Específico de RMN
 
-#### Chemical shifts validation
+#### Validação dos deslocamentos químicos
 
-This section is unique to NMR reports. It provides details on Assignment Completeness (how many chemical shifts have been assigned) and lists Statistically Unusual Chemical Shifts, which can point to interesting structural features or potential errors in assignment.
+Esta secção é única para relatórios de RMN. Fornece detalhes sobre a Completude da Atribuição (quantos deslocamentos químicos foram atribuídos) e lista os Deslocamentos Químicos Estatisticamente Incomuns, que podem apontar para características estruturais interessantes ou potenciais erros na atribuição.
 
-#### Ensemble composition and analysis
+#### Composição e análise do conjunto
 
-This section provides details about the NMR ensemble, including the RMSD to mean structure/ensemble, which indicates the precision and conformational variability of the determined structure.
+Esta secção fornece detalhes sobre o conjunto de RMN, incluindo o RMSD à estrutura/conjunto médio, que indica a precisão e a variabilidade conformacional da estrutura determinada.
 
-#### NMR restraints analysis
+#### Análise das restrições de RMN
 
-This crucial section for NMR structures details the experimental restraints. You’ll find:
+Esta secção crucial para estruturas de RMN detalha as restrições experimentais. Irá encontrar:
 
-* Conformationally restricting restraints. A summary of the types and numbers of distance and dihedral angle restraints used. It often includes the number of restraints per residue.
-* Residual restraint violations. Tables and graphs summarising the number and magnitude of distance and dihedral angle violations across the ensemble of models. Pay close attention to consistently violated restraints (those violated in more than one model) and large violations, as these indicate inconsistencies with the experimental data.
-* Distance/Dihedral-angle violation analysis. Remember that NMR structures are often represented by an ensemble of multiple models. Each of these models should ideally satisfy the experimental data. The report will tell you how many models in the ensemble violate a particular restraint. If a restraint is violated in all or a high percentage of the models within the ensemble, that’s a red flag. This could suggest a fundamental problem with the model in that region or a potential misinterpretation of the experimental data.
+* Restrições conformacionalmente restritivas. Um resumo dos tipos e números de restrições de distância e ângulo diedro utilizadas. Inclui frequentemente o número de restrições por resíduo.
+* Violações residuais de restrições. Tabelas e gráficos que resumem o número e a magnitude das violações de distância e ângulo diedro em todo o conjunto de modelos. Preste atenção às restrições consistentemente violadas (aquelas violadas em mais de um modelo) e às grandes violações, pois estas indicam inconsistências com os dados experimentais.
+* Análise da violação de distância/ângulo diedro. Lembre-se de que as estruturas de RMN são frequentemente representadas por um conjunto de múltiplos modelos. Cada um destes modelos deve idealmente satisfazer os dados experimentais. O relatório informar-lhe-á quantos modelos no conjunto violam uma restrição particular. Se uma restrição for violada em todos ou numa percentagem elevada dos modelos dentro do conjunto, isso é um sinal de alerta. Isto pode sugerir um problema fundamental com o modelo nessa região ou uma potencial má interpretação dos dados experimentais.
 
-The number of restraint violations listed in a PDB entry can differ from what was obtained during structure calculation. This is because all violations are independently recalculated by the PDB during the deposition process, which may use different software or thresholds.
+O número de violações de restrições listadas numa entrada PDB pode diferir do que foi obtido durante o cálculo da estrutura. Isto ocorre porque todas as violações são recalculadas independentemente pela PDB durante o processo de deposição, que pode utilizar software ou limiares diferentes.
 
-The results are reported and binned into small, medium, and large violation categories based on the magnitude of the violation values. In each bin, the average number of violations per model is calculated by dividing the total number of violations in each bin by the size of the ensemble. The maximum value of the violation in each bin is also reported.
+Os resultados são reportados e agrupados em categorias de violação pequena, média e grande, com base na magnitude dos valores de violação. Em cada grupo, o número médio de violações por modelo é calculado dividindo o número total de violações em cada grupo pelo tamanho do conjunto. O valor máximo da violação em cada grupo também é reportado.
 
 ![](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2026/08/image-1.png)
 
-Average number of distance violations per model (PDB ID: [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t)).
+Número médio de violações de distância por modelo (PDB ID: [7M5T](https://www.wwpdb.org/pdb?id=pdb_00007m5t)).
 
-You’ll find tables summarising “Consistently violated” restraints in the “Summary of distance violations” and “Summary of dihedral-angle violations”.
+Encontrará tabelas que resumem as restrições “Consistentemente violadas” em “Resumo das violações de distância” e “Resumo das violações de ângulos diedros”.
 
-The report also lists the “Most violated distance restraints” and “Most violated dihedral angle restraints”. If a critical region of the protein has many highly violated restraints, it indicates that the model is not well-supported by the experimental data in that area. This is particularly useful if this falls in the region that you are interested in.
+O relatório também lista as “Restrições de distância mais violadas” e as “Restrições de ângulos diedros mais violadas”. Se uma região crítica da proteína tiver muitas restrições altamente violadas, indica que o modelo não é bem suportado pelos dados experimentais nessa área. Isto é particularmente útil se esta cair na região que lhe interessa.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-24-at-16.08.09.png"
@@ -46,9 +46,9 @@ The report also lists the “Most violated distance restraints” and “Most vi
        height="800"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;"> Restraint violation statistics for the NMR ensemble of PDB ID<a href="https://www.wwpdb.org/pdb?id=pdb_00009G1W " target="_blank" rel="noreferrer noopener">9G1W </a>. 
-Top Table: Distance Restraint Violations. This table provides thedistance violation statistics for eachmodel in the ensemble. It reports the number of violations categorized by: intraresidual (IR), sequential (SQ), medium-range (MR), long-range (LR), and inter-chain (IC). Violations less than 0.1 Å arenot included in the statistics.
-Bottom Table: Dihedral Angle Restraint Violations. This table provides the number of violations in diﬀerent dihedral-angle types (PHI and PSI angles) for each model, along with the mean, median, standard deviation, and the maximum violation value.
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;"> Estatísticas de violação de restrições para o conjunto NMR de PDB ID<a href="https://www.wwpdb.org/pdb?id=pdb_00009G1W " target="_blank" rel="noreferrer noopener">9G1W </a>.
+Tabela superior: Violações de Restrições de Distância. Esta tabela fornece as estatísticas de violação de distância para cada modelo no conjunto. Reporta o número de violações categorizadas por: intrarresidual (IR), sequencial (SQ), de médio alcance (MR), de longo alcance (LR) e intercadeia (IC). Violações inferiores a 0,1 Å não estão incluídas nas estatísticas.
+Tabela inferior: Violações de Restrições de Ângulos Diedros. Esta tabela fornece o número de violações em diferentes tipos de ângulos diedros (ângulos PHI e PSI) para cada modelo, juntamente com a média, mediana, desvio padrão e o valor máximo de violação.
 </figcaption>
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
@@ -58,4 +58,4 @@ Bottom Table: Dihedral Angle Restraint Violations. This table provides the numbe
        height="800"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Bar graph distribution of distance (left) and dihedral angle restraints (right) from PDB ID <a href="https://www.wwpdb.org/pdb?id=pdb_00009G1W" target="_blank" rel="noreferrer noopener">9G1W</a>. Violated and consistently violated portions are shown in different hash patterns.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;"> Distribuição em gráfico de barras de restrições de distância (esquerda) e ângulos diedros (direita) de PDB ID <a href="https://www.wwpdb.org/pdb?id=pdb_00009G1W" target="_blank" rel="noreferrer noopener">9G1W</a>. As porções violadas e consistentemente violadas são mostradas em diferentes padrões de hachura.</figcaption>

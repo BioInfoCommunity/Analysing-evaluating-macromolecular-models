@@ -1,25 +1,25 @@
 ---
 layout: default
-title: 'Global quality assessment'
+title: 'Avaliação global da qualidade'
 ---
 
-# Global quality assessment
+# Avaliação global da qualidade
 
-Assessing the quality of macromolecular models is critical to ensure the reliability and interpretability of any structural data you plan to use in your research. This section will introduce you to global quality assessment, covering the common metrics used to evaluate models obtained through various methods, including X-ray crystallography (X-ray), cryo-electron microscopy (cryo-EM), and nuclear magnetic resonance (NMR) spectroscopy.
+Avaliar a qualidade de modelos macromoleculares é crítico para garantir a fiabilidade e interpretabilidade de quaisquer dados estruturais que pretenda utilizar na sua investigação. Esta secção irá introduzi-lo à avaliação global da qualidade, abrangendo as métricas comuns utilizadas para avaliar modelos obtidos através de vários métodos, incluindo cristalografia de raios-X (raios-X), microscopia crioeletrónica (crioe-EM) e espectroscopia de ressonância magnética nuclear (RMN).
 
-We will also explore how these global assessments contribute to the overall confidence in using a particular structural model and, importantly, where to find this information quickly and easily.
+Exploraremos também como estas avaliações globais contribuem para a confiança geral na utilização de um modelo estrutural específico e, crucialmente, onde encontrar esta informação de forma rápida e fácil.
 
-Before going into the details of macromolecular models, it’s helpful to think of a 3D structure as a hypothesis. This hypothesis proposes a specific arrangement of atoms in space. To determine how plausible and reliable this hypothesis is, we need to validate it using various forms of evidence.
+Antes de aprofundar os detalhes dos modelos macromoleculares, é útil pensar numa estrutura 3D como uma hipótese. Esta hipótese propõe um arranjo específico de átomos no espaço. Para determinar a plausibilidade e fiabilidade desta hipótese, precisamos de validá-la utilizando várias formas de evidência.
 
-* **Experimental evidence**: Does the model accurately reflect the raw experimental data collected? For example, does it fit the diffraction patterns in X-ray crystallography or the images in cryo-EM?
-* **Prior knowledge:** Does the model adhere to fundamental principles of protein chemistry, known structural features (e.g. standard bond lengths and angles), and the basic laws of physics?
+* **Evidência experimental**: O modelo reflete com precisão os dados experimentais brutos recolhidos? Por exemplo, encaixa nos padrões de difração na cristalografia de raios-X ou nas imagens na crioe-EM?
+* **Conhecimento prévio**: O modelo adere aos princípios fundamentais da química das proteínas, características estruturais conhecidas (por exemplo, comprimentos e ângulos de ligação padrão) e as leis básicas da física?
 
-A structural model makes specific claims about atomic positions, and its reliability depends on how well these claims are supported by the experimental evidence and chemical/physical plausibility.
+Um modelo estrutural faz afirmações específicas sobre as posições atómicas, e a sua fiabilidade depende de quão bem estas afirmações são suportadas pela evidência experimental e plausibilidade química/física.
 
-What makes a “good model” is its ability to satisfy these criteria, being physically plausible, chemically sensible, and experimentally sound relative to the data from which it was derived. This validation process helps you understand how trustworthy the model is for answering your specific biological questions.
+O que torna um “bom modelo” é a sua capacidade de satisfazer estes critérios, sendo fisicamente plausível, quimicamente sensato e experimentalmente sólido em relação aos dados de que foi derivado. Este processo de validação ajuda-o a compreender a fiabilidade do modelo para responder às suas questões biológicas específicas.
 
-### By the end of this section you will be able to:
+### No final desta secção, será capaz de:
 
-* Identify the most important global quality metrics for structures determined by X-ray, cryo-EM and NMR.
-* Explain what these key metrics generally indicate about model quality.
-* Quickly locate and interpret these metrics using the PDB Validation Slider and the summary sections of the PDB Validation Report.
+* Identificar as métricas globais de qualidade mais importantes para estruturas determinadas por raios-X, crioe-EM e RMN.
+* Explicar o que estas métricas chave indicam geralmente sobre a qualidade do modelo.
+* Localizar e interpretar rapidamente estas métricas utilizando o PDB Validation Slider e as secções de resumo do PDB Validation Report.

@@ -1,19 +1,19 @@
 ---
 layout: default
-title: 'Specific aspects of local assessment'
+title: 'Aspetos locais de avaliação'
 ---
 
-# Specific aspects of local assessment
+# Aspetos específicos da avaliação local
 
-Several factors influence the local quality and reliability of a model and require specific considerations during local assessment. Beyond visual inspection of density, other factors and specific metrics help assess local quality:
+Vários fatores influenciam a qualidade e fiabilidade local de um modelo e requerem considerações específicas durante a avaliação local. Para além da inspeção visual da densidade, outros fatores e métricas específicas ajudam a avaliar a qualidade local:
 
-## Stereochemical Outliers (Local geometry)
+## Desvios Estereoquímicos (Geometria Local)
 
-While we discussed global stereochemical metrics (like Ramachandran and sidechain outliers, clashscore) in the Section “[Metrics based on stereochemistry](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/global-quality-assessment/key-global-validation-metrics/)“, these are calculated by summing up local issues. In a local assessment, you examine the specific residues or atoms flagged as outliers in the Validation Report to understand the nature and location of the problem.
+Embora tenhamos discutido métricas estereoquímicas globais (como Ramachandran e desvios nas cadeias laterais, clashscore) na secção “[Métricas baseadas na estereoquímica](https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/global-quality-assessment/key-global-validation-metrics/)”, estas são calculadas somando questões locais. Numa avaliação local, examina os resíduos ou átomos específicos assinalados como desvios no Relatório de Validação para compreender a natureza e a localização do problema.
 
-* **Ramachandran outliers:** identify the specific residues that fall in disallowed regions. Are they in functionally important areas? Is there experimental data supporting this unusual conformation (e.g., clear electron density)? The PDB Validation Report’s “Residue-property plots” and “Model quality: Torsion angles” sections will pinpoint these specific residues.
-* **Sidechain outliers (rotamers):** examine the side chains flagged as outliers. Do they fit the density? Do they clash with neighbouring atoms? The Validation Report’s “Model quality: Torsion angles” section provides lists of these.
-* **Bond length and angle outliers:** the Validation Report lists specific bonds or angles that deviate significantly from ideal values. While minor deviations can occur, large deviations in critical regions should be viewed with suspicion, especially if not supported by density.
+* **Desvios de Ramachandran:** identifica os resíduos específicos que caem em regiões não permitidas. Estão em áreas funcionalmente importantes? Existem dados experimentais que suportam esta conformação invulgar (por exemplo, densidade eletrónica clara)? As secções “Gráficos de propriedades dos resíduos” e “Qualidade do modelo: Ângulos de torção” do Relatório de Validação do PDB irão identificar estes resíduos específicos.
+* **Desvios nas cadeias laterais (rotâmeros):** examina as cadeias laterais assinaladas como desvios. Ajustam-se à densidade? Entram em conflito com átomos vizinhos? A secção “Qualidade do modelo: Ângulos de torção” do Relatório de Validação fornece listas destes.
+* **Desvios no comprimento das ligações e ângulos:** o Relatório de Validação lista ligações ou ângulos específicos que se desviam significativamente dos valores ideais. Embora possam ocorrer desvios menores, grandes desvios em regiões críticas devem ser vistos com suspeita, especialmente se não forem suportados pela densidade.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -4713,28 +4713,28 @@ While we discussed global stereochemical metrics (like Ramachandran and sidechai
     </script>
 </div>
 
-## Clashes
+## Choques
 
-Two atoms cannot occupy the same space. Not all clashes are created equal. Small, minor clashes might occur due to limitations in the resolution of the data or inherent flexibility in certain regions of the molecule. Sometimes, minor clashes are the result of poor refinement parameterisation. However, large, significant clashes, especially those in important regions, are more concerning.
+Dois átomos não podem ocupar o mesmo espaço. Nem todos os choques são criados iguais. Pequenos choques menores podem ocorrer devido a limitações na resolução dos dados ou à flexibilidade inerente em certas regiões da molécula. Por vezes, choques menores são o resultado de uma má parametrização do refinamento. No entanto, choques grandes e significativos, especialmente aqueles em regiões importantes, são mais preocupantes.
 
-Local assessment involves identifying where clashes occur in the 3D model. The Clashscore gives a global number, but the Validation Report and molecular viewers can show you the location of specific atomic clashes. Are there clashes in or near your region of interest (e.g., active site, protein-protein interface)? Significant clashes often indicate errors in local modelling, especially in areas with poor density.
+A avaliação local envolve a identificação de onde os choques ocorrem no modelo 3D. O Clashscore fornece um número global, mas o Relatório de Validação e os visualizadores moleculares podem mostrar-lhe a localização de choques atómicos específicos. Existem choques em ou perto da sua região de interesse (por exemplo, sítio ativo, interface proteína-proteína)? Choques significativos indicam frequentemente erros na modelação local, especialmente em áreas com densidade pobre.
 
-## Occupancy and multiple conformations
+## Ocupação e múltiplas conformações
 
-Biological macromolecules are dynamic. In some cases, a part of a molecule (like a side chain, a loop or a ligand) might exist in more than one distinct conformation or position within the sample. Or a specific chemical entity (like a bound metal ion) might only be present in a fraction of the molecules.
+As macromoléculas biológicas são dinâmicas. Em alguns casos, uma parte de uma molécula (como uma cadeia lateral, um ciclo ou um ligando) pode existir em mais do que uma conformação ou posição distinta dentro da amostra. Ou uma entidade química específica (como um ião metálico ligado) pode estar presente apenas numa fração das moléculas.
 
-This dynamic behaviour or particle presence is represented in structural models using occupancy.
+Este comportamento dinâmico ou presença de partículas é representado em modelos estruturais utilizando a ocupação.
 
-* An occupancy of 1 means the atom is modelled as being in that position in 100% of the molecules.
-* An occupancy of less than 1 indicates that the atom or group is present in that position in only a fraction of the molecules.
+* Uma ocupação de 1 significa que o átomo é modelado como estando nessa posição em 100% das moléculas.
+* Uma ocupação inferior a 1 indica que o átomo ou grupo está presente nessa posição apenas numa fração das moléculas.
 
-When a region adopts two or more distinct conformations, these can sometimes be modelled as multiple conformations, each with an occupancy summing up to 1 (or less than 1 if the region is also partially absent).
+Quando uma região adota duas ou mais conformações distintas, estas podem, por vezes, ser modeladas como múltiplas conformações, cada uma com uma ocupação que soma 1 (ou inferior a 1 se a região também estiver parcialmente ausente).
 
-Visually, regions with partial occupancy or multiple conformations may have weaker or split electron density that supports more than one position. The model will show the alternative positions modelled. High occupancy and clear, well-defined density for a single conformation generally indicate higher confidence in that local model. Regions with low occupancy, ambiguous density, or modelled multiple conformations might be less certain.
+Visualmente, as regiões com ocupação parcial ou múltiplas conformações podem ter densidade eletrónica mais fraca ou dividida que suporte mais do que uma posição. O modelo mostrará as posições alternativas modeladas. Uma ocupação elevada e uma densidade clara e bem definida para uma única conformação indicam geralmente uma maior confiança nesse modelo local. As regiões com baixa ocupação, densidade ambígua ou conformações múltiplas modeladas podem ser menos certas.
 
-Often, in higher-resolution crystal structures, you might see residues, particularly side chains, modelled in multiple discrete conformations. These are typically indicated in the PDB file by alternative location identifiers (e.g., ‘A’ and ‘B’) preceding the residue name for atoms belonging to different conformations. Each of these conformations will have a partial occupancy, reflecting the fraction of molecules in the crystal that adopt that specific arrangement.
+Frequentemente, em estruturas cristalinas de maior resolução, poderá observar resíduos, particularmente cadeias laterais, modelados em múltiplas conformações discretas. Estes são tipicamente indicados no ficheiro PDB por identificadores de localização alternativos (por exemplo, ‘A’ e ‘B’) que precedem o nome do resíduo para átomos pertencentes a diferentes conformações. Cada uma destas conformações terá uma ocupação parcial, refletindo a fração de moléculas no cristal que adotam esse arranjo específico.
 
-**Why this matters:** If a part of your molecule of interest (e.g., a ligand, a catalytic residue) has a low occupancy or is modelled with multiple conformations that are not clearly resolved, it means its precise position or presence is less certain. This can impact conclusions about binding affinity, specific interactions, or functional mechanisms.
+**Por que isto é importante:** Se uma parte da sua molécula de interesse (por exemplo, um ligando, um resíduo catalítico) tiver uma ocupação baixa ou for modelada com múltiplas conformações que não estão claramente resolvidas, significa que a sua posição precisa ou presença é menos certa. Isto pode afetar as conclusões sobre a afinidade de ligação, interações específicas ou mecanismos funcionais.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -6879,4 +6879,4 @@ Often, in higher-resolution crystal structures, you might see residues, particul
     </script>
 </div>
 
-Note that it will not be possible to distinguish between a heavy atom (an atom with more electrons) with partial occupancy and a lighter atom at full occupancy. This can lead to errors in atom assignments, particularly in metals; therefore, additional experimental data (such as mass spectrometry or x-ray fluorescence) and analysis of the coordination state are often required to produce an atomic assignment.
+Note que não será possível distinguir entre um átomo pesado (um átomo com mais eletrões) com ocupação parcial e um átomo mais leve com ocupação total. Isto pode levar a erros nas atribuições de átomos, particularmente em metais; portanto, dados experimentais adicionais (como espectrometria de massa ou fluorescência de raios X) e análise do estado de coordenação são frequentemente necessários para produzir uma atribuição atómica.

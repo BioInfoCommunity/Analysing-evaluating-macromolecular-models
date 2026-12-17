@@ -1,36 +1,36 @@
 ---
 layout: default
-title: 'For X-ray crystallography structures'
+title: 'Estruturas de cristalografia de raios-X'
 ---
 
-# For X-ray crystallography structures
+# Para estruturas de cristalografia de raios-X
 
-### R-factor and R-free
+### Fator R e R-livre
 
-The R-factor is a measure that quantifies the overall disagreement between the observed diffraction data and the calculated diffraction data from the atomic coordinates of the model. A lower R-factor indicates a better agreement between the model and the experimental data.
+O fator R é uma medida que quantifica a discordância geral entre os dados de difração observados e os dados de difração calculados a partir das coordenadas atómicas do modelo. Um fator R mais baixo indica uma melhor concordância entre o modelo e os dados experimentais.
 
-However, the R-factor can be misleading if a model is “overfitted” to the data. Overfitting occurs when the model is adjusted to match noise or minor fluctuations in the specific dataset used for refinement, rather than representing the true underlying structure. This can lead to a model that fits the specific dataset used for refinement but is not a good general representation.
+No entanto, o fator R pode ser enganador se um modelo estiver “sobreajustado” aos dados. O sobreajuste ocorre quando o modelo é ajustado para corresponder ao ruído ou a pequenas flutuações no conjunto de dados específico utilizado para o refinamento, em vez de representar a verdadeira estrutura subjacente. Isto pode levar a um modelo que se ajusta ao conjunto de dados específico utilizado para o refinamento, mas não é uma boa representação geral.
 
-To identify and guard against overfitting, **the free R-factor (R-free)** was introduced ([Brünger, A. , 1992](https://doi.org/10.1038/355472a0)). This metric uses a small subset of the experimental diffraction data (typically 5-10%) that is randomly selected and never used during the model building and refinement process. The R-free is then calculated by comparing the model’s predicted amplitudes to this unused data subset. In essence, R-free is a measure of how well the model predicts “new” data.
+Para identificar e proteger contra o sobreajuste, foi introduzido o **fator R-livre (R-livre)** ([Brünger, A. , 1992](https://doi.org/10.1038/355472a0)). Esta métrica utiliza um pequeno subconjunto dos dados de difração experimentais (tipicamente 5-10%) que é selecionado aleatoriamente e nunca utilizado durante o processo de construção e refinamento do modelo. O R-livre é então calculado comparando as amplitudes previstas do modelo com este subconjunto de dados não utilizado. Essencialmente, o R-livre é uma medida de quão bem o modelo prevê dados “novos”.
 
-For a well-refined model that accurately reflects the data without overfitting, the R-free will be similar to the R-factor, typically slightly higher (often by ~0.02 – 0.05). A low R-free value suggests the model is a good representation of the data and hasn’t just been “overfitted” to match noise in the data used for building. Lower R-free values generally indicate a more accurate and reliable X-ray model.
+Para um modelo bem refinado que reflete com precisão os dados sem sobreajuste, o R-livre será semelhante ao fator R, tipicamente ligeiramente superior (frequentemente por ~0,02 – 0,05). Um valor R-livre baixo sugere que o modelo é uma boa representação dos dados e não foi apenas “sobreajustado” para corresponder ao ruído nos dados utilizados para a construção. Valores R-livre mais baixos indicam geralmente um modelo de raios-X mais preciso e fiável.
 
-### RSRZ Outliers
+### Valores Atípicos RSRZ
 
-The real-space R-value (RSR) is a measure of the quality of fit between a part of an atomic model (in this case, one residue) and the electron density map.
+O valor R do espaço real (RSR) é uma medida da qualidade do ajuste entre uma parte de um modelo atómico (neste caso, um resíduo) e o mapa de densidade eletrónica.
 
-The RSR Z-score (RSRZ) is a normalisation of RSR specific to a residue type and a resolution bin. RSRZ is calculated only for standard amino acids and nucleotides in protein, DNA, and RNA chains. A residue is considered an RSRZ outlier if its RSRZ value is greater than 2. The global RSRZ outlier score (percentage of outliers) tells you the overall proportion of residues that don’t fit the density well.
+O score Z RSR (RSRZ) é uma normalização de RSR específica para um tipo de resíduo e um intervalo de resolução. O RSRZ é calculado apenas para aminoácidos e nucleótidos padrão em cadeias de proteínas, ADN e ARN. Um resíduo é considerado um valor atípico RSRZ se o seu valor RSRZ for superior a 2. O score global de valores atípicos RSRZ (percentagem de valores atípicos) informa a proporção geral de resíduos que não se ajustam bem à densidade.
 
-There is a trade-off between having fewer RSRZ outliers and building a more complete model in the parts of the map that are more difficult to interpret. Different model makers have different preferences.
+Existe um compromisso entre ter menos valores atípicos RSRZ e construir um modelo mais completo nas partes do mapa que são mais difíceis de interpretar. Diferentes construtores de modelos têm diferentes preferências.
 
-A lower percentage of RSRZ outliers is better. This is a key indicator of potential issues, especially at lower resolutions where fitting the model to the density is more ambiguous. There is often a trade-off between having fewer RSRZ outliers and building a more complete model in the parts of the map that are more difficult to interpret. Different model makers have different preferences.
+Uma percentagem mais baixa de outliers RSRZ é melhor. Este é um indicador fundamental de potenciais problemas, especialmente em resoluções mais baixas onde o ajuste do modelo à densidade é mais ambíguo. Existe frequentemente um compromisso entre ter menos outliers RSRZ e construir um modelo mais completo nas partes do mapa que são mais difíceis de interpretar. Diferentes modeladores têm diferentes preferências.
 
-### Ligand fit to experimental data (RSCC and RSR)
+### Ajuste do ligando aos dados experimentais (RSCC e RSR)
 
-For structures containing bound ligands (small molecules), it’s crucial to assess how well the ligand model fits the experimental data. Two key metrics for this are the Real-Space Correlation Coefficient (RSCC) and the Real-Space R-value (RSR).
+Para estruturas que contêm ligandos ligados (pequenas moléculas), é crucial avaliar o quão bem o modelo do ligando se ajusta aos dados experimentais. Duas métricas chave para isto são o Coeficiente de Correlação no Espaço Real (RSCC) e o Valor R no Espaço Real (RSR).
 
-* **Real-Space Correlation Coefficient (RSCC):** This metric quantifies the correlation between the electron density calculated from the ligand model and the experimental electron density map in the region of the ligand. A value closer to 1.0 indicates a very good fit, meaning the ligand model aligns well with the observed electron density. A value around 0.90 is generally acceptable, but values around or below 0.80 may indicate a poor fit, suggesting that the experimental data does not strongly support the ligand’s placement.
-* **Real-Space R-value (RSR):** This metric measures the disagreement between the observed and calculated electron densities for the ligand. Lower values indicate better agreement. RSR values approaching or above 0.4 typically suggest a poor fit and/or low data resolution, indicating potential issues with the ligand’s modelling or its presence in the experimental data.
+* **Coeficiente de Correlação no Espaço Real (RSCC):** Esta métrica quantifica a correlação entre a densidade eletrónica calculada a partir do modelo do ligando e o mapa de densidade eletrónica experimental na região do ligando. Um valor mais próximo de 1,0 indica um bom ajuste, o que significa que o modelo do ligando está bem alinhado com a densidade eletrónica observada. Um valor em torno de 0,90 é geralmente aceitável, mas valores em torno ou abaixo de 0,80 podem indicar um ajuste pobre, sugerindo que os dados experimentais não suportam fortemente a colocação do ligando.
+* **Valor R no Espaço Real (RSR):** Esta métrica mede a discordância entre as densidades eletrónicas observadas e calculadas para o ligando. Valores mais baixos indicam uma melhor concordância. Valores RSR que se aproximam ou excedem 0,4 sugerem tipicamente um ajuste pobre e/ou baixa resolução dos dados, indicando potenciais problemas com a modelação do ligando ou a sua presença nos dados experimentais.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/Screenshot-2025-07-10-at-15.05.46.png"
@@ -39,4 +39,4 @@ For structures containing bound ligands (small molecules), it’s crucial to ass
        height="700"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Graphical depiction of the model fit to the experimental electron density of all instances of the Ligand of Interest (LOI)</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Representação gráfica do ajuste do modelo à densidade eletrónica experimental de todas as instâncias do Ligando de Interesse (LOI)</figcaption>

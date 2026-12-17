@@ -1,19 +1,19 @@
 ---
 layout: default
-title: 'Experimental methods'
+title: 'Métodos experimentais'
 ---
 
-# Experimental methods
+# Métodos experimentais
 
-Experimental models are built directly from physical data collected from the macromolecule itself using sophisticated experimental techniques. These techniques provide raw data that is then processed computationally to produce a 3D model. Macromolecular models deposited in the Protein Data Bank ([wwPDB](https://www.wwpdb.org/)) originate from diverse methodologies, each with its own characteristics, strengths, and limitations.
+Os modelos experimentais são construídos diretamente a partir de dados físicos recolhidos da macromolécula em si, utilizando técnicas experimentais sofisticadas. Estas técnicas fornecem dados brutos que são então processados computacionalmente para produzir um modelo 3D. Os modelos macromoleculares depositados no Protein Data Bank ([wwPDB](https://www.wwpdb.org/)) originam-se de diversas metodologias, cada uma com as suas próprias características, pontos fortes e limitações.
 
-The three major experimental techniques used to determine macromolecular structures are:
+As três principais técnicas experimentais utilizadas para determinar estruturas macromoleculares são:
 
-### X-ray crystallography
+### Cristalografia de raios X
 
-This technique requires growing highly ordered crystals of the macromolecule. When X-rays are shone on the crystals, they scatter (diffract) off the electrons of the atoms in a specific pattern, known as a diffraction pattern. By analysing this diffraction pattern using complex computational methods, researchers can reconstruct an electron density map of the molecule within the crystal. This 3D map shows where electrons are concentrated, allowing researchers to build a 3D model by placing atoms (representing amino acids or nucleotides) into the density. The process is iterative: a preliminary model helps generate a map, which is then used to improve the model, and so on, until no further significant improvements can be made.
+Esta técnica requer o crescimento de cristais altamente ordenados da macromolécula. Quando os raios X são direcionados para os cristais, estes dispersam (difratam) os eletrões dos átomos num padrão específico, conhecido como padrão de difração. Ao analisar este padrão de difração utilizando métodos computacionais complexos, os investigadores podem reconstruir um mapa de densidade eletrónica da molécula dentro do cristal. Este mapa 3D mostra onde os eletrões estão concentrados, permitindo aos investigadores construir um modelo 3D ao colocar átomos (representando aminoácidos ou nucleótidos) na densidade. O processo é iterativo: um modelo preliminar ajuda a gerar um mapa, que é então utilizado para melhorar o modelo, e assim sucessivamente, até que não se consigam mais melhorias significativas.
 
-X-ray crystallography can often provide very high-resolution models, showing atomic details, but successfully obtaining well-diffracting crystals can be challenging for some macromolecules.
+A cristalografia de raios X pode frequentemente fornecer modelos de alta resolução, mostrando detalhes atómicos, mas obter cristais bem difratantes com sucesso pode ser desafiante para algumas macromoléculas.
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />
@@ -2049,26 +2049,26 @@ X-ray crystallography can often provide very high-resolution models, showing ato
     </script>
 </div>
 
-### Cryo-Electron Microscopy (cryo-EM)
+### Microscopia Crioeletrónica (cryo-EM)
 
-In cryo-EM, samples are rapidly frozen in a thin layer of ice and imaged using an electron microscope. 2D images of many individual particles or regions are captured and computationally processed to reconstruct a Coulomb potential map (often referred to simply as an “EM map”). This map is then used to build the atomic model. This method is particularly powerful for determining the structures of large protein complexes, viruses, and membrane proteins that are difficult to crystallise ([Quentin, D., Raunser, S., 2018](https://doi.org/10.1007/s00109-018-1640-y)).
+Na cryo-EM, as amostras são rapidamente congeladas numa fina camada de gelo e imagens utilizando um microscópio eletrónico. São capturadas imagens 2D de muitas partículas ou regiões individuais e processadas computacionalmente para reconstruir um mapa de potencial de Coulomb (frequentemente referido simplesmente como um “mapa de EM”). Este mapa é então utilizado para construir o modelo atómico. Este método é particularmente poderoso para determinar as estruturas de complexos proteicos grandes, vírus e proteínas de membrana que são difíceis de cristalizar ([Quentin, D., Raunser, S., 2018](https://doi.org/10.1007/s00109-018-1640-y)).
 
-There are subtypes of cryo-EM:
+Existem subtipos de cryo-EM:
 
-* **Averaging techniques:** These include Subtomogram Averaging (STA), Helical Reconstruction (HR), and, finally, the most commonly known, Single Particle Analysis (SPA), which focuses on obtaining high-resolution structures of purified, isolated macromolecules or complexes by imaging and averaging many thousands of identical particles ([Wu M, Lander GC., 2020](https://doi.org/10.1016/j.bpj.2020.08.027)).
-* **Cryo-Electron Tomography (cryo-ET)** is a technique used to visualise large fields of view in three dimensions ([Francis J. O’Reilly et al., 2020)](https://www.science.org/doi/10.1126/science.abb3758). It is particularly useful for studying membrane proteins and their interactions in their normal environment (*in situ*), providing insights into their function and organisation within cells.
+* **Técnicas de média:** Estas incluem a Média de Subtomogramas (STA), a Reconstrução Helicoidal (HR) e, finalmente, a mais conhecida, a Análise de Partículas Únicas (SPA), que se concentra na obtenção de estruturas de alta resolução de macromoléculas ou complexos purificados e isolados através da imagem e da média de milhares de partículas idênticas ([Wu M, Lander GC., 2020](https://doi.org/10.1016/j.bpj.2020.08.027)).
+* **Tomografia Crioeletrónica (cryo-ET)** é uma técnica utilizada para visualizar grandes campos de visão em três dimensões ([Francis J. O’Reilly et al., 2020)](https://www.science.org/doi/10.1126/science.abb3758). É particularmente útil para estudar proteínas de membrana e as suas interações no seu ambiente normal (*in situ*), fornecendo informações sobre a sua função e organização dentro das células.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;"><img loading="lazy" decoding="async" width="498" height="264" src="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1.png" alt="" class="wp-image-1365" srcset="https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1.png 498w, https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/07/grid-1-300x159.png 300w" sizes="auto, (max-width: 498px) 100vw, 498px" />
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Cryo-EM sample preparation. Grid setup. In cryo-electron microscopy, the protein sample is applied as a thin layer onto a specialised grid, typically made of copper or gold, with a perforated carbon film. This grid, shown here with the protein sample distributed across its holes, is then rapidly plunge-cooled into liquid ethane. This vitrification process ensures that the water surrounding the macromolecules turns into amorphous ice, preventing the formation of ice crystals that would damage the sample and obscure the structural details. The individual protein particles are then imaged in these vitrified ice layers.</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Preparação da amostra de cryo-EM. Configuração da grelha. Na microscopia crioeletrónica, a amostra proteica é aplicada como uma fina camada numa grelha especializada, tipicamente feita de cobre ou ouro, com um filme de carbono perfurado. Esta grelha, mostrada aqui com a amostra proteica distribuída pelos seus orifícios, é então rapidamente arrefecida em etano líquido. Este processo de vitrificação garante que a água que envolve as macromoléculas se transforme em gelo amorfo, impedindo a formação de cristais de gelo que danificariam a amostra e obscureceriam os detalhes estruturais. As partículas proteicas individuais são então imagens nestas camadas de gelo vitrificado.</figcaption>
 
-Through improvements to sample preparation, instrumentation and software solutions, the field saw a “[resolution revolution](https://www.science.org/doi/10.1126/science.1251652)” which was awarded the Nobel Prize for Chemistry in 2017. The technique now routinely solves structures to resolutions that allow for confident building of model coordinates.
+Através de melhorias na preparação da amostra, instrumentação e soluções de software, o campo testemunhou uma “[revolução da resolução](https://www.science.org/doi/10.1126/science.1251652)” que foi premiada com o Prémio Nobel da Química em 2017. A técnica resolve agora rotineiramente estruturas com resoluções que permitem a construção confiante de coordenadas do modelo.
 
-### Nuclear Magnetic Resonance (NMR) Spectroscopy
+### Espectroscopia de Ressonância Magnética Nuclear (RMN)
 
-This technique uses strong magnetic fields and radio waves to probe the local environment of atomic nuclei within the macromolecule. By analysing the NMR spectra, structural information, such as distances and rotation angles between atoms, can be determined. These measured distances and angles serve as restraints that guide the calculation of a set (an ensemble) of possible 3D structure models that satisfy these restraints.
+Esta técnica utiliza campos magnéticos intensos e ondas de rádio para investigar o ambiente local dos núcleos atómicos dentro da macromolécula. Ao analisar os espectros de RMN, informação estrutural, como distâncias e ângulos de rotação entre átomos, pode ser determinada. Estas distâncias e ângulos medidos servem como restrições que orientam o cálculo de um conjunto (um conjunto) de modelos de estrutura 3D possíveis que satisfazem estas restrições.
 
-NMR is particularly useful for smaller proteins (25-30 kDa) and provides information about dynamics and flexibility. Structures can be determined using both solution NMR (molecules freely moving in liquid) and solid-state NMR (molecules in a solid or semi-solid state).
+A RMN é particularmente útil para proteínas mais pequenas (25-30 kDa) e fornece informação sobre a dinâmica e a flexibilidade. As estruturas podem ser determinadas utilizando tanto a RMN em solução (moléculas que se movem livremente em líquido) como a RMN em estado sólido (moléculas num estado sólido ou semissólido).
 
 <div class="molstar-viewer">
     <link rel="stylesheet" type="text/css" href="https://molstar.org/viewer/molstar.css" />

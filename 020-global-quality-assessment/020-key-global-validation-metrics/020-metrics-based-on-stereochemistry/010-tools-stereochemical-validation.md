@@ -1,27 +1,23 @@
 ---
 layout: default
-title: 'Tools for stereochemical validation'
+title: 'Ferramentas para validação estereoquímica'
 ---
 
-# Tools for stereochemical validation
+# Ferramentas para validação estereoquímica
 
-Tools like MolProbity ([Chen et al., 2010](https://doi.org/10.1107/S0907444909042073)) are widely used to calculate and assess many of these chemical and physical quality metrics based on prior knowledge. MolProbity performs detailed checks at the local level (per-residue, per-atom, per-bond) and then calculates the global summary statistics (like Ramachandran outlier percentage, sidechain outlier percentage, bond/angle deviations, and clashscore).
+Ferramentas como MolProbity ([Chen et al., 2010](https://doi.org/10.1107/S0907444909042073)) são amplamente utilizadas para calcular e avaliar muitas destas métricas de qualidade química e física com base no conhecimento prévio. MolProbity realiza verificações detalhadas a nível local (por resíduo, por átomo, por ligação) e, em seguida, calcula as estatísticas sumárias globais (como a percentagem de outliers de Ramachandran, a percentagem de outliers de cadeias laterais, os desvios de ligação/ângulo e o clashscore).
 
-**Additional resources**
+**Recursos adicionais**
 
-
-
-Bulleted Table
-
-
+Tabela com marcadores
 
 |  |  |
 | --- | --- |
-| **Tool** | **Description** |
-| [CheckMyMetal](http://csgid.org/csgid/metal_sites/) | Quality scores of a protein are displayed in the context of all known protein structures, and problematic parts of a structure are shown and highlighted in a 3D molecule viewer. |
-| [MolProbity](http://molprobity.biochem.duke.edu/) | It calculates the Ramachandran-Z score and the rotamer Z-score. |
-| [Prosa-web](https://prosa.services.came.sbg.ac.at/prosa.php) | Quality scores of a protein are displayed in the context of all known protein structures and problematic parts of a structure are shown and highlighted in a 3D molecule viewer. |
-| [Tortoize](https://pdb-redo.eu/tortoize) | Focuses on automating the final steps of the crystallographic process, i.e. the optimisation of the structure model through refinement and rebuilding. The PDB-REDO databank contains optimised versions of existing PDB entries with electron density maps, a description of model changes, and a wealth of model validation data. |
-| [DNATCO](https://dnatco.datmos.org/app) | Web server that validates and analyses nucleic acid structures |
-| [Privateer](https://privateer.york.ac.uk/) | Web server for carbohydrate structure validation, refinement and analysis |
-| [PDB-REDO](https://pdb-redo.eu/) | A service that checks the metal binding site and validation |
+| **Ferramenta** | **Descrição** |
+| [CheckMyMetal](http://csgid.org/csgid/metal_sites/) | Os valores de qualidade de uma proteína são apresentados no contexto de todas as estruturas proteicas conhecidas, e as partes problemáticas de uma estrutura são mostradas e destacadas num visualizador de moléculas 3D. |
+| [MolProbity](http://molprobity.biochem.duke.edu/) | Calcula o Z-score de Ramachandran e o Z-score de rotâmero. |
+| [Prosa-web](https://prosa.services.came.sbg.ac.at/prosa.php) | Os valores de qualidade de uma proteína são apresentados no contexto de todas as estruturas proteicas conhecidas e as partes problemáticas de uma estrutura são mostradas e destacadas num visualizador de moléculas 3D. |
+| [Tortoize](https://pdb-redo.eu/tortoize) | Concentra-se na automatização das etapas finais do processo cristalográfico, ou seja, a otimização do modelo de estrutura através de refinação e reconstrução. A base de dados PDB-REDO contém versões otimizadas de entradas PDB existentes com mapas de densidade eletrónica, uma descrição das alterações do modelo e uma riqueza de dados de validação do modelo. |
+| [DNATCO](https://dnatco.datmos.org/app) | Servidor web que valida e analisa estruturas de ácidos nucleicos |
+| [Privateer](https://privateer.york.ac.uk/) | Servidor web para validação, refinação e análise da estrutura de hidratos de carbono |
+| [PDB-REDO](https://pdb-redo.eu/) | Um serviço que verifica o local de ligação do metal e a validação |

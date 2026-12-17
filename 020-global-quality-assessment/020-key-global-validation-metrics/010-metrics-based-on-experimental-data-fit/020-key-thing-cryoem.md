@@ -1,19 +1,19 @@
 ---
 layout: default
-title: 'For cryo-EM models'
+title: 'Para modelos de criomicroscopia eletrónica'
 ---
 
-# For cryo-EM models
+# Para modelos de criomicroscopia eletrónica
 
-It’s important to note that sometimes models are only built for parts of a 3DEM map, especially if some regions are less well-resolved. A model fitted or built into a map can be scored on how well it matches the map density in several ways.
+É importante notar que, por vezes, os modelos são construídos apenas para partes de um mapa 3DEM, especialmente se algumas regiões estiverem menos bem resolvidas. Um modelo ajustado ou construído num mapa pode ser pontuado quanto à sua correspondência com a densidade do mapa de várias formas.
 
-### Fourier Shell Correlation (FSC)
+### Correlação de Fourier Shell (FSC)
 
-This is the primary and most objective way to estimate for single-particle and subtomogram averaging methods. It quantifies the correlation between two independently reconstructed half-maps (each reconstructed using half the data) at different levels of detail (spatial frequency). A higher correlation (closer to 1) at higher resolutions (i.e., smaller numbers in Ångströms, representing more detail) indicates a better quality and more reliable data.
+Esta é a forma primária e mais objetiva de estimar para métodos de média de partículas únicas e subtomogramas. Quantifica a correlação entre dois mapas meio reconstruídos independentes (cada um reconstruído utilizando metade dos dados) a diferentes níveis de detalhe (frequência espacial). Uma correlação mais alta (mais próxima de 1) a resoluções mais altas (i.e., números mais pequenos em Ångströms, representando mais detalhe) indica dados de melhor qualidade e mais fiáveis.
 
-The shape of the curve depends on the imposed symmetry, mask and whether or not the two 3D reconstructions used were processed from a common reference. An FSC curve typically starts high (near 1.0) at low spatial frequencies (low resolution, large features) and gradually drops towards zero at high spatial frequencies (high resolution, fine details). The point where the curve crosses a specific threshold (The community agreed value is 0.143, but 0.5 can be used for a more conservative estimate) is typically taken as the map’s resolution.
+A forma da curva depende da simetria imposta, da máscara e de os dois mapas 3D reconstruídos terem sido processados a partir de uma referência comum. Uma curva FSC começa tipicamente alta (perto de 1,0) a baixas frequências espaciais (baixa resolução, características grandes) e diminui gradualmente para zero a altas frequências espaciais (alta resolução, detalhes finos). O ponto onde a curva cruza um limiar específico (o valor acordado pela comunidade é 0,143, mas 0,5 pode ser usado para uma estimativa mais conservadora) é normalmente considerado a resolução do mapa.
 
-An idealised FSC curve tends to be thought to mimic the second half of a normal distribution. Sharp drops or jagged sections can suggest problems such as overfitting or artefacts introduced by masking.
+Uma curva FSC idealizada tende a ser pensada para imitar a segunda metade de uma distribuição normal. Quedas acentuadas ou secções irregulares podem sugerir problemas como sobreajuste ou artefactos introduzidos pela máscara.
 
 <div style="max-width: 850px; margin: 0 auto; text-align: center;">
   <img loading="lazy" decoding="async" src="http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/06/Screenshot-2025-06-30-at-15.45.09.png"
@@ -22,17 +22,17 @@ An idealised FSC curve tends to be thought to mimic the second half of a normal 
        height="600"
        style="display: block; margin-left: auto; margin-right: auto;">
 </div>
-<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Fourier Shell Correlation (FSC) curve for (PDB ID:
-  <a href="https://www.wwpdb.org/pdb?id=pdb_00006vja" target="_blank" rel="noreferrer noopener">6vja</a>). The reported resolution (3.30 Å) is indicated by a black vertical line, corresponding to the spatial frequency where a specific threshold is crossed. Horizontal dashed lines represent common resolution cut-off criteria: the 0.143 gold standard (green) and a more conservative 0.5 threshold (red), in addition to the half-bit criterion (purple).</figcaption>
+<figcaption style="text-align: center; color: #54585a; margin-top: 0px; margin-left:20px; margin-right:20px; font-size: 16px; margin-block-start: 0.5em !important; margin-block-end: 1.5em !important;">Curva de Correlação de Fourier Shell (FSC) para (PDB ID:
+  <a href="https://www.wwpdb.org/pdb?id=pdb_00006vja" target="_blank" rel="noreferrer noopener">6vja</a>). A resolução reportada (3,30 Å) é indicada por uma linha vertical preta, correspondendo à frequência espacial onde um limiar específico é cruzado. As linhas tracejadas horizontais representam critérios comuns de corte de resolução: o padrão ouro de 0,143 (verde) e um limiar mais conservador de 0,5 (vermelho), além do critério de meio-bit (roxo).</figcaption>
 
 ### Q-score
 
-This is a very useful metric specifically designed for cryo-EM maps, providing a local (per-atom) measure of how well an individual atom or even a single amino acid residue is resolved within the 3DEM map. It primarily indicates the atomic resolvability of the map at that location. Q-scores can be calculated for protein and nucleic acid atoms, waters, ions, etc., using models fitted to or derived from cryo-EM maps.
+Este é um indicador muito útil especificamente desenhado para mapas de criomicroscopia eletrónica, fornecendo uma medida local (por átomo) de quão bem um átomo individual ou mesmo um único resíduo de aminoácido é resolvido dentro do mapa 3D. Indica principalmente a resolvabilidade atómica do mapa nessa localização. Os Q-scores podem ser calculados para átomos de proteínas e ácidos nucleicos, águas, iões, etc., utilizando modelos ajustados ou derivados de mapas de criomicroscopia eletrónica.
 
-If a model is misaligned or an atom is misplaced, it will cause the Q-score to be calculated in the wrong location, thus indicating a problem with the model building. A higher Q-score (closer to 1) indicates a higher confidence in the atomic resolvability in that specific region, whilst closer to 0 indicates low similarity. If the atom is not well resolved in the map, then a negative Q-score value may be reported. Therefore, Q-score values in the reports will typically range from -1 to +1.
+Se um modelo estiver desalinhado ou um átomo estiver deslocado, isto fará com que o Q-score seja calculado na localização errada, indicando assim um problema com a construção do modelo. Um Q-score mais elevado (mais próximo de 1) indica uma maior confiança na resolvabilidade atómica nessa região específica, enquanto valores mais próximos de 0 indicam baixa similaridade. Se o átomo não estiver bem resolvido no mapa, pode ser reportado um valor de Q-score negativo. Portanto, os valores de Q-score nos relatórios geralmente variam de -1 a +1.
 
 ![](http://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/wp-content/uploads/sites/297/2025/06/Screenshot-2025-06-30-at-14.46.03.png)
 
-Q-score mapped onto a cryo-EM coordinate model from PDB ID: [6vja](https://www.wwpdb.org/pdb?id=pdb_00006vja). This image displays the structural model of the molecule viewed from different angles (X, Y, Z), with its residues colored according to their individual Q-score.
+Q-score mapeado para um modelo de coordenadas de criomicroscopia eletrónica do PDB ID: [6vja](https://www.wwpdb.org/pdb?id=pdb_00006vja). Esta imagem mostra o modelo estrutural da molécula visualizado de diferentes ângulos (X, Y, Z), com os seus resíduos coloridos de acordo com o seu Q-score individual.
 
-Users can also investigate the dataset by accessing the raw images stored at [EMPIAR](https://www.ebi.ac.uk/empiar/), the Electron Microscopy Public Image Archive.
+Os utilizadores também podem investigar o conjunto de dados ao aceder às imagens brutas armazenadas em [EMPIAR](https://www.ebi.ac.uk/empiar/), o Arquivo Público de Imagens de Microscopia Eletrónica.

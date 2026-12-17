@@ -1,0 +1,37 @@
+course:
+  title: "Analysing and evaluating macromolecular models"
+  subtitle: "Avaliação da qualidade de modelos"
+  hero_kicker_text: "Tutorial online"
+  slug: "Analysing-evaluating-macromolecular-models"
+  image: "https://trainingcontent.embl.org/sites/default/files/book-images/pdbe%20tutorial%20coverpage.png"
+  training_url: "https://www.ebi.ac.uk/training/online/courses/analysing-evaluating-macromolecular-models/"
+  space_url: "https://www.bioinfotraining-community.org/spaces/alphafold/"
+  space_text: "AlphaFold e biologia estrutural"
+
+languages:
+  - code: en
+    name: English
+  - code: pt
+    name: Português
+
+labels:
+  time_to_complete_text: "Tempo de conclusão"
+  time_to_complete_value: "3 horas"
+  difficulty_text: "Dificuldade"
+  difficulty_value: ""
+  last_updated_text: "Última revisão"
+  last_updated_value: "Julho de 2025"
+  written_by_text: "Redigido por"
+  written_by_name:
+    - name: "Paulyna Gabriela Magana Gomez"
+      profile_url: null
+      orcid: null
+  translated_by_text: null
+  translated_by_name:
+    - name: null
+      profile_url: null
+      orcid: null
+  next: "Seguinte"
+  previous: "Anterior"
+  contents: "Conteúdo"
+  language: "Idioma"
